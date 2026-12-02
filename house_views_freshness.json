@@ -1,8 +1,8 @@
 {
-  "checked_utc": "2026-11-15T16:01:40.993883+00:00",
-  "checked_human": "2026-11-15 16:01 UTC",
+  "checked_utc": "2026-12-02T06:27:39.625579+00:00",
+  "checked_human": "2026-12-02 06:27 UTC",
   "status": "ok",
-  "needs_action_count": 2,
+  "needs_action_count": 4,
   "forecasters": [
     {
       "id": "wells_fargo_ii",
@@ -22,26 +22,26 @@
       "name": "Fannie Mae (ESR)",
       "status": "stale",
       "prior_as_of": "2026-06",
-      "report_month": "2026-10",
-      "report_title": "Fannie Mae Publishes October 2026 Economic and Housing Outlook",
-      "url": "https://www.fanniemae.com/news/economic-and-housing-outlook/fannie-mae-publishes-october-2026-economic-and-housing-outlook",
+      "report_month": "2026-11",
+      "report_title": "Fannie Mae Economic and Housing Outlook",
+      "url": "https://www.fanniemae.com/news/press-releases/fannie-mae-publishes-november-2026-economic-and-housing-outlook",
       "url_http_status": 404,
       "url_note": null,
-      "draft_check": null,
+      "draft_check": "draft-check skipped (url http 404)",
       "error": null
     },
     {
       "id": "kpmg",
       "name": "KPMG Economics",
-      "status": "error",
+      "status": "stale",
       "prior_as_of": "2026-06",
-      "report_month": null,
-      "report_title": null,
-      "url": null,
-      "url_http_status": null,
+      "report_month": "2026-11",
+      "report_title": "Fall 2026 economic outlook",
+      "url": "https://kpmg.com/us/en/home/insights/2026/11/fall-2026-economic-outlook.html",
+      "url_http_status": 404,
       "url_note": null,
-      "draft_check": null,
-      "error": "Gemini returned no text (finishReason='STOP', parts=0, promptFeedback={}). finishReason MAX_TOKENS means the JSON was truncated \u2014 raise max_tokens."
+      "draft_check": "draft-check skipped (url http 404)",
+      "error": null
     },
     {
       "id": "guggenheim",
@@ -59,8 +59,21 @@
     {
       "id": "goldman_sachs",
       "name": "Goldman Sachs Research",
-      "status": "error",
+      "status": "stale",
       "prior_as_of": "2026-07",
+      "report_month": "2026-11",
+      "report_title": "US Economics Outlook: The End of the Inflation Shocks",
+      "url": "https://newsfilter.io/interviews/us-midyear-outlook-geopolitical-shocks-the-new-fed-era-and-growth-4b19fb86c66e55db82db7b8a007e1abd",
+      "url_http_status": 200,
+      "url_note": "resolved grounding redirect to publisher URL",
+      "draft_check": "draft-check: 1 quote(s) found, 1 not in source",
+      "error": null
+    },
+    {
+      "id": "morgan_stanley",
+      "name": "Morgan Stanley Research",
+      "status": "error",
+      "prior_as_of": "2026-05",
       "report_month": null,
       "report_title": null,
       "url": null,
@@ -70,43 +83,30 @@
       "error": "Gemini returned no text (finishReason='STOP', parts=0, promptFeedback={}). finishReason MAX_TOKENS means the JSON was truncated \u2014 raise max_tokens."
     },
     {
-      "id": "morgan_stanley",
-      "name": "Morgan Stanley Research",
-      "status": "current",
-      "prior_as_of": "2026-05",
-      "report_month": "2026-05",
-      "report_title": "2026 Midyear Investment Outlook: Constructive, Not Complacent",
-      "url": "https://us.etrade.com/knowledge/library/perspectives/ms-2026-outlook?linkId=898456168",
-      "url_http_status": 200,
-      "url_note": "resolved grounding redirect to publisher URL",
-      "draft_check": null,
-      "error": null
-    },
-    {
       "id": "yardeni",
       "name": "Yardeni Research",
       "status": "stale",
       "prior_as_of": "2026-05",
       "report_month": "2026-11",
-      "report_title": "US MARKETS CALL: Below The Calm Deep Blue Sea",
-      "url": "https://www.yardeniquicktakes.com/us-markets-call-below-the-calm-deep-blue-sea/",
+      "report_title": "Yardeni Forecasts S&P 500 at 7,500 by End of 2026 and Up to 9,000 in 2027",
+      "url": "https://primexbt.com/news/yardeni-forecasts-sp-500-at-7500-by-end-of-2026-and-up-to-9000-in-2027/",
       "url_http_status": 200,
-      "url_note": "resolved grounding redirect to publisher URL",
+      "url_note": null,
       "draft_check": "draft-check: 1 quote(s) found, 0 not in source",
       "error": null
     },
     {
       "id": "vanguard",
       "name": "Vanguard (VEMO)",
-      "status": "current",
+      "status": "error",
       "prior_as_of": "2025-12",
-      "report_month": "2025-12",
-      "report_title": "Vanguard Releases 2026 Economic and Market Outlook",
-      "url": "https://corporate.vanguard.com/content/corporatesite/us/en/corp/who-we-are/pressroom/press-release-vanguard-releases-2026-economic-and-market-outlook-121025.html",
-      "url_http_status": 200,
-      "url_note": "resolved grounding redirect to publisher URL",
+      "report_month": null,
+      "report_title": null,
+      "url": null,
+      "url_http_status": null,
+      "url_note": null,
       "draft_check": null,
-      "error": null
+      "error": "Gemini returned no text (finishReason='STOP', parts=0, promptFeedback={}). finishReason MAX_TOKENS means the JSON was truncated \u2014 raise max_tokens."
     }
   ]
 }

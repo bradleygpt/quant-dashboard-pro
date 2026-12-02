@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-11-15T16:01:40.993883+00:00",
+  "generated_utc": "2026-12-02T06:27:39.625579+00:00",
   "_warning": "UNVERIFIED LLM-drafted figures. Verify EACH against the cited source PDF before promoting into macro_house_views.json. Never merge a figure whose quote does not plainly state the number. The live panel reads ONLY macro_house_views.json, never this file.",
   "candidates": [
     {
@@ -7,16 +7,78 @@
       "name": "Fannie Mae (ESR)",
       "kind": "house",
       "status": "stale",
-      "as_of": "2026-10",
+      "as_of": "2026-11",
       "prior_as_of": "2026-06",
-      "source": "Fannie Mae Publishes October 2026 Economic and Housing Outlook",
-      "url": "https://www.fanniemae.com/news/economic-and-housing-outlook/fannie-mae-publishes-october-2026-economic-and-housing-outlook",
+      "source": "Fannie Mae Economic and Housing Outlook",
+      "url": "https://www.fanniemae.com/news/press-releases/fannie-mae-publishes-november-2026-economic-and-housing-outlook",
       "url_http_status": 404,
       "url_note": null,
-      "draft_check": null,
+      "draft_check": "draft-check skipped (url http 404)",
       "inflation_basis": "CPI",
-      "notes": "Specific forecast figures for GDP, unemployment, Fed Funds rate, and S&P 500 target for 2026 and 2027 were not found in the provided snippets. The inflation figure of 3.7% is for September 2026, not a full-year forecast.",
-      "values": {}
+      "notes": "The provided search results indicate that the most recent publication available as of December 02, 2026, is the November 2026 Economic and Housing Outlook. The GDP forecast for 2026 is explicitly stated as 1.5% for 2027, implying a slowdown from 2026. However, the exact GDP growth percentage for 2026 is not explicitly stated in the provided snippets. The report dated November 16, 2026, mentions that the ESR Group believes the Federal Reserve will execute rate hikes, driving CPI inflation down to 3.1% in Q1 2027, 2.1% in Q2 and Q3, and 1.6% in Q4. This implies that the inflation for 2026 would be higher than these quarterly averages for 2027. However, a specific annual CPI or PCE inflation percentage for 2026 is not directly provided. Similarly, unemployment rates, year-end Fed funds rates, and S&P 500 year-end targets for 2026 are not explicitly stated in the provided snippets.",
+      "values": {
+        "gdp": {
+          "2026": {
+            "value": 1.5,
+            "quote": "The ESR Group forecasts real GDP growth to slow from 2.2 percent in 2026 to 1.5 percent in 2027."
+          }
+        }
+      }
+    },
+    {
+      "id": "kpmg",
+      "name": "KPMG Economics",
+      "kind": "house",
+      "status": "stale",
+      "as_of": "2026-11",
+      "prior_as_of": "2026-06",
+      "source": "Fall 2026 economic outlook",
+      "url": "https://kpmg.com/us/en/home/insights/2026/11/fall-2026-economic-outlook.html",
+      "url_http_status": 404,
+      "url_note": null,
+      "draft_check": "draft-check skipped (url http 404)",
+      "inflation_basis": "unknown",
+      "notes": "The report is dated November 11, 2026, and the forecasts are for the US economy.",
+      "values": {
+        "gdp": {
+          "2026": {
+            "value": 2.4,
+            "quote": "Our colleagues at KPMG U.S. expect U.S. growth to come in at 2.4% and 2.6% in 2026 and 2027, respectively."
+          }
+        }
+      }
+    },
+    {
+      "id": "goldman_sachs",
+      "name": "Goldman Sachs Research",
+      "kind": "house",
+      "status": "stale",
+      "as_of": "2026-11",
+      "prior_as_of": "2026-07",
+      "source": "US Economics Outlook: The End of the Inflation Shocks",
+      "url": "https://newsfilter.io/interviews/us-midyear-outlook-geopolitical-shocks-the-new-fed-era-and-growth-4b19fb86c66e55db82db7b8a007e1abd",
+      "url_http_status": 200,
+      "url_note": "resolved grounding redirect to publisher URL",
+      "draft_check": "draft-check: 1 quote(s) found, 1 not in source",
+      "inflation_basis": "PCE",
+      "notes": "The report \"US Economics Outlook: The End of the Inflation Shocks\" was published in November 2026. The S&P 500 target is for the next 12 months from the report's publication date. The GDP forecast is for the remainder of 2026.",
+      "values": {
+        "gdp": {
+          "2026": {
+            "value": 2.0,
+            "quote": "GDP Outlook: Real GDP growth is forecast at 2% for the remainder of the year, slightly below potential (2.5%), driven by weaker consumption and housing offset by strong business investment.",
+            "draft_check": "quote_found",
+            "qualifier": "below"
+          }
+        },
+        "sp500_target": {
+          "2026": {
+            "value": 8700,
+            "quote": "Goldman Sachs forecasts the S&P 500 to reach 8,700 over the next 12 months (22.4% total return)",
+            "draft_check": "QUOTE_NOT_IN_SOURCE"
+          }
+        }
+      }
     },
     {
       "id": "yardeni",
@@ -25,18 +87,18 @@
       "status": "stale",
       "as_of": "2026-11",
       "prior_as_of": "2026-05",
-      "source": "US MARKETS CALL: Below The Calm Deep Blue Sea",
-      "url": "https://www.yardeniquicktakes.com/us-markets-call-below-the-calm-deep-blue-sea/",
+      "source": "Yardeni Forecasts S&P 500 at 7,500 by End of 2026 and Up to 9,000 in 2027",
+      "url": "https://primexbt.com/news/yardeni-forecasts-sp-500-at-7500-by-end-of-2026-and-up-to-9000-in-2027/",
       "url_http_status": 200,
-      "url_note": "resolved grounding redirect to publisher URL",
+      "url_note": null,
       "draft_check": "draft-check: 1 quote(s) found, 0 not in source",
       "inflation_basis": "unknown",
-      "notes": "The report is dated November 15, 2026. The S&P 500 target is for year-end 2026.",
+      "notes": "The report focuses on S&P 500 targets and does not explicitly mention real US GDP %, CPI or PCE inflation %, or unemployment % for 2026 or 2027. The Fed Funds rate is also not mentioned.",
       "values": {
         "sp500_target": {
           "2026": {
-            "value": 7900,
-            "quote": "We think it is set for another rally that should take it up to 7,900 by the end of this year.",
+            "value": 7500,
+            "quote": "Strategist Ed Yardeni forecasts the S&P 500 will end 2026 at 7,500 and reach 8,500 to 9,000 by the end of 2027.",
             "draft_check": "quote_found"
           }
         }
