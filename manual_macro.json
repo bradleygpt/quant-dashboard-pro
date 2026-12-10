@@ -1,21 +1,25 @@
 {
-  "fetched_utc": "2026-12-09T00:37:39.356636+00:00",
-  "fetched_human": "2026-12-09 00:37 UTC",
+  "fetched_utc": "2026-12-10T04:59:14.617169+00:00",
+  "fetched_human": "2026-12-10 04:59 UTC",
   "source": "grounded Gemini web search (ISM releases + ICI weekly MMF)",
   "ism_mfg": {
     "value": 55.4,
     "ref_month": "2026-11",
-    "source": "ISM\u00ae Manufacturing PMI\u00ae Report (December 01, 2026)"
+    "source": "ISM\u00ae Manufacturing PMI\u00ae Report (December 01, 2026)",
+    "_stale": true
   },
   "ism_svcs": {
     "value": 55.8,
     "ref_month": "2026-11",
-    "source": "ISM Services PMI (December 03, 2026)"
+    "source": "ISM Services PMI (December 03, 2026)",
+    "_stale": true
   },
   "mmf_total_t": {
     "value": 8.08,
     "as_of": "2026-12-02",
-    "source": "Investment Company Institute (December 03, 2026)"
+    "source": "Investment Company Institute (December 03, 2026)",
+    "_stale": true
   },
-  "status": "ok"
+  "status": "failed",
+  "error": "No JSON found: "
 }
