@@ -56,6 +56,17 @@ from etf_center import PORTFOLIO_TEMPLATES, get_portfolio_template, list_templat
 from risk_metrics import compute_full_metrics, daily_returns_from_prices, current_drawdown_pct, format_sharpe, format_drawdown
 from prediction_market_tab import render_prediction_market_tab
 
+# Home, Market Regime and the Sentiment section all show these. st.tabs runs every tab
+# body on every rerun, so uncached they were downloaded three times per interaction
+# (10 full index histories + VIX + Wilshire) and the three Fear & Greed gauges could
+# disagree. One cached copy per 10 minutes serves all three.
+@st.cache_data(ttl=600,show_spinner=False)
+def _cached_index_data(): return fetch_index_data()
+@st.cache_data(ttl=600,show_spinner=False)
+def _cached_vix_data(): return fetch_vix_data()
+@st.cache_data(ttl=600,show_spinner=False)
+def _cached_buffett_indicator(): return fetch_buffett_indicator()
+
 # ═══════════════════════════════════════════════════════════════════
 # Display rating helper - handles "Insufficient Data" relabel for
 # Strong Sell picks with sparse pillar coverage.
@@ -459,7 +470,7 @@ with tab_home:
 
     # Top-line market metrics
     with st.spinner("Loading market overview..."):
-        hm_index=fetch_index_data();hm_vix=fetch_vix_data();hm_breadth=compute_market_breadth(scored_df);hm_buffett=fetch_buffett_indicator()
+        hm_index=_cached_index_data();hm_vix=_cached_vix_data();hm_breadth=compute_market_breadth(scored_df);hm_buffett=_cached_buffett_indicator()
         hm_fg=compute_fear_greed(hm_vix,hm_breadth,hm_index,hm_buffett)
 
     st.markdown("#### Market Health")
@@ -672,10 +683,10 @@ with tab_regime:
 
     # Compute Fear & Greed for snapshot context
     macro_fg_data = compute_fear_greed(
-        fetch_vix_data(),
+        _cached_vix_data(),
         compute_market_breadth(scored_df) if scored_df is not None else None,
-        fetch_index_data(),
-        fetch_buffett_indicator(),
+        _cached_index_data(),
+        _cached_buffett_indicator(),
     )
 
     macro_top_cols = st.columns(4)
@@ -897,7 +908,7 @@ with tab_regime:
     st.caption("Fast-moving positioning indicators: Fear & Greed, VIX, breadth, PGI.")
 
     with st.spinner("Fetching live market data..."):
-        index_data=fetch_index_data();vix_data=fetch_vix_data();breadth_data=compute_market_breadth(scored_df);buffett_data=fetch_buffett_indicator()
+        index_data=_cached_index_data();vix_data=_cached_vix_data();breadth_data=compute_market_breadth(scored_df);buffett_data=_cached_buffett_indicator()
         fear_greed=compute_fear_greed(vix_data,breadth_data,index_data,buffett_data)
     fg1,fg2=st.columns([1,1])
     with fg1: st.plotly_chart(make_gauge(fear_greed["score"],"Fear & Greed",0,100),use_container_width=True,key="fg_g")
