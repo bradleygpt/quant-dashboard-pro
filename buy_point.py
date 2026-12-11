@@ -113,7 +113,7 @@ def compute_buy_point(ticker: str, scored_df: pd.DataFrame = None, fair_value: f
                 from fairvalue import compute_fair_value
                 # same price as everything else in this result (not scored_df's cached one)
                 fv_result = compute_fair_value(ticker, scored_df, current_price=current_price)
-                if "error" not in fv_result:
+                if "error" not in fv_result and (fv_result.get("composite_fair_value") or 0) > 0:
                     fv = fv_result["composite_fair_value"]
                     fv_buy = fv * 0.90
                     components["Fair Value Discount"] = {
