@@ -260,17 +260,26 @@ def compute_fear_greed(vix_data: dict, breadth_data: dict, index_data: list, buf
     })
 
     # 5. S&P 500 Distance from ATH
-    sp_distance = 0
-    for idx in index_data:
-        if idx["name"] == "S&P 500":
-            sp_distance = idx["distance_from_ath_pct"]
+    # A failed ^GSPC fetch used to leave sp_distance at 0, i.e. "at the all-time high",
+    # which scored the maximum 100 and pushed the gauge 15 points toward Greed. Missing
+    # data is neutral (50, "N/A"), like the other components.
+    sp_distance = None
+    for idx in index_data or []:
+        if idx.get("name") == "S&P 500":
+            sp_distance = idx.get("distance_from_ath_pct")
             break
-    sp_score = max(0, min(100, 100 + (sp_distance * 3.33)))
-    components.append({
-        "name": "S&P 500 vs All-Time High", "score": round(sp_score, 1), "weight": 0.15,
-        "value": f"{sp_distance:+.1f}%",
-        "interpretation": "Near ATH" if sp_distance > -5 else "Correction" if sp_distance > -15 else "Bear Market"
-    })
+    if sp_distance is None:
+        components.append({
+            "name": "S&P 500 vs All-Time High", "score": 50, "weight": 0.15,
+            "value": "N/A", "interpretation": "N/A"
+        })
+    else:
+        sp_score = max(0, min(100, 100 + (sp_distance * 3.33)))
+        components.append({
+            "name": "S&P 500 vs All-Time High", "score": round(sp_score, 1), "weight": 0.15,
+            "value": f"{sp_distance:+.1f}%",
+            "interpretation": "Near ATH" if sp_distance > -5 else "Correction" if sp_distance > -15 else "Bear Market"
+        })
 
     # 6. Buffett Indicator
     buff_score = 50

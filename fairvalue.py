@@ -109,6 +109,15 @@ def compute_fair_value(ticker: str, scored_df: pd.DataFrame, raw_cache: dict = N
     if not methods:
         return {"ticker": ticker, "current_price": price, "error": "Insufficient data.", "methods": {}}
 
+    # The method helpers derive EPS / sales / book per share from the cached price and the
+    # cached multiples (measured together), but each method's premium/discount must be
+    # measured against the price this call shows, or Method Details disagrees with the
+    # headline Current price whenever a current_price override is passed.
+    for md in methods.values():
+        mfv = md.get("fair_value")
+        if mfv and mfv > 0 and np.isfinite(mfv):
+            md["premium_discount_pct"] = round((price / mfv - 1) * 100, 1)
+
     weights = {"PEG Fair Value": 0.30, "Earnings Capitalization": 0.25, "Analyst Consensus": 0.20, "ML 12-Month Target": 0.20}
     for mn in methods:
         if "Quality-Adj" in mn: weights[mn] = 0.25
@@ -122,8 +131,15 @@ def compute_fair_value(ticker: str, scored_df: pd.DataFrame, raw_cache: dict = N
             if 0.2 < ratio < 3.0:  # Tighter sanity bounds
                 wsum += fv * w; tw += w
 
-    composite = wsum / tw if tw > 0 else 0
-    pd_pct = ((price - composite) / composite * 100) if composite > 0 else 0
+    if tw <= 0:
+        # Every method was outside the 0.2x-3x sanity band. Say so instead of returning a
+        # $0 composite, which read as "Fairly Valued" at +0.0% and fed a $0 component into
+        # the buy point.
+        return {"ticker": ticker, "current_price": round(price, 2),
+                "error": "No fair-value method passed the sanity checks.",
+                "methods": methods, "num_methods_used": 0}
+    composite = wsum / tw
+    pd_pct = (price - composite) / composite * 100
 
     # Wider bands: Fairly Valued from -15% to +25%
     if pd_pct < -30: verdict, vc = "Deeply Undervalued", "#00C805"

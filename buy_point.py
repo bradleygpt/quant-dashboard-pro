@@ -73,7 +73,7 @@ def compute_buy_point(ticker: str, scored_df: pd.DataFrame = None, fair_value: f
         components = {}
 
         # ── Component 1: Bollinger Band Lower (30%) ────────────────
-        bb = _bollinger_bands(close)
+        bb = _bollinger_bands(close, current=current_price)
         if bb:
             components["Bollinger Lower Band"] = {
                 "price": bb["lower"],
@@ -111,8 +111,9 @@ def compute_buy_point(ticker: str, scored_df: pd.DataFrame = None, fair_value: f
         elif scored_df is not None and ticker in scored_df.index:
             try:
                 from fairvalue import compute_fair_value
-                fv_result = compute_fair_value(ticker, scored_df)
-                if "error" not in fv_result:
+                # same price as everything else in this result (not scored_df's cached one)
+                fv_result = compute_fair_value(ticker, scored_df, current_price=current_price)
+                if "error" not in fv_result and (fv_result.get("composite_fair_value") or 0) > 0:
                     fv = fv_result["composite_fair_value"]
                     fv_buy = fv * 0.90
                     components["Fair Value Discount"] = {
@@ -188,7 +189,10 @@ def compute_buy_point(ticker: str, scored_df: pd.DataFrame = None, fair_value: f
         return {"error": f"Error computing buy point: {str(e)}"}
 
 
-def _bollinger_bands(close: pd.Series, window: int = 20, num_std: float = 2.0) -> dict | None:
+def _bollinger_bands(close: pd.Series, window: int = 20, num_std: float = 2.0,
+                     current: float | None = None) -> dict | None:
+    """Bands from the close history; position measured at `current` when given (the explicit
+    current price), else at the last close."""
     if len(close) < window:
         return None
     sma = float(close.rolling(window).mean().iloc[-1])
@@ -197,7 +201,8 @@ def _bollinger_bands(close: pd.Series, window: int = 20, num_std: float = 2.0) -
         return None
     upper = sma + (num_std * std)
     lower = sma - (num_std * std)
-    current = float(close.iloc[-1])
+    if current is None or not current > 0:
+        current = float(close.iloc[-1])
     if upper > lower:
         position = ((current - lower) / (upper - lower)) * 100
         position = max(0, min(100, position))

@@ -31,27 +31,38 @@ def _sec_headers():
     }
 
 
+# st.cache_data does not cache a call that raises. The cached helpers below raise on
+# transient failures (timeouts, 429s, empty responses) and the public wrappers turn
+# that into the old return values, so a single SEC hiccup is retried on the next call
+# instead of being cached as "no data" for a day or a week.
+
 @st.cache_data(ttl=86400 * 7, show_spinner=False)
+def _ticker_to_cik_map_cached():
+    url = "https://www.sec.gov/files/company_tickers.json"
+    resp = requests.get(url, headers=_sec_headers(), timeout=20)
+    resp.raise_for_status()
+    data = resp.json()
+    # Format: { "0": {"cik_str": 320193, "ticker": "AAPL", "title": "Apple Inc."}, ... }
+    ticker_to_cik = {}
+    for entry in data.values():
+        ticker = entry.get("ticker", "").upper()
+        cik = entry.get("cik_str")
+        if ticker and cik:
+            # CIK must be 10 digits zero-padded for company-facts URL
+            ticker_to_cik[ticker] = str(cik).zfill(10)
+    if not ticker_to_cik:
+        raise ValueError("SEC company_tickers.json returned no tickers")
+    return ticker_to_cik
+
+
 def get_ticker_to_cik_map():
     """
     Fetch SEC's master company tickers file. Maps ticker symbols to CIK numbers.
-    Cached for 7 days since this rarely changes.
+    Cached for 7 days since this rarely changes; a failed fetch returns {} uncached.
     """
-    url = "https://www.sec.gov/files/company_tickers.json"
     try:
-        resp = requests.get(url, headers=_sec_headers(), timeout=20)
-        resp.raise_for_status()
-        data = resp.json()
-        # Format: { "0": {"cik_str": 320193, "ticker": "AAPL", "title": "Apple Inc."}, ... }
-        ticker_to_cik = {}
-        for entry in data.values():
-            ticker = entry.get("ticker", "").upper()
-            cik = entry.get("cik_str")
-            if ticker and cik:
-                # CIK must be 10 digits zero-padded for company-facts URL
-                ticker_to_cik[ticker] = str(cik).zfill(10)
-        return ticker_to_cik
-    except Exception as e:
+        return _ticker_to_cik_map_cached()
+    except Exception:
         return {}
 
 
@@ -62,22 +73,25 @@ def get_cik_for_ticker(ticker):
 
 
 @st.cache_data(ttl=86400, show_spinner=False)
+def _fetch_company_facts_cached(ticker, cik):
+    url = f"https://data.sec.gov/api/xbrl/companyfacts/CIK{cik}.json"
+    resp = requests.get(url, headers=_sec_headers(), timeout=20)
+    if resp.status_code == 404:
+        return {"error": f"SEC has no XBRL data for {ticker} (CIK {cik})"}   # a real answer: cache it
+    resp.raise_for_status()                                                  # transient: raise, don't cache
+    return resp.json()
+
+
 def fetch_company_facts(ticker):
     """
     Fetch company facts JSON from SEC for a ticker.
-    Returns the full XBRL facts dict or {"error": msg}.
+    Returns the full XBRL facts dict or {"error": msg}. Transient failures are not cached.
     """
     cik = get_cik_for_ticker(ticker)
     if not cik:
         return {"error": f"Ticker {ticker} not found in SEC database (may be foreign or recently listed)"}
-
-    url = f"https://data.sec.gov/api/xbrl/companyfacts/CIK{cik}.json"
     try:
-        resp = requests.get(url, headers=_sec_headers(), timeout=20)
-        if resp.status_code == 404:
-            return {"error": f"SEC has no XBRL data for {ticker} (CIK {cik})"}
-        resp.raise_for_status()
-        return resp.json()
+        return _fetch_company_facts_cached(ticker, cik)
     except Exception as e:
         return {"error": f"SEC fetch failed: {str(e)[:200]}"}
 

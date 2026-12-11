@@ -38,6 +38,7 @@ from sentiment import fetch_index_data, fetch_vix_data, fetch_buffett_indicator,
 from advanced_screener import apply_advanced_filters, compute_fair_values_batch, PRESET_SCREENS, FILTERABLE_METRICS
 from etf_screener import load_etf_data, get_etf_categories, filter_etfs, get_etf_detail
 from buy_point import compute_buy_point, compute_buy_points_batch
+from price_context import resolve_price_context
 from macro import get_macro_summary, get_fed_rate_outlook, fetch_economic_calendar, fetch_yield_curve
 from swing_trader import scan_swing_candidates, get_swing_methodology, compute_swing_signals
 from ai_assistant import generate_stock_research_note, interpret_thesis, generate_doppelganger_narrative, generate_portfolio_optimization, is_ai_available, get_provider_status
@@ -54,6 +55,17 @@ from pro_charts import fetch_chart_data, compute_indicators, build_candlestick_c
 from etf_center import PORTFOLIO_TEMPLATES, get_portfolio_template, list_templates, calculate_template_metrics, compare_etfs, get_sector_etf_map, get_theme_etf_map, load_raw_cache, get_etf_universe
 from risk_metrics import compute_full_metrics, daily_returns_from_prices, current_drawdown_pct, format_sharpe, format_drawdown
 from prediction_market_tab import render_prediction_market_tab
+
+# Home, Market Regime and the Sentiment section all show these. st.tabs runs every tab
+# body on every rerun, so uncached they were downloaded three times per interaction
+# (10 full index histories + VIX + Wilshire) and the three Fear & Greed gauges could
+# disagree. One cached copy per 10 minutes serves all three.
+@st.cache_data(ttl=600,show_spinner=False)
+def _cached_index_data(): return fetch_index_data()
+@st.cache_data(ttl=600,show_spinner=False)
+def _cached_vix_data(): return fetch_vix_data()
+@st.cache_data(ttl=600,show_spinner=False)
+def _cached_buffett_indicator(): return fetch_buffett_indicator()
 
 # ═══════════════════════════════════════════════════════════════════
 # Display rating helper - handles "Insufficient Data" relabel for
@@ -414,7 +426,7 @@ def _load_universe_price_histories(scored_preview):
 
 
 @st.cache_data(ttl=43200,show_spinner=False)
-def load_and_score(mcap,wt,sr,preset,_file_mtime):
+def load_and_score(mcap,wt,sr,preset,file_mtime):  # file_mtime: cache-buster; an "_" prefix would make st.cache_data ignore it
     w=dict(zip(DEFAULT_PILLAR_WEIGHTS.keys(),wt));tickers=get_broad_universe(mcap)
     progress=st.progress(0,text="Loading...");raw=fetch_universe_data(tickers,mcap,lambda p,m:progress.progress(p,text=m));progress.empty()
     # First-pass score (without tier assignment)
@@ -458,7 +470,7 @@ with tab_home:
 
     # Top-line market metrics
     with st.spinner("Loading market overview..."):
-        hm_index=fetch_index_data();hm_vix=fetch_vix_data();hm_breadth=compute_market_breadth(scored_df);hm_buffett=fetch_buffett_indicator()
+        hm_index=_cached_index_data();hm_vix=_cached_vix_data();hm_breadth=compute_market_breadth(scored_df);hm_buffett=_cached_buffett_indicator()
         hm_fg=compute_fear_greed(hm_vix,hm_breadth,hm_index,hm_buffett)
 
     st.markdown("#### Market Health")
@@ -671,10 +683,10 @@ with tab_regime:
 
     # Compute Fear & Greed for snapshot context
     macro_fg_data = compute_fear_greed(
-        fetch_vix_data(),
+        _cached_vix_data(),
         compute_market_breadth(scored_df) if scored_df is not None else None,
-        fetch_index_data(),
-        fetch_buffett_indicator(),
+        _cached_index_data(),
+        _cached_buffett_indicator(),
     )
 
     macro_top_cols = st.columns(4)
@@ -896,7 +908,7 @@ with tab_regime:
     st.caption("Fast-moving positioning indicators: Fear & Greed, VIX, breadth, PGI.")
 
     with st.spinner("Fetching live market data..."):
-        index_data=fetch_index_data();vix_data=fetch_vix_data();breadth_data=compute_market_breadth(scored_df);buffett_data=fetch_buffett_indicator()
+        index_data=_cached_index_data();vix_data=_cached_vix_data();breadth_data=compute_market_breadth(scored_df);buffett_data=_cached_buffett_indicator()
         fear_greed=compute_fear_greed(vix_data,breadth_data,index_data,buffett_data)
     fg1,fg2=st.columns([1,1])
     with fg1: st.plotly_chart(make_gauge(fear_greed["score"],"Fear & Greed",0,100),use_container_width=True,key="fg_g")
@@ -1178,6 +1190,11 @@ with tab_detail:
     sel=st.selectbox("Ticker",all_t,index=di,format_func=lambda x:f"{x} -- {scored_df.loc[x,'shortName']}" if x in scored_df.index else x,key="det_sel")
     if sel and sel in scored_df.index:
         row=scored_df.loc[sel];detail=get_pillar_detail(sel,scored_df,sector_stats)
+        # ONE price for the whole page: fetch the 1y history once and hand the same
+        # current_price to the header, the AI review context, Fair Value and Buy Point
+        # (and the same history to Buy Point, so it doesn't download the ticker again).
+        _price_ctx=resolve_price_context(sel,scored_df)
+        _shared_current_price=_price_ctx["current_price"]
         from earnings_calendar import earnings_emoji
         emoji = earnings_emoji(sel, days=7)
         h1,h2,h3,h4=st.columns(4)
@@ -1187,7 +1204,10 @@ with tab_detail:
             if emoji:
                 caption = f"📅 Reporting earnings within 7 days · {caption}"
             st.caption(caption)
-        with h2: st.metric("Price",f"${row.get('currentPrice',0):.2f}")
+        with h2:
+            st.metric("Price",f"${(_shared_current_price or 0):.2f}")
+            if _price_ctx["source"]=="cached": st.caption("Live price unavailable; showing the last cached price.")
+            elif _price_ctx["source"] is None: st.caption("No price available.")
         with h3: st.metric("Mkt Cap",fmt_mcap(row.get("marketCapB",0)))
         with h4: rat=row.get("overall_rating","Hold");_disp_label,_disp_color=compute_display_rating(rat,row,short=False);st.metric("Score",f"{row.get('composite_score',0):.1f}/12");st.markdown(f'<span style="background:{_disp_color};padding:4px 14px;border-radius:6px;font-weight:700;color:#111;">{_disp_label}</span>',unsafe_allow_html=True)
         st.markdown(f"**Sector:** {row.get('sector','N/A')} | **Industry:** {row.get('industry','N/A')}")
@@ -1508,7 +1528,7 @@ with tab_detail:
                                 # exist yet at this point in execution).
                                 _fv_for_review = None
                                 try:
-                                    _fv_inline = compute_fair_value(sel, scored_df)
+                                    _fv_inline = compute_fair_value(sel, scored_df, current_price=_shared_current_price)
                                     if _fv_inline and "error" not in _fv_inline:
                                         _fv_for_review = _fv_inline.get("composite_fair_value")
                                 except Exception:
@@ -1517,7 +1537,7 @@ with tab_detail:
                                     "sector": row.get("sector", "unknown"),
                                     "quant_rating": row.get("overall_rating", "Hold"),
                                     "composite_score": row.get("composite_score", 0),
-                                    "current_price": row.get("currentPrice", 0),
+                                    "current_price": _shared_current_price or row.get("currentPrice", 0),
                                     "fair_value": _fv_for_review,
                                     "buy_point": None,  # Buy point section is later; review can run without it
                                 }
@@ -1621,25 +1641,7 @@ with tab_detail:
             st.caption(f"Chart unavailable: {str(e)[:80]}")
         # Fair Value
         st.markdown("---");st.markdown("### Fair Value Analysis")
-        # === SHARED CURRENT PRICE FIX ===
-        # Fetch current price ONCE here and pass to both compute_fair_value and compute_buy_point.
-        # Prevents the FV/QBP price mismatch bug where each function fetched its own price
-        # (FV used scored_df cached price, QBP used yfinance daily close) producing 5%+ drift.
-        _shared_current_price = None
-        try:
-            import yfinance as yf
-            _yf_t = yf.Ticker(sel)
-            _yf_hist = _yf_t.history(period="5d")
-            if not _yf_hist.empty:
-                _shared_current_price = float(_yf_hist["Close"].iloc[-1])
-        except Exception:
-            _shared_current_price = None
-        # Fall back to scored_df cached price if yfinance fetch failed
-        if _shared_current_price is None or _shared_current_price <= 0:
-            try:
-                _shared_current_price = float(scored_df.loc[sel].get("currentPrice", 0))
-            except Exception:
-                _shared_current_price = None
+        # current_price comes from _price_ctx, resolved once at the top of this tab.
         fv=compute_fair_value(sel,scored_df,current_price=_shared_current_price);fv_price=None
         if "error" not in fv:
             fv_price=fv["composite_fair_value"]
@@ -1665,7 +1667,10 @@ with tab_detail:
         # Buy Point
         st.markdown("---");st.markdown("### Quant Buy Point")
         with st.spinner(f"Computing buy point..."):
-            bp=compute_buy_point(sel,scored_df,fair_value=fv_price,current_price=_shared_current_price)
+            if _price_ctx["history"] is None:
+                bp={"error":"Price history unavailable, so the buy point can't be computed right now."}
+            else:
+                bp=compute_buy_point(sel,scored_df,fair_value=fv_price,price_history=_price_ctx["history"],current_price=_shared_current_price)
         if "error" not in bp:
             bp1,bp2,bp3,bp4=st.columns(4)
             with bp1: st.metric("Current",f"${bp['current_price']:.2f}")
