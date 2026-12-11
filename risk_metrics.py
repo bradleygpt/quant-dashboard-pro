@@ -138,6 +138,28 @@ def compute_calmar_ratio(returns, periods_per_year=TRADING_DAYS_PER_YEAR):
     return float(cagr / (max_dd_pct / 100))
 
 
+def _paired_returns(stock_returns, benchmark_returns):
+    """Return (stock, benchmark) as aligned 1-D arrays.
+
+    Date-indexed Series are paired on their common dates; anything else falls back to
+    tail alignment. Pairing by position shifted every earlier day by one as soon as the
+    stock had a single missing bar (halt, late listing, data gap) and pulled beta toward 0.
+    """
+    if (isinstance(stock_returns, pd.Series) and isinstance(benchmark_returns, pd.Series)
+            and isinstance(stock_returns.index, pd.DatetimeIndex)
+            and isinstance(benchmark_returns.index, pd.DatetimeIndex)):
+        s, b = stock_returns, benchmark_returns
+        if (s.index.tz is None) != (b.index.tz is None):
+            s = s.tz_localize(None) if s.index.tz is not None else s
+            b = b.tz_localize(None) if b.index.tz is not None else b
+        joined = pd.concat([s.rename("s"), b.rename("b")], axis=1, join="inner")
+        return joined["s"].to_numpy(dtype=float), joined["b"].to_numpy(dtype=float)
+    s = np.asarray(stock_returns, dtype=float).flatten()
+    b = np.asarray(benchmark_returns, dtype=float).flatten()
+    n = min(len(s), len(b))
+    return s[len(s) - n:], b[len(b) - n:]
+
+
 def compute_beta_vs_benchmark(stock_returns, benchmark_returns):
     """
     Beta = covariance(stock, benchmark) / variance(benchmark).
@@ -146,11 +168,9 @@ def compute_beta_vs_benchmark(stock_returns, benchmark_returns):
     if stock_returns is None or benchmark_returns is None:
         return None
 
-    s = np.asarray(stock_returns).flatten()
-    b = np.asarray(benchmark_returns).flatten()
+    s, b = _paired_returns(stock_returns, benchmark_returns)
 
-    # Align lengths (use the shorter)
-    n = min(len(s), len(b))
+    n = len(s)
     if n < 30:  # Need meaningful sample
         return None
     s = s[-n:]
@@ -186,11 +206,7 @@ def compute_alpha_vs_benchmark(stock_returns, benchmark_returns,
     if beta is None:
         return None
 
-    s = np.asarray(stock_returns).flatten()
-    b = np.asarray(benchmark_returns).flatten()
-    n = min(len(s), len(b))
-    s = s[-n:]
-    b = b[-n:]
+    s, b = _paired_returns(stock_returns, benchmark_returns)
     mask = ~(np.isnan(s) | np.isnan(b))
     s = s[mask]
     b = b[mask]
@@ -237,12 +253,12 @@ def compute_full_metrics(stock_returns, benchmark_returns=None, periods_per_year
             metrics["cagr_pct"] = ((1 + cum) ** (1.0 / n_years) - 1) * 100
 
     # Beta and Alpha vs benchmark (if provided)
+    # Pass the original (date-indexed when available) series so beta/alpha pair by date.
     if benchmark_returns is not None:
-        metrics["beta"] = compute_beta_vs_benchmark(rets, benchmark_returns)
-        metrics["alpha_pct"] = (
-            compute_alpha_vs_benchmark(rets, benchmark_returns, periods_per_year=periods_per_year) * 100
-            if compute_alpha_vs_benchmark(rets, benchmark_returns, periods_per_year=periods_per_year) is not None else None
-        )
+        paired_stock = stock_returns if isinstance(stock_returns, pd.Series) else rets
+        metrics["beta"] = compute_beta_vs_benchmark(paired_stock, benchmark_returns)
+        alpha = compute_alpha_vs_benchmark(paired_stock, benchmark_returns, periods_per_year=periods_per_year)
+        metrics["alpha_pct"] = alpha * 100 if alpha is not None else None
 
     return metrics
 
