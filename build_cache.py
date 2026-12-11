@@ -422,6 +422,29 @@ def fetch_quarterly_history(t, max_quarters=12):
         return []
 
 
+def merge_quarterly_history(fresh, prev, max_quarters=12):
+    """Never let a rebuild shrink a ticker's quarterly history.
+
+    fetch_quarterly_history() returns [] on any error (a throttled
+    quarterly_income_stmt included) while the rest of fetch_stock() succeeds, so
+    the nightly rebuild used to write [] over the last-known quarters. Rules:
+      * fresh empty  -> keep prev unchanged;
+      * fresh shorter -> fresh quarters win, older prev quarters fill in behind them;
+      * result is newest first, at most max_quarters.
+    """
+    fresh = list(fresh or [])
+    prev = [q for q in (prev or []) if isinstance(q, dict) and q.get("date")]
+    if not fresh:
+        return prev[:max_quarters]
+    if not prev:
+        return fresh[:max_quarters]
+    fresh_dates = {str(q.get("date")) for q in fresh}
+    oldest_fresh = min(fresh_dates)
+    older = [q for q in prev if str(q["date"]) < oldest_fresh and str(q["date"]) not in fresh_dates]
+    older.sort(key=lambda q: str(q["date"]), reverse=True)
+    return (fresh + older)[:max_quarters]
+
+
 def _retry(fn, tries=3, base_delay=1.5):
     """Retry a yfinance call through transient rate-limit/session failures.
     Reduces wholesale drops when Yahoo throttles a batch (a recurring cause of
@@ -614,6 +637,12 @@ def fetch_stock(ticker):
             upside = round((target - cur) / cur, 4) if target and cur and cur > 0 else None
         except: upside = None
 
+        fresh_qhist = fetch_quarterly_history(t)
+        prev_qhist = (PREV_CACHE.get(ticker) or {}).get("quarterly_history") or []
+        if not fresh_qhist and prev_qhist:
+            FAILS["quarterly_history_kept_prev"] += 1
+        qhist = merge_quarterly_history(fresh_qhist, prev_qhist)
+
         return {
             "ticker": ticker,
             "shortName": str(info.get("shortName", ticker))[:100],
@@ -652,7 +681,7 @@ def fetch_stock(ticker):
             "totalDebt": info.get("totalDebt"),
             "totalCash": info.get("totalCash"),
             "stockholdersEquity": info.get("stockholdersEquity"),
-            "quarterly_history": fetch_quarterly_history(t),
+            "quarterly_history": qhist,
             "lastUpdated": datetime.now().isoformat(),
         }
     except Exception as e:
