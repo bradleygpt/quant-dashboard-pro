@@ -82,8 +82,9 @@ def _get_cache_mtime():
 
 
 @st.cache_data(ttl=86400, show_spinner=False)
-def _get_broad_universe_cached(min_market_cap_b: float, _mtime: float) -> list[str]:
-    """Internal cached version. _mtime invalidates cache when file updates."""
+def _get_broad_universe_cached(min_market_cap_b: float, cache_mtime: float) -> list[str]:
+    """Internal cached version. cache_mtime invalidates the cache when the file updates
+    (it must not start with "_": st.cache_data does not hash underscore parameters)."""
     data = _load_cache()
     if data:
         return sorted(data.keys())
@@ -223,8 +224,9 @@ def _fetch_single_live(ticker: str) -> dict | None:
 
 
 @st.cache_data(ttl=3600, show_spinner=False)
-def _fetch_single_ticker_cached(ticker: str, _mtime: float) -> dict | None:
-    """Internal cached version. _mtime invalidates cache when file updates."""
+def _fetch_single_ticker_cached(ticker: str, cache_mtime: float) -> dict | None:
+    """Internal cached version. cache_mtime invalidates the cache when the file updates
+    (it must not start with "_": st.cache_data does not hash underscore parameters)."""
     data = _load_cache()
     if ticker in data:
         return data[ticker]

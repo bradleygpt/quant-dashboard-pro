@@ -415,7 +415,7 @@ def _load_universe_price_histories(scored_preview):
 
 
 @st.cache_data(ttl=43200,show_spinner=False)
-def load_and_score(mcap,wt,sr,preset,_file_mtime):
+def load_and_score(mcap,wt,sr,preset,file_mtime):  # file_mtime: cache-buster; an "_" prefix would make st.cache_data ignore it
     w=dict(zip(DEFAULT_PILLAR_WEIGHTS.keys(),wt));tickers=get_broad_universe(mcap)
     progress=st.progress(0,text="Loading...");raw=fetch_universe_data(tickers,mcap,lambda p,m:progress.progress(p,text=m));progress.empty()
     # First-pass score (without tier assignment)
