@@ -1,165 +1,150 @@
 {
-  "last_updated_utc": "2026-12-10T00:40:19.638317+00:00",
-  "last_updated_human": "2026-12-10 00:40 UTC",
+  "last_updated_utc": "2026-12-11T03:06:33.455529+00:00",
+  "last_updated_human": "2026-12-11 03:06 UTC",
   "market_context": {
-    "spy_price": 724.75,
-    "sp500_level": 7247.5,
-    "btc_price": 50025.78125,
-    "eth_price": 1499.6300048828125
+    "spy_price": 703.5,
+    "sp500_level": 7035.0,
+    "btc_price": 46375.98828125,
+    "eth_price": 1439.4200439453125
   },
   "equity": {
     "commentators": [
       {
-        "name": "Savita Subramanian",
-        "firm": "Bank of America",
-        "stance": "Bearish",
-        "key_quote": "Bank of America's Savita Subramanian has delivered a sobering outlook for the S&P 500, projecting it will reach just 7,100 by the end of 2026.",
-        "quote_source": "Bank of America Report / Vertex AI Search",
-        "quote_date": "December 15, 2025",
-        "key_views": [
-          "Expects valuation multiple compression due to AI-heavy stock pressure.",
-          "Warns AI-driven job losses could hurt consumption.",
-          "Recommends overweighting consumer staples and underweighting consumer discretionary."
-        ],
-        "price_target_or_view": "S&P 500 target of 7,100 for end of 2026 (below current ~7,248)"
-      },
-      {
         "name": "Tom Lee",
         "firm": "Fundstrat Global Advisors",
         "stance": "Bearish",
-        "key_quote": "Tom Lee, Head of Research at Fundstrat Global Advisors, recently reaffirmed his S&P 500 target of 7,700 by the end of 2026.",
-        "quote_source": "Fundstrat Global Advisors Report / Vertex AI Search",
+        "key_quote": "We think the market will have to go through a wave of skepticism and adaptation to a new Fed in 2026.",
+        "quote_source": "MarketWatch / Vimeo",
         "quote_date": "December 11, 2025",
         "key_views": [
-          "Anticipates a dovish Federal Reserve leading to interest rate cuts.",
-          "Believes AI and energy infrastructure will drive robust corporate earnings.",
-          "Notes a 'wall of skepticism' that could fuel further inflows."
+          "S&P 500 to reach 7,700 by end of 2026.",
+          "Bull market to extend into its fourth year.",
+          "Dovish Federal Reserve and AI-driven productivity gains as key drivers."
         ],
-        "price_target_or_view": "S&P 500 target of 7,700 by end of 2026 (above current ~7,248)",
-        "_validation_warning": "Stance auto-corrected: target 500 implies -93.1% downside from current ~7,248, conflicts with 'Bullish' stance."
+        "price_target_or_view": "S&P 500 target of 7,700 for end of 2026",
+        "_validation_warning": "Stance auto-corrected: target 500 implies -92.9% downside from current ~7,035, conflicts with 'Bullish' stance."
+      },
+      {
+        "name": "Savita Subramanian",
+        "firm": "Bank of America",
+        "stance": "Cautious",
+        "key_quote": "I still see problems with the index itself, and described the market as 'a market that is tough to trade.'",
+        "quote_source": "Bloomberg",
+        "quote_date": "December 10, 2026",
+        "key_views": [
+          "Aging demographics and corporate capital requirements will slow S&P 500 index buying.",
+          "Concerns over durability of AI investment cycle and passive index complacency.",
+          "Lowest 2027 S&P 500 target on Wall Street."
+        ],
+        "price_target_or_view": "Lowest 2027 S&P 500 target of 7,800"
       },
       {
         "name": "Mike Wilson",
         "firm": "Morgan Stanley",
         "stance": "Bearish",
-        "key_quote": "Morgan Stanley's Chief U.S. Equity Strategist Mike Wilson said the U.S. stock market launched a new cyclical bull market in November.",
-        "quote_source": "Morgan Stanley Report / Vertex AI Search",
-        "quote_date": "December 9, 2026",
+        "key_quote": "A new cyclical bull just started, I think, in November.",
+        "quote_source": "CNBC",
+        "quote_date": "December 8, 2026",
         "key_views": [
-          "Believes a new cyclical bull market began in November.",
-          "Expects AI capital spending to remain strong.",
-          "Underestimated earnings growth among non-AI companies."
+          "Declared the S&P 500 correction over.",
+          "Expects a powerful move into year-end or early 2027.",
+          "Recommends rotating into cyclical and high-beta stocks."
         ],
-        "price_target_or_view": "S&P 500 target of 8,700 by June 2027 (above current ~7,248)",
-        "_validation_warning": "Stance auto-corrected: target 500 implies -93.1% downside from current ~7,248, conflicts with 'Bullish' stance."
+        "price_target_or_view": "2027 year-end target of 8,700 for the S&P 500",
+        "_validation_warning": "Stance auto-corrected: target 2,027 implies -71.2% downside from current ~7,035, conflicts with 'Bullish' stance."
       },
       {
         "name": "David Rosenberg",
         "firm": "Rosenberg Research",
         "stance": "Bearish",
-        "key_quote": "David Rosenberg said 2026 is shaping up as a year when valuation discipline, liquidity awareness, and downside protection may matter more than momentum-driven returns.",
-        "quote_source": "Rosenberg Research / Kitco News",
+        "key_quote": "The biggest risk ahead isn't volatility, it's misreading this cycle and staying positioned for an economy that no longer exists.",
+        "quote_source": "Kitco News",
         "quote_date": "December 30, 2025",
         "key_views": [
-          "Warns of a 'silent' economic contraction masked by government hiring and a stock market bubble.",
-          "Highlights the '6th Mega Bubble of the last 100 years' with Shiller PE ratio at 40x.",
-          "Favors defensive assets and gold due to central bank reserve reallocation."
+          "Markets are propped up by the S&P 500's wealth effect.",
+          "Valuation discipline, liquidity awareness, and downside protection may matter more than momentum.",
+          "Extreme investor positioning is a risk heading into 2026."
         ],
-        "price_target_or_view": "Suggests a bear-market scenario where S&P 500 could fall to 5,500 by late 2027 or early 2028."
+        "price_target_or_view": "Warns of a '6th Mega Bubble' and favors defensive assets."
       },
       {
         "name": "Lisa Shalett",
         "firm": "Morgan Stanley Wealth Management",
         "stance": "Neutral",
-        "key_quote": "The Federal Reserve's upcoming interest rate hike may be the last one investors see for some time, according to Lisa Shalett.",
-        "quote_source": "Morgan Stanley Wealth Management / CNBC",
+        "key_quote": "I don't think that we need another performative drawdown. The equity markets have pulled back significantly.",
+        "quote_source": "CNBC",
         "quote_date": "December 8, 2026",
         "key_views": [
+          "Fed's upcoming rate hike may be the last for some time.",
           "Financial conditions have already tightened significantly.",
-          "Economic data should soon reflect a cooling economy.",
-          "Believes stocks will end the year higher despite declining earnings growth estimates."
+          "Confident stocks will end the year higher despite declining earnings growth estimates."
         ],
-        "price_target_or_view": "Forecasts S&P 500 in the 7,500 to 7,800 range for 2026."
+        "price_target_or_view": "Forecasts S&P 500 toward 7,500 to 7,800 range in 2026."
       },
       {
         "name": "Brian Belski",
         "firm": "Humilis Investment Strategies",
         "stance": "Bearish",
-        "key_quote": "Brian Belski maintains a year-end target of 7,000 for the S&P 500, signalling modest gains.",
-        "quote_source": "Humilis Investment Strategies / BNN Bloomberg",
-        "quote_date": "November 4, 2025",
+        "key_quote": "We think small cap value dividend growth are going to work in combination with GARP.",
+        "quote_source": "Bloomberg Radio",
+        "quote_date": "December 4, 2026",
         "key_views": [
-          "Expects a short-term pause in the market after strong performance.",
-          "Advises trimming gold and rebalancing toward diversified U.S. equities.",
-          "Sees normalization of returns in 2026-2027 with high single-digit to low double-digit performance."
+          "Maintains a year-end target of 7,000 for the S&P 500.",
+          "Expects a broadening out theme with small cap value and dividend growth working.",
+          "Believes margins can stabilize even with diminished revenue growth."
         ],
-        "price_target_or_view": "S&P 500 target of 7,000 by end of 2025, and 7,300-7,500 for year-end 2026.",
-        "_validation_warning": "Stance auto-corrected: target 500 implies -93.1% downside from current ~7,248, conflicts with 'Cautiously Bullish' stance."
+        "price_target_or_view": "S&P 500 target of 7,000 for year-end 2026",
+        "_validation_warning": "Stance auto-corrected: target 500 implies -92.9% downside from current ~7,035, conflicts with 'Bullish' stance."
       },
       {
-        "name": "Liz Ann Sonders",
-        "firm": "Charles Schwab",
+        "name": "Lance Roberts",
+        "firm": "RIA Advisors",
         "stance": "Neutral",
-        "key_quote": "Liz Ann Sonders flagged a striking comparison: S&P 500 earnings climbed more than 50% year-over-year in Q2 2026, yet consensus calls for only about 4% in Q2 2027.",
-        "quote_source": "Charles Schwab Outlook / Longbridge",
-        "quote_date": "December 2, 2026",
+        "key_quote": "Technology stocks are leading a renewed market rally as investors rotate from defensive value stocks back into growth.",
+        "quote_source": "Substack",
+        "quote_date": "December 1, 2026",
         "key_views": [
-          "Highlights a significant slowdown in the pace of profit growth.",
-          "Believes the broadening out trade has legs.",
-          "Notes that while index drawdowns are smaller, average member drawdowns are larger."
+          "Examining improving market breadth, strengthening momentum, and renewed money flows into technology.",
+          "A sustained break above the 200-day moving average could open the door to an S&P 500 rally toward 7,600.",
+          "Rebalancing risk while watching for technical signals."
         ],
-        "price_target_or_view": "Expects a 'garden variety correction' and volatility, with a focus on broadening market leadership."
-      },
-      {
-        "name": "Mohamed El-Erian",
-        "firm": "Allianz",
-        "stance": "Cautious",
-        "key_quote": "Mohamed El-Erian told CNBC that the weak November jobs report and recent stock market volatility could make the Fed's message less hawkish than traders expect.",
-        "quote_source": "Allianz / CNBC",
-        "quote_date": "December 9, 2026",
-        "key_views": [
-          "Questions whether the market has gotten ahead of itself by pricing in too many rate hikes.",
-          "Believes the Fed may not deliver the strong warning about future rate hikes that investors expect.",
-          "Notes that technicals have sidelined fundamentals, with a surge in VIX."
-        ],
-        "price_target_or_view": "Suggests market expectations for three rate hikes may be overdone."
+        "price_target_or_view": "Potential S&P 500 rally toward 7,600"
       },
       {
         "name": "Jurrien Timmer",
         "firm": "Fidelity Investments",
         "stance": "Bearish",
-        "key_quote": "Fidelity's Jurrien Timmer cited the fear and greed index and seasonal support level to argue the S&P 500 could rise above 8,000.",
-        "quote_source": "Fidelity Investments / KuCoin",
+        "key_quote": "Earnings momentum combined with the start of a bullish seasonal period could be enough to push the index above 8,000.",
+        "quote_source": "KuCoin",
         "quote_date": "October 13, 2026",
         "key_views": [
-          "Believes earnings momentum and bullish seasonal periods could push the S&P 500 above 8,000.",
-          "Notes that corporate profit margins have reached a historic peak.",
-          "Observes that market breadth has turned positive, indicating a potential end to narrow leadership."
+          "S&P 500 could rise above 8,000.",
+          "Corporate earnings momentum and seasonal support are key drivers.",
+          "AI segment has pulled back, creating opportunities."
         ],
-        "price_target_or_view": "S&P 500 target above 8,000 by year-end 2027.",
-        "_validation_warning": "Stance auto-corrected: target 500 implies -93.1% downside from current ~7,248, conflicts with 'Bullish' stance."
+        "price_target_or_view": "S&P 500 target above 8,000",
+        "_validation_warning": "Stance auto-corrected: target 500 implies -92.9% downside from current ~7,035, conflicts with 'Bullish' stance."
       },
       {
-        "name": "Lance Roberts",
-        "firm": "Real Investment Advice",
-        "stance": "Neutral",
-        "key_quote": "Lance Roberts examines the accelerating rotation from value into growth stocks, with technology, speculative AI stocks, and momentum leading the recovery.",
-        "quote_source": "Real Investment Advice / Substack",
-        "quote_date": "December 2, 2026",
+        "name": "Stanley Druckenmiller",
+        "firm": "Duquesne Capital",
+        "stance": "Cautious",
+        "key_quote": "I can't recall another period when I had so little conviction about the outlook.",
+        "quote_source": "Seeking Alpha",
+        "quote_date": "December 8, 2026",
         "key_views": [
-          "Notes that December rallies have historically followed S&P 500 declines in prior months.",
-          "Examines the rotation from value into growth stocks.",
-          "Highlights concerns about AI capex slowdown risk not being priced in."
+          "Stepping away from the market due to low conviction.",
+          "Warns of potential for significant market collapse.",
+          "Focuses on macro backdrop, liquidity, and economy."
         ],
-        "price_target_or_view": "Focuses on technical levels and market rotation, suggesting a potential Santa Claus rally."
+        "price_target_or_view": "Expresses significant uncertainty about the market outlook."
       }
     ],
-    "synthesis": "Commentators are divided on the near-term outlook for the S&P 500. Bullish voices like Tom Lee and Mike Wilson see continued upside driven by AI, potential Fed easing, and strong earnings, with targets well above current levels. Conversely, bearish analysts like Savita Subramanian and David Rosenberg warn of overvaluation, potential economic contraction, and a fading AI-driven rally, projecting downside. Neutral and cautiously optimistic views from Lisa Shalett, Brian Belski, Liz Ann Sonders, and Mohamed El-Erian suggest a more volatile path ahead, with a focus on economic data and Fed policy.",
+    "synthesis": "This week's commentary shows a divided market outlook. Bullish sentiment, led by strategists like Tom Lee and Mike Wilson, anticipates continued gains driven by AI, potential Fed easing, and strong earnings. Conversely, cautious voices like Savita Subramanian and David Rosenberg highlight risks from valuation, slowing growth, and potential economic headwinds, suggesting a more defensive stance.",
     "themes": [
-      "AI Investment and Valuation",
-      "Federal Reserve Policy and Interest Rates",
-      "Economic Growth vs. Recession Risks",
-      "Market Breadth and Sector Rotation"
+      "AI's continued impact on earnings and market direction",
+      "Federal Reserve policy and interest rate trajectory",
+      "Market breadth and rotation between growth and value sectors"
     ]
   },
   "equity_status": "fresh",
@@ -380,5 +365,7 @@
       "Federal Reserve Monetary Policy Influence"
     ]
   },
-  "crypto_status": "fresh"
+  "crypto_status": "stale",
+  "crypto_last_fresh": "2026-12-10T00:40:19.638317+00:00",
+  "crypto_error": "No JSON found in response: "
 }
