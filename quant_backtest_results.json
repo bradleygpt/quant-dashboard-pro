@@ -1,5 +1,5 @@
 {
-  "last_run_utc": "2026-12-06T20:13:43.596262+00:00",
+  "last_run_utc": "2026-12-14T03:14:48.759557+00:00",
   "strategy_label": "TOP-25 equal-weight \u00b7 quarterly rebalance \u00b7 2011+ (EDGAR point-in-time era)",
   "source": "build_quant_backtest.py (per-preset rebuild 2026-07-02)",
   "parameters": {
@@ -19,22 +19,22 @@
     "realistic_strategy": {
       "n_periods": 62,
       "win_rate_pct": 80.64516129032258,
-      "avg_return_pct": 4.441931585230735,
-      "avg_win_pct": 8.045905869494828,
-      "avg_loss_pct": -10.574627932536321,
+      "avg_return_pct": 4.443310194826782,
+      "avg_win_pct": 8.04588829665116,
+      "avg_loss_pct": -10.56743189610813,
       "best_period_pct": 30.00198314828991,
       "worst_period_pct": -36.19684701664624,
-      "total_compounded_pct": 959.3987668851036
+      "total_compounded_pct": 960.3135146044124
     },
     "theoretical_max_strategy": {
       "n_periods": 62,
       "win_rate_pct": 100.0,
-      "avg_return_pct": 15.736118241282341,
-      "avg_win_pct": 15.736118241282341,
+      "avg_return_pct": 15.729839618997094,
+      "avg_win_pct": 15.729839618997094,
       "avg_loss_pct": 0,
       "best_period_pct": 42.36593345710005,
       "worst_period_pct": 3.5102197013155494,
-      "total_compounded_pct": 762501.7735420745
+      "total_compounded_pct": 759928.7093739539
     },
     "spy_benchmark": {
       "n_periods": 62,
@@ -46,7 +46,7 @@
       "worst_period_pct": -24.231231693867926,
       "total_compounded_pct": 428.8638272062652
     },
-    "avg_data_quality_across_run": 85.97038150433984
+    "avg_data_quality_across_run": 85.90335021196465
   },
   "presets": {
     "equal": {
@@ -63,7 +63,7 @@
         "max_dd_pct": -36.37,
         "win_rate_pct": 80.6,
         "n_periods": 62,
-        "total_compounded_pct": 959.4
+        "total_compounded_pct": 960.3
       },
       "checkpoint_returns_pct": [
         12.9371,
@@ -125,9 +125,9 @@
         -7.3364,
         27.8447,
         12.5569,
-        1.2795,
-        -0.4061,
-        6.9697,
+        1.2883,
+        -0.3197,
+        6.96,
         null,
         null
       ]
@@ -224,12 +224,12 @@
         "momentum": 0.2
       },
       "headline": {
-        "cagr_pct": 16.73,
-        "sharpe": 0.92,
+        "cagr_pct": 16.64,
+        "sharpe": 0.91,
         "max_dd_pct": -37.32,
         "win_rate_pct": 82.3,
         "n_periods": 62,
-        "total_compounded_pct": 1000.1
+        "total_compounded_pct": 987.4
       },
       "checkpoint_returns_pct": [
         11.6555,
@@ -291,9 +291,9 @@
         -6.5139,
         24.5049,
         5.3398,
-        -2.0256,
-        8.3011,
-        5.1813,
+        -2.1316,
+        7.2674,
+        5.0839,
         null,
         null
       ]
@@ -24870,8 +24870,8 @@
     {
       "date": "2025-04-01",
       "n_candidates_screened": 1315,
-      "n_qualified": 1182,
-      "avg_data_quality": 91.97123519458545,
+      "n_qualified": 1181,
+      "avg_data_quality": 91.99407281964437,
       "spy_return_pct": 10.10393722856398,
       "top_picks": [
         {
@@ -25301,8 +25301,8 @@
     {
       "date": "2025-07-01",
       "n_candidates_screened": 1317,
-      "n_qualified": 1198,
-      "avg_data_quality": 91.60684474123539,
+      "n_qualified": 1197,
+      "avg_data_quality": 91.29490392648287,
       "spy_return_pct": 7.452435269533966,
       "top_picks": [
         {
@@ -25732,8 +25732,8 @@
     {
       "date": "2025-10-01",
       "n_candidates_screened": 1317,
-      "n_qualified": 1223,
-      "avg_data_quality": 91.03025347506133,
+      "n_qualified": 1222,
+      "avg_data_quality": 90.2291325695581,
       "spy_return_pct": 2.7765722521739407,
       "top_picks": [
         {
@@ -25894,22 +25894,6 @@
             "growth": 95,
             "profitability": 80,
             "financial_health": 75
-          }
-        },
-        {
-          "ticker": "TSM",
-          "composite_score": 81.25,
-          "data_quality": 65,
-          "weight": 0.04,
-          "entry_price": 279.2900085449219,
-          "realistic_return_pct": 7.264842066156565,
-          "max_return_pct": 11.045868151260274,
-          "pillar_scores": {
-            "momentum": 90,
-            "valuation": 90,
-            "growth": 50,
-            "profitability": 95,
-            "financial_health": 90
           }
         },
         {
@@ -26135,14 +26119,30 @@
             "profitability": 80,
             "financial_health": 10
           }
+        },
+        {
+          "ticker": "NMIH",
+          "composite_score": 77.44568187530892,
+          "data_quality": 90,
+          "weight": 0.04,
+          "entry_price": 38.34000015258789,
+          "realistic_return_pct": 7.485651853058339,
+          "max_return_pct": 9.050603043539386,
+          "pillar_scores": {
+            "momentum": 54.7827275012357,
+            "valuation": 90,
+            "growth": 70,
+            "profitability": 95,
+            "financial_health": 90
+          }
         }
       ],
-      "portfolio_return_realistic": 1.279468745742221,
-      "portfolio_return_max": 13.102739653076426,
+      "portfolio_return_realistic": 1.2883011372182918,
+      "portfolio_return_max": 13.022929048767589,
       "preset_returns": {
         "equal": {
-          "realistic": 1.279468745742221,
-          "max": 13.102739653076426,
+          "realistic": 1.2883011372182918,
+          "max": 13.022929048767589,
           "n_picks": 25,
           "n_simulated": 25
         },
@@ -26153,8 +26153,8 @@
           "n_simulated": 25
         },
         "v_heavy": {
-          "realistic": -2.025622463343823,
-          "max": 8.598308624630024,
+          "realistic": -2.1316413784898476,
+          "max": 8.517713406119045,
           "n_picks": 25,
           "n_simulated": 25
         }
@@ -26164,7 +26164,7 @@
       "date": "2026-01-01",
       "n_candidates_screened": 1318,
       "n_qualified": 1224,
-      "avg_data_quality": 91.04166666666667,
+      "avg_data_quality": 90.20424836601308,
       "spy_return_pct": -4.0019272661615135,
       "top_picks": [
         {
@@ -26376,22 +26376,6 @@
           }
         },
         {
-          "ticker": "TSM",
-          "composite_score": 78.60626178648835,
-          "data_quality": 65,
-          "weight": 0.04,
-          "entry_price": 303.8900146484375,
-          "realistic_return_pct": 11.566682747752832,
-          "max_return_pct": 27.588927670059494,
-          "pillar_scores": {
-            "momentum": 79.42504714595337,
-            "valuation": 90,
-            "growth": 50,
-            "profitability": 95,
-            "financial_health": 90
-          }
-        },
-        {
           "ticker": "CLSK",
           "composite_score": 78.15306099093691,
           "data_quality": 100,
@@ -26566,14 +26550,30 @@
             "profitability": 65,
             "financial_health": 60
           }
+        },
+        {
+          "ticker": "DCOM",
+          "composite_score": 75.00654498536734,
+          "data_quality": 75,
+          "weight": 0.04,
+          "entry_price": 30.09000015258789,
+          "realistic_return_pct": 13.725493676210679,
+          "max_return_pct": 20.837488953034853,
+          "pillar_scores": {
+            "momentum": 55.026179941469366,
+            "valuation": 80,
+            "growth": 70,
+            "profitability": 95,
+            "financial_health": 50
+          }
         }
       ],
-      "portfolio_return_realistic": -0.4060760318198351,
-      "portfolio_return_max": 16.657833602039954,
+      "portfolio_return_realistic": -0.3197235946815212,
+      "portfolio_return_max": 16.38777605335897,
       "preset_returns": {
         "equal": {
-          "realistic": -0.4060760318198351,
-          "max": 16.657833602039954,
+          "realistic": -0.3197235946815212,
+          "max": 16.38777605335897,
           "n_picks": 25,
           "n_simulated": 25
         },
@@ -26584,8 +26584,8 @@
           "n_simulated": 25
         },
         "v_heavy": {
-          "realistic": 8.30105348986772,
-          "max": 21.53952920327902,
+          "realistic": 7.26743340043767,
+          "max": 21.007400771620073,
           "n_picks": 25,
           "n_simulated": 25
         }
@@ -26595,7 +26595,7 @@
       "date": "2026-04-01",
       "n_candidates_screened": 1319,
       "n_qualified": 1224,
-      "avg_data_quality": 91.31127450980392,
+      "avg_data_quality": 90.4779411764706,
       "spy_return_pct": 9.579699112808663,
       "top_picks": [
         {
@@ -26919,22 +26919,6 @@
           }
         },
         {
-          "ticker": "TSM",
-          "composite_score": 76.50081473266115,
-          "data_quality": 65,
-          "weight": 0.04,
-          "entry_price": 337.95001220703125,
-          "realistic_return_pct": 18.83709745378928,
-          "max_return_pct": 19.834293936416163,
-          "pillar_scores": {
-            "momentum": 71.0032589306446,
-            "valuation": 90,
-            "growth": 50,
-            "profitability": 95,
-            "financial_health": 90
-          }
-        },
-        {
           "ticker": "INCY",
           "composite_score": 76.49437137601501,
           "data_quality": 100,
@@ -26983,28 +26967,44 @@
           }
         },
         {
-          "ticker": "CNQ",
+          "ticker": "KRYS",
           "composite_score": 75.0,
-          "data_quality": 65,
+          "data_quality": 90,
           "weight": 0.04,
-          "entry_price": 48.72999954223633,
-          "realistic_return_pct": -2.3599378657594476,
-          "max_return_pct": 0.8824139323110028,
+          "entry_price": 258.32000732421875,
+          "realistic_return_pct": 11.083154254822714,
+          "max_return_pct": 11.083154254822714,
           "pillar_scores": {
             "momentum": 90,
-            "valuation": 80,
-            "growth": 50,
-            "profitability": 80,
-            "financial_health": 75
+            "valuation": 20,
+            "growth": 95,
+            "profitability": 95,
+            "financial_health": 90
+          }
+        },
+        {
+          "ticker": "PFS",
+          "composite_score": 74.93775816106273,
+          "data_quality": 75,
+          "weight": 0.04,
+          "entry_price": 21.15999984741211,
+          "realistic_return_pct": 5.15122949172043,
+          "max_return_pct": 8.648392896514437,
+          "pillar_scores": {
+            "momentum": 59.7510326442509,
+            "valuation": 90,
+            "growth": 55,
+            "profitability": 95,
+            "financial_health": 50
           }
         }
       ],
-      "portfolio_return_realistic": 6.969709672570731,
-      "portfolio_return_max": 10.640121917091776,
+      "portfolio_return_realistic": 6.959998638911263,
+      "portfolio_return_max": 10.600715488396174,
       "preset_returns": {
         "equal": {
-          "realistic": 6.969709672570731,
-          "max": 10.640121917091776,
+          "realistic": 6.959998638911263,
+          "max": 10.600715488396174,
           "n_picks": 25,
           "n_simulated": 25
         },
@@ -27015,8 +27015,8 @@
           "n_simulated": 25
         },
         "v_heavy": {
-          "realistic": 5.181331918548392,
-          "max": 9.357285825898225,
+          "realistic": 5.083901422161864,
+          "max": 9.320683700426207,
           "n_picks": 25,
           "n_simulated": 25
         }
@@ -27026,7 +27026,7 @@
       "date": "2026-07-01",
       "n_candidates_screened": 1319,
       "n_qualified": 1223,
-      "avg_data_quality": 91.37775960752249,
+      "avg_data_quality": 90.6050695012265,
       "spy_return_pct": null,
       "top_picks": [],
       "portfolio_return_realistic": null,
@@ -27056,7 +27056,7 @@
       "date": "2026-10-01",
       "n_candidates_screened": 1319,
       "n_qualified": 1223,
-      "avg_data_quality": 91.443172526574,
+      "avg_data_quality": 90.68683565004088,
       "spy_return_pct": null,
       "top_picks": [],
       "portfolio_return_realistic": null,
