@@ -1,161 +1,164 @@
 {
-  "last_updated_utc": "2026-12-16T04:41:07.966308+00:00",
-  "last_updated_human": "2026-12-16 04:41 UTC",
+  "last_updated_utc": "2026-12-16T19:49:35.393778+00:00",
+  "last_updated_human": "2026-12-16 19:49 UTC",
   "market_context": {
-    "spy_price": NaN,
-    "sp500_level": NaN,
-    "btc_price": 44939.76953125,
-    "eth_price": 1405.22998046875
+    "spy_price": 696.77001953125,
+    "sp500_level": 6967.7001953125,
+    "btc_price": 43645.80078125,
+    "eth_price": 1347.3499755859375
   },
   "equity": {
     "commentators": [
       {
-        "name": "Savita Subramanian",
-        "firm": "Bank of America",
+        "name": "Mike Wilson",
+        "firm": "Morgan Stanley",
         "stance": "Bearish",
-        "key_quote": "The valuation reset is the big story for next year, historically, if you look at years of really strong earnings growth, you haven't necessarily seen the strongest market gains.",
-        "quote_source": "CNBC",
-        "quote_date": "December 5, 2025",
+        "key_quote": "We think the December FOMC meeting confirmed our view that we are at peak Fed hawkishness from a rate of change standpoint.",
+        "quote_source": "Seeking Alpha",
+        "quote_date": "December 14, 2026",
         "key_views": [
-          "Expects valuation multiple compression for AI-heavy stocks.",
-          "Warns of potential AI-driven job losses hurting consumption.",
-          "Recommends overweighting consumer staples and underweighting consumer discretionary."
+          "Fed hawkishness has peaked.",
+          "Investors should buy the dip.",
+          "A new 'cyclical bull' market began in November."
         ],
-        "price_target_or_view": "S&P 500 target of 7,100 by end of 2026 (4% upside)"
-      },
-      {
-        "name": "Liz Ann Sonders",
-        "firm": "Charles Schwab",
-        "stance": "Neutral",
-        "key_quote": "The current economic and market cycle is characterized by instability rather than mere uncertainty. Inflation is likely to remain elevated.",
-        "quote_source": "Schwab Market Perspective",
-        "quote_date": "December 15, 2025",
-        "key_views": [
-          "Expects solid returns in fixed income and international stocks.",
-          "Inflation likely to remain elevated.",
-          "Volatility may increase."
-        ],
-        "price_target_or_view": "Cautious on equities, sees potential for solid year in 2026, especially for fixed income and international stocks."
+        "price_target_or_view": "S&P 500 target of 8,700",
+        "_validation_warning": "Stance auto-corrected: target 500 implies -92.8% downside from current ~6,968, conflicts with 'Bullish' stance."
       },
       {
         "name": "Tom Lee",
         "firm": "Fundstrat Global Advisors",
-        "stance": "Bullish",
-        "key_quote": "Today to me the entry point is one of the best we're going to see in a long time.",
-        "quote_source": "CNBC",
+        "stance": "Bearish",
+        "key_quote": "Fundstrat's Tom Lee believes Wall Street's painful technology stock selloff is approaching its final stages.",
+        "quote_source": "TradingView",
+        "quote_date": "December 11, 2026",
+        "key_views": [
+          "Technology stock selloff is nearing its end.",
+          "Depressed valuations and AI potential favor investors.",
+          "Expects a strong December rebound and favorable 2027."
+        ],
+        "price_target_or_view": "S&P 500 target of 8,900 by end of 2027",
+        "_validation_warning": "Stance auto-corrected: target 500 implies -92.8% downside from current ~6,968, conflicts with 'Bullish' stance."
+      },
+      {
+        "name": "Savita Subramanian",
+        "firm": "Bank of America",
+        "stance": "Cautious",
+        "key_quote": "Bank of America is not forecasting a sharp decline in U.S. stocks; it is signaling that the upside may be narrowing.",
+        "quote_source": "Gate Blog",
         "quote_date": "December 15, 2026",
         "key_views": [
-          "Believes current market weakness is less justified by fundamentals than in 2018 and 2022.",
-          "Cites lower inflation expectations and falling oil prices as positive signs.",
-          "Sees tech selloff nearing its end with attractive investment opportunities."
+          "Conditions are deteriorating on both supply and demand sides.",
+          "AI-heavy stocks may face pressure.",
+          "Upside potential may be narrowing."
         ],
-        "price_target_or_view": "Expects strong rebound in equities in December and into 2027, with potential for P/E expansion."
-      },
-      {
-        "name": "Jurrien Timmer",
-        "firm": "Fidelity",
-        "stance": "Neutral",
-        "key_quote": "Current market conditions could represent a temporary pause rather than the end of the long-term bull market.",
-        "quote_source": "X (formerly Twitter)",
-        "quote_date": "December 12, 2026",
-        "key_views": [
-          "Markets could remain in a consolidation phase unless a recession occurs.",
-          "Expects sector rotation and volatile market conditions to continue.",
-          "Believes returns could gradually move toward more typical levels."
-        ],
-        "price_target_or_view": "Cautious on the near-term, sees potential for a temporary pause in the bull market."
-      },
-      {
-        "name": "Jeremy Siegel",
-        "firm": "Wharton School",
-        "stance": "Bullish",
-        "key_quote": "That means the equity market backdrop can still be favorable\u2014falling inflation and easier policy are supportive.",
-        "quote_source": "Stocktwits",
-        "quote_date": "December 23, 2025",
-        "key_views": [
-          "2026 has ingredients for a good year for risk assets if Washington avoids disruptions.",
-          "Cooling inflation gives the Fed room to lower rates.",
-          "Productivity gains from AI are crucial for risk asset performance."
-        ],
-        "price_target_or_view": "Constructive outlook for 2026, expecting favorable equity market backdrop."
+        "price_target_or_view": "Year-end 2027 base-case target of 7,800"
       },
       {
         "name": "David Rosenberg",
         "firm": "Rosenberg Research",
         "stance": "Bearish",
-        "key_quote": "The only reason why everything looks okay is because of the stock market. It all comes down to the stock market.",
+        "key_quote": "The markets are telling you they expect the default rate to go from 6% down to 3% next year. I don't know what planet anybody is from that thinks that's going to happen.",
         "quote_source": "Kitco News",
         "quote_date": "December 30, 2025",
         "key_views": [
-          "Economy is weakening beneath the surface, masked by equity-driven wealth effects.",
-          "Markets are vulnerable due to extreme valuations and stretched sentiment.",
-          "Favors defensive assets and gold for 2026."
+          "Markets are pricing in an optimistic outcome with zero recession priced in.",
+          "Valuation discipline, liquidity awareness, and downside protection may matter more than momentum.",
+          "The economy has entered a 'silent' contraction."
         ],
-        "price_target_or_view": "Warns of a potential recession in 2026 if equity market support fades; sees extreme valuations as a bubble."
+        "price_target_or_view": "Bear-market scenario with S&P 500 potentially falling to 5500 by late 2027 or early 2028."
       },
       {
-        "name": "Mike Wilson",
-        "firm": "Morgan Stanley",
-        "stance": "Bullish",
-        "key_quote": "A new cyclical bull just started, I think, in November.",
-        "quote_source": "CNBC",
+        "name": "Jeremy Siegel",
+        "firm": "Wharton School / WisdomTree",
+        "stance": "Bearish",
+        "key_quote": "Heading into 2026, Siegel stated that his outlook for the new year remains constructive.",
+        "quote_source": "Stocktwits",
+        "quote_date": "December 23, 2025",
+        "key_views": [
+          "Cooling inflation gives the Fed more room to lower rates.",
+          "Falling inflation and easier policy are supportive of the equity market.",
+          "Productivity gains from AI are key."
+        ],
+        "price_target_or_view": "Constructive outlook for 2026, expecting positive returns.",
+        "_validation_warning": "Stance auto-corrected: target 2,026 implies -70.9% downside from current ~6,968, conflicts with 'Bullish' stance."
+      },
+      {
+        "name": "Liz Ann Sonders",
+        "firm": "Charles Schwab",
+        "stance": "Neutral",
+        "key_quote": "The current economic and market cycle is characterized by instability rather than mere uncertainty.",
+        "quote_source": "Charles Schwab",
+        "quote_date": "December 15, 2025",
+        "key_views": [
+          "Inflation is likely to remain elevated.",
+          "International stocks could be poised for another strong year.",
+          "Volatility can be used as an advantage."
+        ],
+        "price_target_or_view": "Instability in the current economic and market cycle."
+      },
+      {
+        "name": "Mohamed El-Erian",
+        "firm": "Allianz",
+        "stance": "Cautious",
+        "key_quote": "A 'tech accident' represents a significant 'fat tail' risk for markets heading into 2027.",
+        "quote_source": "Seeking Alpha",
         "quote_date": "December 10, 2026",
         "key_views": [
-          "Believes the Fed's hawkishness has peaked.",
-          "Expects a powerful move higher into year-end or early 2027.",
-          "Recommends buying the dip as financial conditions reach their apex."
+          "Markets are not pricing in the possibility of a sudden disruption from tech.",
+          "The Fed may not deliver the hawkish message investors expect.",
+          "Expects financing to become more difficult."
         ],
-        "price_target_or_view": "S&P 500 target of 8,700 (26% upside from current levels implied)."
+        "price_target_or_view": "Significant 'fat tail' risk from a 'tech accident'."
+      },
+      {
+        "name": "Lance Roberts",
+        "firm": "Lance Roberts / RIA Advisors",
+        "stance": "Cautious",
+        "key_quote": "Persistent selling pressure, negative momentum, and the market's inability to establish a higher low warrant caution.",
+        "quote_source": "BigGo Finance",
+        "quote_date": "December 15, 2026",
+        "key_views": [
+          "Investors have abandoned technology stocks in favor of defensive sectors.",
+          "Technology is extremely oversold, consumer staples are overbought.",
+          "Market breadth remains surprisingly resilient."
+        ],
+        "price_target_or_view": "Caution warranted due to persistent selling pressure and negative momentum."
+      },
+      {
+        "name": "Brian Belski",
+        "firm": "Humilis Investment Strategies",
+        "stance": "Bearish",
+        "key_quote": "We still think that we're above 8,000 next year we haven't put out our formal our formal target yet but as earnings drive the market and fundamentals drive the market this stock market's heading higher.",
+        "quote_source": "YouTube",
+        "quote_date": "December 04, 2026",
+        "key_views": [
+          "Believes in the broadening out theme with small cap value and dividend growth working.",
+          "Margins can stabilize even with diminished revenue growth.",
+          "Revisions still look pretty good."
+        ],
+        "price_target_or_view": "Expects S&P 500 to be above 8,000 next year.",
+        "_validation_warning": "Stance auto-corrected: target 500 implies -92.8% downside from current ~6,968, conflicts with 'Bullish' stance."
       },
       {
         "name": "Lisa Shalett",
         "firm": "Morgan Stanley Wealth Management",
-        "stance": "Cautiously Bullish",
-        "key_quote": "If you look at what the market has already discounted, our best guess is that there's no way the market thinks that the 14, 15, 16% consensus estimate is correct.",
-        "quote_source": "CNBC",
-        "quote_date": "December 8, 2026",
-        "key_views": [
-          "Believes stocks will end the year higher despite declining earnings growth estimates.",
-          "Market may be pricing in zero to 5% earnings growth, expecting better.",
-          "The Fed's 'put' is gone; investors should stop expecting a rescue."
-        ],
-        "price_target_or_view": "Expects stocks to end the year higher; sees 2027 as an easier year for investors."
-      },
-      {
-        "name": "Lance Roberts",
-        "firm": "RIA Advisors",
         "stance": "Neutral",
-        "key_quote": "Improving market technicals and favorable December seasonality support the potential for further recovery, but underlying liquidity risks warrant caution.",
-        "quote_source": "YouTube (Real Investment Show)",
-        "quote_date": "December 2, 2026",
+        "key_quote": "Fed rhetoric has lately been especially hawkish and \u2026 the central bank not flinching amid equity volatility signals that the 'Fed put' is likely dead under Chair Warsh.",
+        "quote_source": "Fortune",
+        "quote_date": "December 08, 2026",
         "key_views": [
-          "Market technicals are improving, with a potential for a Santa Claus rally.",
-          "Underlying liquidity risks warrant caution.",
-          "Future stock market returns won't look like the past."
+          "Sees three possible Fed hikes in the pipeline.",
+          "Inflation should start moving in the right direction by the end of the first quarter.",
+          "AI adoption projected to proceed more slowly than many forecast."
         ],
-        "price_target_or_view": "Cautiously constructive outlook for December, emphasizing quality, diversification, and valuation discipline."
-      },
-      {
-        "name": "Howard Marks",
-        "firm": "Oaktree Capital Management",
-        "stance": "Neutral",
-        "key_quote": "Forward-looking sentiment is guarded despite the strong data. The CNN equity Fear & Greed score is 35 (Fear) and the news sentiment score is -34 (Bearish Bias).",
-        "quote_source": "Daily Market Report",
-        "quote_date": "December 12, 2026",
-        "key_views": [
-          "Economy is vibrant, but outlook sentiment is guarded.",
-          "Investors are leaning toward fear, with assets potentially underpriced.",
-          "Capital markets are loose, with abundant capital for large issuers."
-        ],
-        "price_target_or_view": "Market cycle assessment indicates a leaning toward fear, suggesting attractive entry conditions."
+        "price_target_or_view": "S&P 500 to trade toward the 7,500 to 7,800 range in 2026."
       }
     ],
-    "synthesis": "Commentators are divided on the near-term outlook, with some seeing a strong rebound driven by peak Fed hawkishness and improving technicals, while others warn of economic weakening, stretched valuations, and potential AI-driven disruptions. There's a general consensus that while earnings growth may slow, the market's reaction to this slowdown and the Fed's policy path will be key.",
+    "synthesis": "Commentators are divided on the near-term outlook for the S&P 500, with a notable split between those who see peak Fed hawkishness and a buying opportunity (Wilson, Lee) and those urging caution due to deteriorating conditions and potential for narrowing upside (Subramanian, Rosenberg, El-Erian, Roberts). However, a general consensus for a positive 2026 and beyond exists, driven by expectations of falling inflation, potential Fed easing, and AI-driven productivity gains, though the pace and sustainability of these factors are debated.",
     "themes": [
-      "Peak Fed Hawkishness and Policy Pivot",
-      "AI's Impact on Valuations and Earnings",
-      "Economic Slowdown vs. Resilient Growth",
-      "Market Breadth and Rotation"
+      "Federal Reserve Policy and Interest Rates",
+      "Artificial Intelligence (AI) Impact on Earnings and Spending",
+      "Market Valuation and Earnings Growth Sustainability"
     ]
   },
   "equity_status": "fresh",
@@ -330,5 +333,7 @@
       "Developer Urgency for Post-Quantum Upgrades"
     ]
   },
-  "crypto_status": "fresh"
+  "crypto_status": "stale",
+  "crypto_last_fresh": "2026-12-16T04:41:07.966308+00:00",
+  "crypto_error": "No JSON found in response: "
 }
