@@ -1,131 +1,139 @@
 {
-  "last_updated_utc": "2026-12-15T07:26:07.005538+00:00",
-  "last_updated_human": "2026-12-15 07:26 UTC",
+  "last_updated_utc": "2026-12-16T04:41:14.334820+00:00",
+  "last_updated_human": "2026-12-16 04:41 UTC",
   "as_of_window": "December 2026",
   "risks": [
     {
-      "title": "Persistent Inflation and Higher-for-Longer Interest Rates",
+      "title": "Persistent Inflationary Pressures and Monetary Policy Tightening",
       "category": "Inflation",
       "severity": "High",
       "direction": "downside",
       "horizon": "2026",
-      "summary": "Inflation remains elevated, prompting central banks to maintain higher interest rates for an extended period. This increases borrowing costs, potentially dampening investment and consumer spending.",
-      "watch_for": "PCE price index readings, Federal Reserve's Summary of Economic Projections (SEP) for future rate hikes.",
+      "summary": "Inflation remains elevated, prompting central banks to maintain or even increase interest rates. This tight monetary policy risks slowing economic growth and increasing borrowing costs.",
+      "watch_for": "Core PCE inflation readings, Federal Reserve FOMC statements and interest rate decisions.",
       "sources": [
-        "Federal Reserve (FOMC statement, December 9, 2026)",
-        "KPMG (Economic Compass, December 10, 2026)",
-        "MUFG Research (December 9, 2026)",
-        "Wells Fargo Investment Institute (Outlook, December 10, 2026)"
+        "Federal Reserve FOMC statement (December 2026)",
+        "Federal Reserve FOMC statement (November 2026)",
+        "Federal Reserve FOMC statement (September 2026)",
+        "JPMorgan (Mid-Year Outlook 2026)",
+        "Wells Fargo Investment Institute (outlook, June 2026)",
+        "KPMG (Economic Compass, November 2026)",
+        "IMF (World Economic Outlook, October 2026)"
       ]
     },
     {
-      "title": "Geopolitical Tensions and Supply Chain Disruptions",
+      "title": "Geopolitical Fragmentation and Supply Chain Disruptions",
       "category": "Geopolitical",
       "severity": "High",
       "direction": "downside",
       "horizon": "2026",
-      "summary": "Escalating geopolitical conflicts, such as the Middle East conflict, are causing energy price shocks and disrupting global supply chains. This fuels inflation and creates uncertainty for economic activity.",
-      "watch_for": "Developments in the Middle East conflict, oil price fluctuations, reports on global trade disruptions.",
+      "summary": "Escalating geopolitical tensions, particularly the conflict in the Middle East, are leading to energy price shocks and disruptions in global supply chains, impacting inflation and economic activity.",
+      "watch_for": "Developments in the Middle East conflict, energy price fluctuations, and reports of supply chain bottlenecks.",
       "sources": [
-        "J.P. Morgan (Mid-Year Outlook 2026, May 11, 2026)",
-        "World Bank (Global Economic Prospects, November-December 2026)",
-        "IMF (World Economic Outlook, October 8, 2026)",
-        "KPMG (Global Economic and Geopolitical Outlook webcast, December 3, 2026)"
+        "World Bank (Global Economic Prospects, January 2026)",
+        "JPMorgan (Mid-Year Outlook 2026)",
+        "Wells Fargo Investment Institute (outlook, June 2026)",
+        "IMF (World Economic Outlook, October 2026)",
+        "IMF (World Economic Outlook, April 2026)",
+        "KPMG (Economic Compass, November 2026)",
+        "J.P. Morgan Private Bank (Mid-Year Outlook 2026)"
       ]
     },
     {
-      "title": "AI Boom's Uneven Impact and Potential Reckoning",
-      "category": "Markets",
+      "title": "AI Investment Boom and Potential Productivity Disappointment",
+      "category": "Growth",
       "severity": "Medium",
       "direction": "two-sided",
       "horizon": "2026",
-      "summary": "The rapid growth of AI investment is a key driver of economic activity and trade, but its benefits are unevenly distributed. Concerns exist about potential overvaluation, supply chain chokepoints, and a future reckoning if expected productivity gains do not materialize.",
-      "watch_for": "AI capital expenditure growth rates, data center investment, productivity growth figures, corporate earnings reports from AI-focused companies.",
+      "summary": "Significant investment in Artificial Intelligence is a key growth driver, but there's uncertainty about the timing and extent of productivity gains, and potential risks if AI investment returns disappoint.",
+      "watch_for": "Corporate AI capital expenditure announcements, reports on AI-driven productivity growth, and financial stability reports on AI-related debt.",
       "sources": [
-        "J.P. Morgan (Mid-Year Outlook 2026, May 11, 2026)",
-        "World Bank (Global Economic Prospects, November-December 2026)",
-        "Stanford SIEPR (US Economy 2026: What to Watch, November 23, 2026)",
-        "KPMG (Economic Compass, December 8, 2026)",
-        "IMF (World Economic Outlook, October 8, 2026)"
+        "Guggenheim Investments (Economic Outlook, September 2026)",
+        "Stanford SIEPR (US Economy 2026: What to Watch)",
+        "Wells Fargo Investment Institute (outlook, June 2026)",
+        "JPMorgan (Mid-Year Outlook 2026)",
+        "Federal Reserve Minutes (October 2026)",
+        "Stanford SIEPR (Preparing the U.S. economy for the age of AI, November 2026)"
       ]
     },
     {
-      "title": "US Fiscal Deficits and Rising Debt Servicing Costs",
+      "title": "Elevated US Fiscal Deficits and Rising Debt Levels",
       "category": "Fiscal",
       "severity": "High",
       "direction": "downside",
-      "horizon": "2026",
-      "summary": "The US faces significant and growing federal budget deficits, leading to a rising national debt. Increased interest rates exacerbate debt servicing costs, potentially crowding out other spending and investment.",
-      "watch_for": "CBO's Budget and Economic Outlook reports, Treasury Department debt figures, net interest cost projections.",
+      "horizon": "2027",
+      "summary": "The US faces large and growing budget deficits, leading to a significant increase in federal debt as a percentage of GDP. This trajectory poses long-term risks to economic stability and fiscal flexibility.",
+      "watch_for": "Congressional Budget Office (CBO) Budget and Economic Outlook reports, Treasury debt issuance figures.",
       "sources": [
-        "Stanford SIEPR (US Economy 2026: What to Watch, December 12, 2026)",
-        "Congressional Budget Office (Budget and Economic Outlook: 2026 to 2036, February 11, 2026)",
-        "The Fiscal Times (December 9, 2026)"
+        "Congressional Budget Office (Budget and Economic Outlook, February 2026)",
+        "Congressional Budget Office (The Budget and Economic Outlook: 2026 to 2036, February 2026)"
       ]
     },
     {
-      "title": "Global Fragmentation and Shift Towards Security",
-      "category": "Geopolitical",
-      "severity": "Medium",
-      "direction": "downside",
-      "horizon": "structural",
-      "summary": "A structural reorientation of the global economy away from efficiency and towards security and resilience is underway. This fragmentation can lead to higher costs, reduced trade, and increased geopolitical risk.",
-      "watch_for": "Changes in trade policies, investment in defense and natural resources, national security-focused industrial policies.",
-      "sources": [
-        "J.P. Morgan (Mid-Year Outlook 2026, May 11, 2026)",
-        "World Bank (Global Economic Prospects, November-December 2026)"
-      ]
-    },
-    {
-      "title": "Stagflationary Risks and Labor Market Weakness",
+      "title": "Labor Market Stabilization Amidst Shifting Dynamics",
       "category": "Labor",
       "severity": "Medium",
-      "direction": "downside",
+      "direction": "two-sided",
       "horizon": "2026",
-      "summary": "There are concerns about stagflation, a scenario of high inflation and high unemployment. While some labor markets show resilience, others exhibit signs of weakening, which could be exacerbated by aggressive monetary policy.",
-      "watch_for": "Unemployment rate trends, wage growth, labor market participation rates, inflation data.",
+      "summary": "While the labor market shows signs of stabilization with steady job gains and low unemployment, factors like reduced immigration and a low-hire, low-fire equilibrium present ongoing dynamics to monitor.",
+      "watch_for": "Unemployment rate, job growth figures, wage growth data, and labor force participation rates.",
       "sources": [
-        "Stanford SIEPR (US Economy 2026: What to Watch, December 12, 2026)",
-        "KPMG (Economic Compass, December 10, 2026)"
+        "Stanford SIEPR (US Economy 2026: What to Watch)",
+        "Guggenheim Investments (Economic Outlook, September 2026)",
+        "Wells Fargo Investment Institute (outlook, June 2026)",
+        "Federal Reserve FOMC statement (December 2026)",
+        "KPMG (Economic Compass, January 2026)"
       ]
     },
     {
-      "title": "Volatility in Financial Markets and Investor Sentiment",
-      "category": "Markets",
-      "severity": "Medium",
-      "direction": "downside",
-      "horizon": "near-term",
-      "summary": "Investor sentiment remains fragile, leading to volatile movements in global equity markets. This volatility can be amplified by factors such as reevaluations of technology expectations and tightening financial conditions.",
-      "watch_for": "Stock market indices performance, VIX index, investor sentiment surveys.",
-      "sources": [
-        "World Bank (Global Economic Prospects, November-December 2026)",
-        "IMF (World Economic Outlook, October 8, 2026)",
-        "Wells Fargo Investment Institute (Outlook, December 10, 2026)"
-      ]
-    },
-    {
-      "title": "Concentration Risk in Technology Supply Chains",
-      "category": "Markets",
+      "title": "Narrowing Drivers of US Economic Expansion",
+      "category": "Growth",
       "severity": "Medium",
       "direction": "downside",
       "horizon": "2026",
-      "summary": "Key technology supply chains, particularly for semiconductors, are highly concentrated in a few countries and firms. Disruptions in these areas could have catastrophic consequences for the global economy.",
-      "watch_for": "Geopolitical developments concerning Taiwan, reports on semiconductor supply chain disruptions, trade policy changes affecting technology.",
+      "summary": "The US economic expansion is increasingly reliant on a narrow set of drivers, primarily tech investment and wealth-driven consumer spending, making it vulnerable to disruptions in these areas.",
+      "watch_for": "Divergence in sector performance, consumer spending trends, and tech investment growth rates.",
       "sources": [
-        "J.P. Morgan (Mid-Year Outlook 2026, May 11, 2026)",
-        "IMF (World Economic Outlook, October 8, 2026)"
+        "Guggenheim Investments (Economic Outlook, September 2026)",
+        "Guggenheim Investments (Economic Outlook, June 2026)"
+      ]
+    },
+    {
+      "title": "Increased Credit Supply and Widening Bond Spreads",
+      "category": "Markets",
+      "severity": "Low",
+      "direction": "downside",
+      "horizon": "2026",
+      "summary": "A projected increase in credit supply in the US is expected to modestly widen bond spreads, potentially impacting returns for fixed-income investors.",
+      "watch_for": "Corporate bond issuance volumes, credit spread movements, and investor demand for fixed income.",
+      "sources": [
+        "Guggenheim Investments (2026 Outlook: Softer Returns for US Investments, January 2026)",
+        "Guggenheim Investments (Positioned for a Bond-Friendly Environment, January 2026)"
+      ]
+    },
+    {
+      "title": "Global Growth Slowdown and Divergent Economic Paths",
+      "category": "Growth",
+      "severity": "High",
+      "direction": "downside",
+      "horizon": "2026",
+      "summary": "Global growth is projected to slow in 2026, with emerging market and developing economies facing particular challenges. The outlook is uneven, with technology momentum offsetting some of the drag from geopolitical conflicts.",
+      "watch_for": "IMF World Economic Outlook reports, World Bank Global Economic Prospects reports, and regional economic growth data.",
+      "sources": [
+        "World Bank (Global Economic Prospects, January 2026)",
+        "IMF (World Economic Outlook, October 2026)",
+        "IMF (World Economic Outlook Update, July 2026)",
+        "World Bank (Global Economic Prospects, January 2026)"
       ]
     }
   ],
-  "consensus_note": "There is a strong consensus among institutions regarding the persistent nature of inflation and the likelihood of higher-for-longer interest rates, driven by ongoing geopolitical tensions and supply chain disruptions. A key area of divergence lies in the precise impact and timeline of the AI boom, with some viewing it as a sustained growth driver and others cautioning about potential overvaluation and a future reckoning. Fiscal concerns, particularly in the US, are also a prominent risk.",
+  "consensus_note": "There is a broad consensus among institutions that persistent inflation remains a significant concern, necessitating continued monetary policy vigilance. Geopolitical tensions and their impact on energy prices and supply chains are also widely flagged as key downside risks. While AI investment is seen as a growth driver, there's a shared caution regarding the realization of productivity gains and potential market corrections if expectations are not met. Divergence exists in the precise timing and magnitude of expected interest rate movements and the pace of global growth.",
   "themes": [
-    "Persistent Inflation and Monetary Policy Tightening",
-    "Geopolitical Instability and Supply Chain Resilience",
-    "Artificial Intelligence: Opportunities and Risks",
-    "Fiscal Sustainability and Debt Management",
-    "Global Economic Fragmentation"
+    "Inflation and Monetary Policy",
+    "Geopolitical Risks and Supply Chain Resilience",
+    "Artificial Intelligence and Productivity",
+    "Fiscal Sustainability and Debt",
+    "Global Growth Divergence"
   ],
-  "status": "stale",
-  "last_fresh": "2026-12-12T03:05:49.854427+00:00",
-  "error": "No JSON found: "
+  "status": "fresh"
 }
