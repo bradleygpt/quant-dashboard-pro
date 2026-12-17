@@ -70,7 +70,7 @@ WEIGHT_PRESETS = {
     # caveat applies (current-universe scores). Added alongside the validated
     # 1996-2026 presets; it does not replace or alter them.
     "research_vq": {
-        "label": "⚗ Project Axia · Research Prior · Value+Quality (2011-26 OOS)",
+        "label": "⚗ Research VQ · Value+Quality (2011-26 OOS)",  # renamed 2026-12-17: Axia is a retired sleeve
         "weights": {
             "Valuation": 0.50,
             "Growth": 0.20,
