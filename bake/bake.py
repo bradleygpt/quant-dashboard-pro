@@ -1202,28 +1202,10 @@ try:
 except Exception as e:
     log(f"quant_backtest.json skipped: {e}")
 
-# ── c78q strategy data: copy the ETL's app payload (read-only) into the app ──
-# quant-historical's c78q_etl_main.py writes reports/production/c78q_app_data.json.
-# That repo has no git remote, so the app can't raw-fetch it; copy the latest into
-# web/public/data/c78q.json. Read-only — we never modify quant-historical.
-try:
-    import shutil as _sh
-    _qh = os.path.join(os.path.dirname(ROOT), "quant-historical")
-    _c78q_candidates = [
-        os.path.join(_qh, "mlpred_v7_data", "reports", "production", "c78q_app_data.json"),
-        os.path.join(_qh, "reports", "production", "c78q_app_data.json"),
-    ]
-    _src = next((p for p in _c78q_candidates if os.path.exists(p)), None)
-    if _src:
-        # DISABLED 2026-06-27: c78q_app_data.json is the ETL's TOP-8 research variant (config A_top8).
-        # The LIVE c78q is top-3 / 1st-of-month, written directly to web/public/data/c78q.json by
-        # quant-historical's _c78q_top3_rebake.py and committed. Copying the top-8 here OVERWRITES the
-        # live top-3 strategy — do NOT. c78q.json is left as committed.
-        log(f"c78q.json: kept committed (live top-3); NOT overwriting with ETL top-8 ({_src})")
-    else:
-        log("c78q.json: kept committed (no ETL payload found)")
-except Exception as e:
-    log(f"c78q.json skipped: {e}")
+# ── c78q strategy data: REMOVED 2026-12-17 ──
+# Every Akribeia strategy sleeve is retired (Bradley's ruling, 2026-12-17: they failed;
+# nothing about them should run, alert, or show anywhere). The bake never wrote c78q.json
+# (the ETL copy was disabled 2026-06-27); this block only logged, and it is gone.
 
 
 # ── regime_timeseries.json: ML regime classifier history for the RegimeRibbon ──
@@ -1261,7 +1243,7 @@ try:
                 "source": "quant-historical regime_classifications.parquet (ML regime classifier)",
                 "as_of": _rg_out["as_of"],
                 "n_segments": len(_rg_segs),
-                "consumed_by": "RegimeRibbon (strategies hub hero, Katalepsis backtest)",
+                "consumed_by": "regime history; its strategy-page consumers were retired 2026-12-17",
                 "check_status": "ok",
             }
             json.dump(_man, open(_mp, "w"), indent=2)
@@ -1463,13 +1445,10 @@ except Exception as e:
 # real baked artifact or returns null/false honestly when the source is missing —
 # NO invented values (DATA_INTEGRITY_STANDARD).
 #   bake     : did THIS bake run, and when (fresh = this process reached here).
-#   ppi      : the live c78q PPI (c78q.json ppi block) — score + level, verbatim.
-#   c78q     : nextRebalance from the strategy state; pnl is null unless we can
-#              mark live positions to a price newer than entry (we can't today:
-#              positions are stale-marked and the baked chart closes predate the
-#              2026-06-01 deployment) — so pnl stays null rather than fabricated.
-#   engines  : binary = c78q P(beat) target as-of; return = MLPred effective date.
-#              `current` = source dated within 10 days of this bake.
+#   ppi      : the live PPI (SPY/VIX/VVIX + baked-universe breadth) — score + level.
+#   engines  : return = MLPred effective date; `current` = dated within 10 days of
+#              this bake. (`c78q` and `engines.binary` - the Katalepsis book - and the
+#              per-sleeve `strategies` map were removed 2026-12-17: all sleeves retired.)
 #   market   : a bake-time snapshot of the US session (rth/pre/after/closed). The
 #              landing recomputes this client-side from the live clock; this is the
 #              SSR/fallback default only.
@@ -1527,93 +1506,13 @@ try:
     except Exception as _pe:
         log(f"  PPI compute failed ({_pe}) — ppi stays null")
 
-    # --- c78q STRATEGY data stays MONTHLY (nextRebalance, binary target as-of). When
-    # c78q.json is absent (CI), these stay null — they do NOT block the decoupled PPI.
-    _c78q = {"pnl": None, "nextRebalance": None, "rebalanceModel": None,
-             "rebalanceBookType": None, "effectiveTradingDay": None}
-    _binary_asof = None
-    # SCHEDULE: computed by ops/rebalance_schedule.py (quant-historical), the single
-    # authority, emitted as rebalance_schedule.json. Previously this read
-    # c78q.json state.next_rebalance -- a STORED value that was a hand edit no code path
-    # produced, and which silently became null here whenever c78q.json was absent from OUT
-    # (the `except: pass` hid it). The result on prod: the one correct rebalance date in
-    # the system was the only one that failed to display.
-    _sched_all = {}
-    _sched_retired = []
-    try:
-        _sched_doc = json.load(open(f"{OUT}/rebalance_schedule.json")) or {}
-        _sched_all = _sched_doc.get("sleeves") or {}
-        _sched_retired = list(_sched_doc.get("retired") or [])
-        _k = _sched_all.get("katalepsis") or {}
-        _c78q["nextRebalance"] = _k.get("next_rebalance")
-        _c78q["rebalanceModel"] = _k.get("model")
-        _c78q["rebalanceBookType"] = _k.get("rebalance_book_type")
-        _c78q["effectiveTradingDay"] = _k.get("effective_trading_day")
-    except Exception as _se:
-        log(f"  schedule: rebalance_schedule.json unreadable ({_se}) — c78q schedule stays null")
-    try:
-        _c = json.load(open(f"{OUT}/c78q.json"))
-        _binary_asof = (_c.get("target") or {}).get("as_of")
-        if _c78q["nextRebalance"] is None:      # last resort only, and say so loudly
-            _c78q["nextRebalance"] = ((_c.get("state") or {}).get("next_rebalance"))
-            if _c78q["nextRebalance"]:
-                log("  schedule: FELL BACK to stored c78q state.next_rebalance — "
-                    "run `python -m ops.rebalance_schedule --emit` in quant-historical")
-    except Exception:
-        pass
-
-    # --- engine currency: binary = c78q target, return = mlpred effective date ----
+    # --- STRATEGY SLEEVES REMOVED 2026-12-17 (Bradley's ruling: every sleeve retired). ---
+    # system_status.json no longer carries the `c78q` block (Katalepsis next rebalance /
+    # P&L), the per-sleeve `strategies` map (including the axia/horme/krasis "retired"
+    # fallback), or `engines.binary`, which was the c78q TARGET BOOK's as-of date. The bake
+    # reads no rebalance_schedule.json, c78q.json or *_strategy.json any more.
     _mlpred_eff = _eff if "_eff" in dir() else None
-    _bin_cur, _bin_d = _is_current(_binary_asof)
     _ret_cur, _ret_d = _is_current(_mlpred_eff)
-
-    # --- per-strategy status: THE single declared source (2026-07-01 directive). ---
-    # book_type comes from the ledger-driven strategy JSONs: "live" = broker-confirmed
-    # positions; "paper" = signal-derived research book, never held at a broker.
-    # Retired scouts (axia/horme/krasis): ledgers still advance as research scouts, but
-    # holdings are redundant with the deployed sleeves (2026-06 combined-book audit) —
-    # they are paper-only and excluded from every combined-book/basket view.
-    _strategies = {}
-    try:
-        _kt = json.load(open(f"{OUT}/c78q.json")).get("target") or {}
-        _strategies["katalepsis"] = {"book_type": _kt.get("book_type", "live"),
-                                     "status": "deployed", "as_of": _kt.get("as_of")}
-    except Exception:
-        pass
-    for _slug in ("aristeia", "auxo", "statera", "pronoia"):
-        try:
-            _ch = json.load(open(f"{OUT}/{_slug}_strategy.json")).get("current_holdings") or {}
-            _sc = _sched_all.get(_slug) or {}
-            # `.get(k, default)` returns None when the key EXISTS as null -- that is why
-            # auxo/prosodos shipped book_type: null. Fall back to the computed schedule.
-            _sbt = _ch.get("book_type") or _sc.get("book_type") or "paper"
-            _strategies[_slug] = {
-                "book_type": _sbt,
-                "status": "deployed" if _sbt == "live" else "paper-track (deployment deferred)",
-                "as_of": _ch.get("as_of"),
-                # Both dimensions travel with the date: which MODEL produced it, and
-                # whether THAT rebalance is paper or live. A sleeve can rebalance on
-                # schedule while the rebalance is deliberately non-trading (Prosodos 9/10).
-                "next_rebalance": _sc.get("next_rebalance"),
-                "rebalance_model": _sc.get("model"),
-                "rebalance_model_label": _sc.get("model_label"),
-                "rebalance_book_type": _sc.get("rebalance_book_type"),
-                "go_live": _sc.get("go_live"),
-                "go_live_pending": _sc.get("go_live_pending"),
-                "schedule_rationale": _sc.get("rationale"),
-            }
-        except Exception:
-            pass
-    # Retired 2026-06-20 (consolidation audit). They carry NO schedule -- a dead sleeve
-    # emitting a live-looking date is the class of artifact that caused the 7/23 alarm.
-    # DERIVED from rebalance_schedule.json's `retired` set, not hardcoded: retiring a
-    # sleeve is one edit in ops/rebalance_schedule.py and every surface follows. The old
-    # hardcoded list is the same drift class that left chain_watchdog alerting on Axia's
-    # deliberately-archived artifact. Fallback covers a missing/unreadable artifact only.
-    for _slug in (_sched_retired or ("axia", "horme", "krasis")):
-        _strategies[_slug] = {"book_type": "paper", "retired": True,
-                              "status": "retired (holdings-redundant)",
-                              "next_rebalance": None, "rebalance_model": None}
 
     # --- watchdog flag: ops/chain_watchdog.py (quant-historical) drops watchdog_status.json
     # into public/data on every run; fold it in so the landing HUD FRESH/STALE badge can
@@ -1630,36 +1529,30 @@ try:
     _status = {
         "bake": {"fresh": True, "at": _bake_now.replace(microsecond=0).isoformat()},
         "engines": {
-            "binary": {"current": _bin_cur, "asOf": _bin_d},
             "return": {"current": _ret_cur, "asOf": _ret_d},
         },
         "ppi": _ppi,
-        "c78q": _c78q,
-        "strategies": _strategies,
         "watchdog": _watchdog,
         "market": {"state": _session(_et_now)},
         "_meta": {
             "ppi_as_of": _ppi_as_of,
             "ppi_breadth_pct": round(_ppi_breadth, 1) if _ppi_breadth is not None else None,
-            "source": "PPI computed live (SPY/VIX/VVIX + baked-universe breadth, decoupled from c78q); "
-                      "c78q nextRebalance from monthly ETL; mlpred effective_date; US session snapshot",
-            "pnl_note": "null — no live mark newer than entry; not fabricated",
+            "source": "PPI computed live (SPY/VIX/VVIX + baked-universe breadth); "
+                      "mlpred effective_date; US session snapshot",
         },
     }
     json.dump(deep_clean(_status), open(f"{OUT}/system_status.json", "w"), indent=2)
     log(f"wrote system_status.json (ppi={_ppi.get('score')} {_ppi.get('level')}, "
-        f"market={_status['market']['state']}, mlpred_asof={_ret_d}, c78q_rebal={_c78q['nextRebalance']})")
+        f"market={_status['market']['state']}, mlpred_asof={_ret_d})")
 
     # keep the freshness manifest in sync (upsert, never clobber sibling entries)
     try:
         _mp = f"{OUT}/freshness_manifest.json"
         _man = json.load(open(_mp)) if os.path.exists(_mp) else {}
         _man.setdefault("sources", {})["system_status"] = {
-            "source": "bake.py system_status block (c78q.json ppi+state, mlpred effective_date, US session snapshot)",
+            "source": "bake.py system_status block (live PPI, mlpred effective_date, US session snapshot)",
             "as_of": _bake_now.strftime("%Y-%m-%d"),
-            "ppi": f"{_ppi.get('score')} {_ppi.get('level')} (live c78q PPI, as-of {_ppi_as_of})",
-            "c78q_pnl": "null — no live mark newer than entry; not fabricated"
-                        if _c78q["pnl"] is None else _c78q["pnl"],
+            "ppi": f"{_ppi.get('score')} {_ppi.get('level')} (live PPI, as-of {_ppi_as_of})",
             "consumed_by": "TRI-STAR landing (LandingDemoTab)",
             "check_status": "ok",
         }
@@ -1680,12 +1573,23 @@ try:
         "quarterly.json", "snapshots.json", "quant_backtest.json", "earnings_reviews.json",
         "correlations_cache.json", "doppelganger.json", "etf.json", "market_static.json",
         "pundits.json", "help.json", "detail_timeseries_fv_excluded.json",
-        "paper_track_event_pead.json",
     ]
+    # Manifest keys for retired strategy artifacts (2026-12-17). The manifest is upserted,
+    # never rebuilt, so a key whose file is gone would stay forever unless removed here.
+    _RETIRED_SOURCES = (
+        "paper_track_event_pead", "c78q", "rebalance_schedule", "basket_summary",
+        "strategy_rationale", "strategies_correlation", "strategies_holdings_perf",
+        "auxo_strategy", "statera_strategy", "pronoia_strategy", "kairos_strategy",
+        "aristeia_strategy", "prosodos_strategy", "axia_strategy", "horme_strategy",
+        "krasis_strategy",
+    )
     _vstamp = datetime.now().replace(microsecond=0).isoformat()
     _mp = f"{OUT}/freshness_manifest.json"
     _man = json.load(open(_mp)) if os.path.exists(_mp) else {}
     _man.setdefault("sources", {})
+    _dropped = [k for k in _RETIRED_SOURCES if _man["sources"].pop(k, None) is not None]
+    if _dropped:
+        log(f"  freshness_manifest: dropped retired strategy sources {_dropped}")
     _stamped, _skipped = [], []
     for _vf in _VINTAGE_FILES:
         _vp = os.path.join(OUT, _vf)
