@@ -1330,6 +1330,12 @@ except Exception as e:
 # NEWEST such CSV and convert to a slim mlpred.json in web/public/data, every bake,
 # so the dashboard's ML Predictions tab always reflects the latest nightly run.
 # 1-month horizon is intentionally dropped (never validated as signal).
+# EMPTY GUARD (2026-12-17, bake/mlpred_guard.py): a CSV that yields 0 rows is REFUSED -
+# the previous mlpred.json stays, and the bake exits non-zero at the end. Imported outside
+# the try below on purpose: a missing guard must crash the bake, not quietly skip it.
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from mlpred_guard import MLPRED_REFUSED_RC, mlpred_refusal
+_MLPRED_REFUSED = None
 try:
     import glob as _glob, pandas as _pd, math as _math
     _qh_root = os.path.join(os.path.dirname(ROOT), "quant-historical")
@@ -1431,8 +1437,12 @@ try:
             "streams_present": _streams_present,
             "rows": _rows,
         }
-        json.dump(deep_clean(_payload), open(f"{OUT}/mlpred.json", "w"), separators=(",", ":"))
-        log(f"wrote mlpred.json (from {os.path.basename(_csv)}, {len(_rows)} rows, streams={_streams_present})")
+        _MLPRED_REFUSED = mlpred_refusal(_rows, os.path.basename(_csv))
+        if _MLPRED_REFUSED:
+            log(_MLPRED_REFUSED)
+        else:
+            json.dump(deep_clean(_payload), open(f"{OUT}/mlpred.json", "w"), separators=(",", ":"))
+            log(f"wrote mlpred.json (from {os.path.basename(_csv)}, {len(_rows)} rows, streams={_streams_present})")
     else:
         log("mlpred.json skipped: no universe_predictions_*.csv found in quant-historical")
 except Exception as e:
@@ -1673,3 +1683,6 @@ except Exception as e:
     log(f"ownership census FAILED: {e}")
 
 log("DONE")
+if _MLPRED_REFUSED:
+    log(f"EXIT {MLPRED_REFUSED_RC}: {_MLPRED_REFUSED}")
+    sys.exit(MLPRED_REFUSED_RC)
