@@ -1335,6 +1335,7 @@ except Exception as e:
 # the try below on purpose: a missing guard must crash the bake, not quietly skip it.
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from mlpred_guard import MLPRED_REFUSED_RC, mlpred_refusal
+from mlpred_pbeat import apply_pbeat, pbeat_as_of   # outside the try, same reason
 _MLPRED_REFUSED = None
 try:
     import glob as _glob, pandas as _pd, math as _math
@@ -1391,7 +1392,6 @@ try:
                                  else (lambda _v: None if _v is None or _v != _v else float(_v))(_rank_fallback.get(_i)),
                 "c78q_post": _g(r, "c78q_posterior"),
                 "c78q_rank": _g(r, "c78q_rank"),
-                "c78q_top8": int(r.get("c78q_top8_flag", 0) or 0),
                 "n_active": int(r.get("n_streams_active", 0) or 0),
                 "rsi14": _g(r, "rsi14"),
                 "rsi2": _g(r, "rsi2"),
@@ -1402,38 +1402,24 @@ try:
                 "dd_52wh": _g(r, "dd_from_52wH"),
                 "streams": streams,
             })
-        # Merge the binary engine's P(beat) posterior from the newest full-ranking
-        # target CSV (generate_c78q_target --top-n 2000 writes every scored ticker).
-        # Tickers outside the c78q calibration universe stay null.
-        try:
-            _tdirs = [os.path.join(_qh_root, "mlpred_v7_data", "reports", "production_targets"),
-                      os.path.join(_qh_root, "reports", "production_targets")]
-            _tdir = next((d for d in _tdirs if os.path.isdir(d)), None)
-            _tcsvs = sorted(_glob.glob(os.path.join(_tdir, "c78q_target_*.csv"))) if _tdir else []
-            if _tcsvs:
-                _tdf = _pd.read_csv(_tcsvs[-1])
-                _post = dict(zip(_tdf["ticker"].astype(str), _tdf["posterior_prob"]))
-                _prank = dict(zip(_tdf["ticker"].astype(str), _tdf["rank"]))
-                _n_merged = 0
-                for _r in _rows:
-                    _p = _post.get(_r["ticker"])
-                    if _p is not None:
-                        try:
-                            _pf = float(_p)
-                            if not (_math.isnan(_pf) or _math.isinf(_pf)):
-                                _r["c78q_post"] = _pf
-                                _r["c78q_rank"] = int(_prank.get(_r["ticker"], 0)) or None
-                                _n_merged += 1
-                        except Exception:
-                            pass
-                log(f"  merged posterior_prob for {_n_merged} tickers (from {os.path.basename(_tcsvs[-1])})")
-        except Exception as _pe:
-            log(f"  posterior merge skipped: {_pe}")
+        # P(BEAT) (2026-12-18, Bradley: keep it as a research column, current on both dashboards).
+        # It comes ONLY from the predictions CSV's own columns, as of the date in c78q_as_of
+        # (predict fills them from the c78q classifier's full ranking for the month-end it
+        # serves, or carries the last good ranking with its true date). The bake used to
+        # back-fill c78q_post from the newest c78q_target_*.csv - a top-8 "what you'd buy" file
+        # last written 2026-08-28 - which put 8 stale Aug 28 values beside Nov 30 predictions
+        # and blanks everywhere else. That read is gone, and so is c78q_top8 (no basket: every
+        # strategy sleeve is retired). A row without a value stays null and shows a dash.
+        # (bake/mlpred_pbeat.py; tests/test_mlpred_pbeat.py)
+        _pb_asof = pbeat_as_of(_df)
+        _n_pb = apply_pbeat(_rows, _pb_asof)
+        log(f"  P(beat): {_n_pb}/{len(_rows)} rows, as of {_pb_asof}")
 
         _payload = {
             "generated_at": _dt_now_iso() if "_dt_now_iso" in dir() else None,
             "effective_date": _eff,
             "n": len(_rows),
+            "c78q_as_of": _pb_asof,
             "streams_present": _streams_present,
             "rows": _rows,
         }
