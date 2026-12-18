@@ -1,165 +1,150 @@
 {
-  "last_updated_utc": "2026-12-17T16:20:50.453582+00:00",
-  "last_updated_human": "2026-12-17 16:20 UTC",
+  "last_updated_utc": "2026-12-18T16:06:31.638137+00:00",
+  "last_updated_human": "2026-12-18 16:06 UTC",
   "market_context": {
-    "spy_price": 713.9605102539062,
-    "sp500_level": 7139.6051025390625,
-    "btc_price": 45494.98828125,
-    "eth_price": 1466.6800537109375
+    "spy_price": 724.5499877929688,
+    "sp500_level": 7245.4998779296875,
+    "btc_price": 45093.33984375,
+    "eth_price": 1483.6500244140625
   },
   "equity": {
     "commentators": [
       {
-        "name": "Mike Wilson",
-        "firm": "Morgan Stanley",
+        "name": "Tom Lee",
+        "firm": "Fundstrat Global Advisors",
         "stance": "Bearish",
-        "key_quote": "The second fat pitch is here. Buy the retest.",
-        "quote_source": "Morgan Stanley podcast",
-        "quote_date": "December 14, 2026",
+        "key_quote": "The S&P 500 could climb to around 7,700 by 2026, extending the post-2022 rally.",
+        "quote_source": "CNBC / Roic AI",
+        "quote_date": "December 2025",
         "key_views": [
-          "Fed hawkishness has peaked.",
-          "Market is discounting a 7% contraction in 2027 earnings, but we forecast 14% growth.",
-          "The S&P 500 target is 8,700."
+          "Dovish Federal Reserve leading to interest rate cuts.",
+          "Robust technology growth driven by AI.",
+          "Persistent investor skepticism ('wall of worry') fueling further gains."
         ],
-        "price_target_or_view": "S&P 500 target of 8,700 (Bullish)",
-        "_validation_warning": "Stance auto-corrected: target 500 implies -93.0% downside from current ~7,140, conflicts with 'Bullish' stance."
+        "price_target_or_view": "S&P 500 target of 7,700 by end of 2026",
+        "_validation_warning": "Stance auto-corrected: target 500 implies -93.1% downside from current ~7,245, conflicts with 'Bullish' stance."
       },
       {
         "name": "Savita Subramanian",
         "firm": "Bank of America",
         "stance": "Bearish",
-        "key_quote": "Markets are currently pricing in overly optimistic outcomes.",
-        "quote_source": "Bank of America report",
-        "quote_date": "December 15, 2025",
+        "key_quote": "Valuation multiple compression as AI-heavy stocks face pressure, with P/E ratios contracting.",
+        "quote_source": "Bank of America report / CNBC",
+        "quote_date": "December 2025",
         "key_views": [
-          "S&P 500 target of 7,100 for end of 2026.",
-          "Expects valuation multiple compression as AI-heavy stocks face pressure.",
-          "Warns AI-driven job losses could hurt consumption."
+          "Valuation multiple compression expected.",
+          "AI-heavy stocks are vulnerable.",
+          "AI-driven job losses could hurt consumption."
         ],
-        "price_target_or_view": "S&P 500 target of 7,100 (Bearish)"
+        "price_target_or_view": "S&P 500 target of 7,100 by end of 2026"
       },
       {
-        "name": "Tom Lee",
-        "firm": "Fundstrat Global Advisors",
-        "stance": "Bearish",
-        "key_quote": "The S&P 500 could climb to around 7,700 by 2026.",
-        "quote_source": "CNBC appearance",
-        "quote_date": "December 11, 2025",
+        "name": "Jeremy Siegel",
+        "firm": "Wharton School / WisdomTree",
+        "stance": "Neutral",
+        "key_quote": "Cooling inflation gives the Federal Reserve more room to move the policy rate down further.",
+        "quote_source": "Stocktwits / YouTube",
+        "quote_date": "December 2025",
         "key_views": [
-          "Strong earnings, falling inflation, and AI-driven productivity gains support higher equity levels.",
-          "Anticipates potential dovish Fed policies and rate cuts.",
-          "Notes a pervasive 'wall of skepticism' that can fuel further gains."
+          "Cooling inflation supports Fed rate cuts.",
+          "Productivity gains from AI are key.",
+          "Tariff uncertainty and federal funding risks."
         ],
-        "price_target_or_view": "S&P 500 target of 7,700 by end of 2026 (Bullish)",
-        "_validation_warning": "Stance auto-corrected: target 500 implies -93.0% downside from current ~7,140, conflicts with 'Bullish' stance."
+        "price_target_or_view": "Constructive outlook for 2026, expecting favorable equity market backdrop with rate cuts."
+      },
+      {
+        "name": "Mike Wilson",
+        "firm": "Morgan Stanley",
+        "stance": "Bearish",
+        "key_quote": "The market is now discounting a roughly 7% contraction in 2027 earnings; our forecast is for 14% growth.",
+        "quote_source": "Morgan Stanley podcast / BeInCrypto",
+        "quote_date": "December 2026",
+        "key_views": [
+          "Fed hawkishness has peaked.",
+          "Buy the dip opportunity.",
+          "Significant gap between stock price-implied earnings and Morgan Stanley's forecast."
+        ],
+        "price_target_or_view": "S&P 500 target of 8,700 (12-month)",
+        "_validation_warning": "Stance auto-corrected: target 500 implies -93.1% downside from current ~7,245, conflicts with 'Bullish' stance."
       },
       {
         "name": "David Rosenberg",
         "firm": "Rosenberg Research & Associates",
         "stance": "Bearish",
-        "key_quote": "The biggest risk ahead isn't volatility; it's misreading this cycle and staying positioned for an economy that no longer exists.",
-        "quote_source": "Kitco News",
-        "quote_date": "December 30, 2025",
+        "key_quote": "The biggest risk ahead isn't volatility, it's misreading this cycle and staying positioned for an economy that no longer exists.",
+        "quote_source": "Kitco News / BigGo Finance",
+        "quote_date": "December 2025 / December 2026",
         "key_views": [
-          "Markets are propped up by the S&P 500, creating a risk.",
-          "Favors defensive assets and areas where expectations remain restrained.",
-          "Warns of a 'silent' economic contraction masked by government hiring and a stock market bubble."
+          "Markets are propped up by the S&P 500's wealth effect.",
+          "Valuation discipline and downside protection may matter more than momentum.",
+          "Economy has entered a 'silent' contraction masked by government hiring and market bubble."
         ],
-        "price_target_or_view": "Cautious outlook, favoring defensive assets."
-      },
-      {
-        "name": "Jeremy Siegel",
-        "firm": "University of Pennsylvania / WisdomTree",
-        "stance": "Bearish",
-        "key_quote": "Cooling inflation gives the Federal Reserve more room to move the policy rate down further.",
-        "quote_source": "Stocktwits",
-        "quote_date": "December 23, 2025",
-        "key_views": [
-          "Constructive outlook for 2026 with cooling inflation and potential Fed easing.",
-          "Expects additional easing to take rates closer to the low 3% range.",
-          "AI translating into measurable productivity and cash flow is a key factor."
-        ],
-        "price_target_or_view": "Constructive outlook for 2026.",
-        "_validation_warning": "Stance auto-corrected: target 2,026 implies -71.6% downside from current ~7,140, conflicts with 'Bullish' stance."
+        "price_target_or_view": "Warns of a recessionary bear market with a bubble burst in 2026; S&P 500 could fall 40% to around 4100 in a severe scenario."
       },
       {
         "name": "Liz Ann Sonders",
         "firm": "Charles Schwab",
         "stance": "Neutral",
         "key_quote": "The current economic and market cycle is characterized by instability rather than mere uncertainty.",
-        "quote_source": "Charles Schwab",
-        "quote_date": "December 15, 2025",
+        "quote_source": "Charles Schwab Market Perspective",
+        "quote_date": "December 2025",
         "key_views": [
-          "Instability in the market, with changing underlying relationships.",
+          "Instability in the economic and market cycle.",
           "Inflation likely to remain elevated.",
-          "Potential for volatility and a broadening out trade."
+          "International stocks could be poised for a strong year."
         ],
-        "price_target_or_view": "Cautious on instability, sees potential for volatility."
-      },
-      {
-        "name": "Jim Cramer",
-        "firm": "CNBC",
-        "stance": "Neutral",
-        "key_quote": "Wall Street needs some bad news but not too much of it, a reminder that sentiment can turn either way.",
-        "quote_source": "CNBC",
-        "quote_date": "December 17, 2026",
-        "key_views": [
-          "Urges patience and avoiding aggressive bets amid volatility.",
-          "Recommends a mix of S&P 500 index funds and individual growth stocks.",
-          "Warns against chasing overnight trading moves."
-        ],
-        "price_target_or_view": "Cautious approach, emphasizing patience and diversification."
+        "price_target_or_view": "Outlook for 2026 focuses on instability, with potential for volatility."
       },
       {
         "name": "Brian Belski",
         "firm": "Humilis Investment Strategies",
-        "stance": "Bullish",
-        "key_quote": "We think small cap value dividend growth are going to work in combination with GARP.",
-        "quote_source": "Bloomberg Radio",
-        "quote_date": "December 4, 2026",
+        "stance": "Bearish",
+        "key_quote": "The S&P 500 experienced just one decline over 10% in 2026, which is within historical norms.",
+        "quote_source": "Seeking Alpha / TradingView",
+        "quote_date": "December 2026",
         "key_views": [
-          "Believes in a broadening out theme where multiple sectors will perform.",
-          "Maintains a bullish long-term outlook.",
-          "Expects a normalization of returns in 2026."
+          "A single 10%-plus decline is the most common annual outcome.",
+          "Volatility is the price of admission for market participants.",
+          "Broadening out theme, with small cap value and dividend growth expected to work."
         ],
-        "price_target_or_view": "Bullish on broadening market participation."
-      },
-      {
-        "name": "Lance Roberts",
-        "firm": "RIA Advisors",
-        "stance": "Cautious",
-        "key_quote": "Persistent selling pressure, negative momentum, and the market's inability to establish a higher low warrant caution.",
-        "quote_source": "RIA Advisors",
-        "quote_date": "December 15, 2026",
-        "key_views": [
-          "Sector rotation from technology to defensive sectors observed.",
-          "Market breadth remains resilient despite tech weakness.",
-          "Advises using market rebounds to rebalance portfolio risk."
-        ],
-        "price_target_or_view": "Cautious, advising portfolio risk rebalancing."
+        "price_target_or_view": "S&P 500 expected to end 2026 between 7,300 and 7,500.",
+        "_validation_warning": "Stance auto-corrected: target 500 implies -93.1% downside from current ~7,245, conflicts with 'Bullish' stance."
       },
       {
         "name": "Cathie Wood",
         "firm": "ARK Invest",
-        "stance": "Bearish",
-        "key_quote": "The combination of fiscal stimulus and pro-business deregulation will unleash capital spending, particularly in artificial intelligence and robotics.",
-        "quote_source": "Benzinga",
-        "quote_date": "January 16, 2026",
+        "stance": "Bullish",
+        "key_quote": "The combination of fiscal stimulus and pro-business deregulation will unleash capital spending, particularly in artificial intelligence (AI) and robotics.",
+        "quote_source": "Benzinga / Advisor Perspectives",
+        "quote_date": "January 2026",
         "key_views": [
-          "Calls the current environment 'Reaganomics on steroids.'",
-          "Projects real GDP growth to accelerate to 6-8% driven by productivity.",
-          "Bullish on innovation-led growth benefiting AI and robotics."
+          "US economy is a 'coiled spring' with potential for 'Reaganomics on steroids'.",
+          "Innovation-led growth benefiting AI and robotics.",
+          "Expect strong deflationary pressures due to declining tech costs."
         ],
-        "price_target_or_view": "Bullish on innovation-led growth and S&P 500.",
-        "_validation_warning": "Stance auto-corrected: target 500 implies -93.0% downside from current ~7,140, conflicts with 'Bullish' stance."
+        "price_target_or_view": "Projects real GDP growth could accelerate to 6-8% driven by productivity."
+      },
+      {
+        "name": "Lance Roberts",
+        "firm": "Real Investment Advice",
+        "stance": "Cautious",
+        "key_quote": "Persistent selling pressure, negative momentum, and the market's inability to establish a higher low warrant caution.",
+        "quote_source": "Real Investment Advice / Substack",
+        "quote_date": "December 2026",
+        "key_views": [
+          "Sector rotation from technology to defensive sectors.",
+          "Market breadth remains resilient but caution is warranted.",
+          "Future stock market returns will not look like the past due to higher starting valuations."
+        ],
+        "price_target_or_view": "Advocates using market rebounds to rebalance portfolio risk and maintain cash reserves."
       }
     ],
-    "synthesis": "This week's commentary shows a clear divergence of opinion, with prominent strategists like Tom Lee and Cathie Wood expressing bullishness driven by innovation and potential Fed easing, while others like Savita Subramanian and David Rosenberg remain cautious to bearish, citing valuation concerns and economic headwinds. Mike Wilson of Morgan Stanley offers a bullish call based on peaking Fed hawkishness and earnings growth expectations, contrasting with Subramanian's view of multiple compression.",
+    "synthesis": "Commentators are divided on the near-term outlook for the S&P 500, with some anticipating continued gains driven by AI and a dovish Fed, while others warn of valuation concerns and potential economic contraction. Disagreement centers on the sustainability of AI-driven growth and the Federal Reserve's policy path.",
     "themes": [
-      "AI and Technology Sector Outlook",
-      "Federal Reserve Policy and Interest Rates",
+      "AI and Technology Sector Performance",
+      "Federal Reserve Monetary Policy (Interest Rates)",
       "Valuation Concerns vs. Earnings Growth",
-      "Economic Growth and Inflation Trends"
+      "Economic Growth and Recession Risks"
     ]
   },
   "equity_status": "fresh",
@@ -169,218 +154,185 @@
         "name": "Michael Saylor",
         "firm": "MicroStrategy",
         "stance": "Very Bullish",
-        "key_quote": "Bitcoin is on sale. At the time, the asset was trading 33% below its long-run average, a gap flagged by Kalshi.",
+        "key_quote": "Bitcoin is on sale.",
         "quote_source": "X (formerly Twitter)",
         "quote_date": "December 15, 2026",
         "key_views": [
-          "Bitcoin's current price is a discount.",
-          "Bitcoin's cryptography can be upgraded to be quantum-resistant.",
-          "Quantum threats are manageable engineering problems, not existential crises."
+          "Bitcoin is currently undervalued, presenting a buying opportunity.",
+          "The company continues to acquire Bitcoin despite unrealized losses.",
+          "Bitcoin's 200-week moving average is a key indicator for long-term value."
         ],
-        "btc_view": "Very Bullish, sees current price as a buying opportunity.",
+        "btc_view": "Strongly bullish, viewing current price dips as opportunities to accumulate.",
         "eth_view": "Not specified",
-        "price_target": "Expects Bitcoin to top $100,000 within the next five years."
-      },
-      {
-        "name": "Vitalik Buterin",
-        "firm": "Ethereum",
-        "stance": "Neutral",
-        "key_quote": "If ethereum breaks due to the AI cybersecurity apocalypse my personal net worth drops by ~90% and I am not selling; instead we're gonna survive the AI cybersecurity apocalypse.",
-        "quote_source": "X (formerly Twitter)",
-        "quote_date": "December 13, 2026",
-        "key_views": [
-          "Criticizes vague disclosures from cryptography researchers.",
-          "Advocates for open-science practices in cryptography.",
-          "Supports upgrading Ethereum's security to be post-quantum and post-AI (PQAI)."
-        ],
-        "btc_view": "Not specified",
-        "eth_view": "Supports upgrading Ethereum's security to be post-quantum and post-AI (PQAI), potentially calling it Ethereum 3.0.",
-        "price_target": "Not specified"
-      },
-      {
-        "name": "Arthur Hayes",
-        "firm": "BitMEX",
-        "stance": "Cautious",
-        "key_quote": "In the next two weeks we're going to get a great buying opportunity and we're going to get a pivot by the Fed.",
-        "quote_source": "X (formerly Twitter)",
-        "quote_date": "December 15, 2026",
-        "key_views": [
-          "Believes Bitcoin may have bottomed near $41,000.",
-          "Expects a buying opportunity around Christmas.",
-          "Anticipates the Federal Reserve will pivot to easing due to AI stock sell-offs."
-        ],
-        "btc_view": "Cautiously Bullish, expecting a buying opportunity and potential rally through March 2027.",
-        "eth_view": "Not specified",
-        "price_target": "Expects Bitcoin to revisit $41,000 before a potential year-end buying opportunity.",
-        "_validation_warning": "Stance auto-corrected: target 41,000 implies -9.9% downside from current ~45,495, conflicts with 'Cautiously Bullish' stance."
+        "price_target": "Implied bullishness, viewing current prices as a discount to long-term value."
       },
       {
         "name": "Peter Schiff",
         "firm": "Euro Pacific Asset Management",
         "stance": "Very Bearish",
-        "key_quote": "Bitcoin HODLers are in denial. Bitcoin looks like it's about to crash again.",
+        "key_quote": "This is not a Bitcoin crisis. The price is still much too high to qualify.",
         "quote_source": "X (formerly Twitter)",
-        "quote_date": "December 15, 2026",
+        "quote_date": "December 6, 2026",
         "key_views": [
-          "Bitcoin's 2026 performance is one of its worst annual percentage performances.",
-          "Market capitalization loss in 2026 has surpassed previous years in dollar terms.",
-          "Forced selling from ETF redemptions and loan collateral could drive prices down."
+          "Bitcoin is not in a crisis yet, but a drop below $10,000 would qualify.",
+          "The current price action is typical for crypto market cycles.",
+          "Bitcoin could fall to $25,000 or even $19,000 based on historical bear market averages."
         ],
-        "btc_view": "Very Bearish, predicting a crash to $25,000 by year-end.",
+        "btc_view": "Extremely bearish, predicting significant further declines and potential crisis.",
         "eth_view": "Not specified",
-        "price_target": "$25,000 by the end of 2026."
+        "price_target": "$25,000 by year-end; potential crisis below $10,000."
       },
       {
-        "name": "Cathie Wood",
-        "firm": "ARK Invest",
-        "stance": "Bullish",
-        "key_quote": "Bitcoin is an anti-fragile asset in an open-source ecosystem that now is onto and defending against AI enabled hackers.",
-        "quote_source": "X (formerly Twitter)",
-        "quote_date": "December 02, 2026",
+        "name": "Nouriel Roubini",
+        "firm": "New York University Stern School of Business",
+        "stance": "Very Bearish",
+        "key_quote": "Calling Bitcoin or any other crypto vehicle a 'currency' has always been bogus.",
+        "quote_source": "Project Syndicate / Business Insider",
+        "quote_date": "February 18, 2026",
         "key_views": [
-          "Bitcoin may be more resistant to AI-driven hacking than traditional banks.",
-          "Bitcoin's open-source community is actively working on countering AI attacks.",
-          "An anti-fragile system grows stronger under stress."
+          "Bitcoin is a 'bogus' asset and not a currency or store of value.",
+          "Cryptocurrencies pose a risk to the financial system.",
+          "90% of crypto assets are 'junk'."
         ],
-        "btc_view": "Bullish, sees Bitcoin as an anti-fragile asset well-positioned for an AI-driven economy.",
-        "eth_view": "Sold Canadian ETFs holding staked Ethereum.",
-        "price_target": "Previously predicted Bitcoin could reach $1.25 million."
+        "btc_view": "Strongly bearish, viewing Bitcoin as worthless and a speculative bubble.",
+        "eth_view": "Not specified",
+        "price_target": "Implied continued decline; has previously called it a 'Ponzi Game'."
+      },
+      {
+        "name": "Vitalik Buterin",
+        "firm": "Ethereum Co-founder",
+        "stance": "Cautiously Bullish",
+        "key_quote": "I would not sell my ETH even if an AI-driven cybersecurity crisis caused Ethereum to fail.",
+        "quote_source": "X (formerly Twitter)",
+        "quote_date": "December 13, 2026",
+        "key_views": [
+          "Ethereum is preparing for quantum and AI threats with upgrades.",
+          "He remains committed to holding ETH despite potential network failures.",
+          "Believes Ethereum will survive and evolve, potentially into 'Ethereum 3.0'."
+        ],
+        "btc_view": "Not specified",
+        "eth_view": "Bullish on Ethereum's long-term resilience and technological advancements, despite security concerns.",
+        "price_target": "Not specified, but expresses strong conviction in ETH's survival."
       },
       {
         "name": "Anthony Pompliano",
         "firm": "Pomp Investments",
         "stance": "Bullish",
-        "key_quote": "Bitcoin and AI stocks now form one major investment theme, as both attract strong capital inflows.",
-        "quote_source": "Pluang",
-        "quote_date": "December 16, 2026",
+        "key_quote": "In the age of AI, Bitcoin will only be more valuable.",
+        "quote_source": "X (formerly Twitter)",
+        "quote_date": "December 15, 2026",
         "key_views": [
-          "Bitcoin and AI stocks are seen as a single major investment theme.",
-          "Interest rate cuts and confirmation of Bitcoin's quantum resistance could fuel recovery.",
-          "Bitcoin is a 'monster' in financial markets, compounding in value."
+          "Bitcoin and AI are emerging as a single major investment theme.",
+          "Bitcoin's scarcity will be more valuable in an AI-driven world of abundance.",
+          "Most of the crypto industry is 'dead' or 'walking zombies', with only four sectors likely to survive."
         ],
-        "btc_view": "Bullish, sees catalysts for recovery and a steady 2026.",
-        "eth_view": "Not specified",
-        "price_target": "Ruled out a 70%-80% drawdown."
+        "btc_view": "Bullish, seeing Bitcoin as a maturing traditional finance asset and a key part of future investment themes.",
+        "eth_view": "Bullish on specific sectors like infrastructure (exchanges, wallets) and stablecoins.",
+        "price_target": "Not specified, but maintains a strong long-term bullish outlook."
       },
       {
-        "name": "PlanB",
-        "firm": "Independent Analyst",
-        "stance": "Neutral",
-        "key_quote": "Bitcoin's four-year market cycle remains intact, although the asset is trading below its 200-week moving average and realized price.",
-        "quote_source": "Pluang",
-        "quote_date": "December 06, 2026",
+        "name": "Raoul Pal",
+        "firm": "Global Macro Investor",
+        "stance": "Bearish",
+        "key_quote": "Crypto isn't broken, it's a US liquidity squeeze.",
+        "quote_source": "X (formerly Twitter)",
+        "quote_date": "February 2, 2026",
         "key_views": [
-          "Bitcoin's four-year halving cycle remains intact.",
-          "Compares current market panic to previous bear markets.",
-          "Concerns include artificial intelligence and quantum computing."
+          "Bitcoin's recent price action is due to a temporary US liquidity drain, not a broken market.",
+          "Remains strongly bullish on 2026.",
+          "Crypto protocols are addressing AI risks faster than banks."
         ],
-        "btc_view": "Neutral, sees the four-year cycle as intact despite current market conditions.",
-        "eth_view": "Not specified",
-        "price_target": "Not specified"
+        "btc_view": "Very bullish, attributing current downturns to macro liquidity factors rather than fundamental issues.",
+        "eth_view": "Not specified, but generally bullish on crypto's technological advancements.",
+        "price_target": "Implied bullishness for 2026.",
+        "_validation_warning": "Stance auto-corrected: target 2,026 implies -95.5% downside from current ~45,093, conflicts with 'Very Bullish' stance."
       },
       {
         "name": "Andreas Antonopoulos",
-        "firm": "Educator and Author",
+        "firm": "Bitcoin Educator and Author",
         "stance": "Neutral",
-        "key_quote": "There is a real urgency for post-quantum signatures to be implemented in Bitcoin. There is no market panic over these rumors.",
-        "quote_source": "Bitkub.com",
-        "quote_date": "December 06, 2026",
+        "key_quote": "There is no imminent risk to the security of people's Bitcoin holdings.",
+        "quote_source": "Newsletter / PrimeXBT",
+        "quote_date": "December 6, 2026",
         "key_views": [
-          "Rejects fears of Bitcoin going to zero due to AI and quantum computing.",
-          "Emphasizes the need for post-quantum upgrades but downplays immediate risks.",
-          "Suggests Taproot upgrade could be used for post-quantum signatures."
+          "Bitcoin needs post-quantum signatures, but current fears are exaggerated.",
+          "There is no immediate threat to Bitcoin holdings from AI or quantum computing.",
+          "The Taproot upgrade could be a path to implementing post-quantum signatures."
         ],
-        "btc_view": "Neutral, acknowledges the need for upgrades but dismisses immediate panic.",
+        "btc_view": "Neutral, acknowledging the need for upgrades but downplaying immediate risks.",
         "eth_view": "Not specified",
-        "price_target": "Not specified"
+        "price_target": "Not specified, focuses on technical security rather than price."
       },
       {
         "name": "Nic Carter",
         "firm": "Castle Island Ventures",
         "stance": "Cautious",
-        "key_quote": "Bitcoin may have as little as 18 months to transition to a quantum-resistant cryptographic system in a worst-case scenario.",
-        "quote_source": "CoinNess",
+        "key_quote": "Bitcoin has about 18 months to implement measures against potential quantum attacks.",
+        "quote_source": "TokenPost / threadguy interview",
         "quote_date": "December 12, 2026",
         "key_views": [
-          "Bitcoin may have only 18 months to become quantum-resistant.",
-          "Weaknesses persist in Bitcoin's signature scheme, though SHA-256 mining is resistant.",
-          "Blames Adam Back for Bitcoin's 'tardiness' in quantum preparations."
+          "Bitcoin's signature scheme is vulnerable to quantum threats.",
+          "Urges faster planning for post-quantum security, blaming slow progress.",
+          "Believes Bitcoin's SHA-256 mining remains resistant."
         ],
-        "btc_view": "Cautious, highlighting an urgent need for quantum-resistant upgrades.",
+        "btc_view": "Cautious, highlighting a specific technical vulnerability (signature scheme) to quantum computing.",
         "eth_view": "Not specified",
-        "price_target": "Not specified"
+        "price_target": "Not specified, focuses on the technical timeline for quantum resistance."
       },
       {
-        "name": "Lyn Alden",
-        "firm": "Independent Analyst",
-        "stance": "Neutral",
-        "key_quote": "AI-driven cyber threats could require greater cybersecurity investment, though the threat to Bitcoin remains uncertain and no breach of its cryptography has been proven.",
-        "quote_source": "Pluang",
-        "quote_date": "December 15, 2026",
-        "key_views": [
-          "Urges a measured, consensus-based approach to Bitcoin security upgrades.",
-          "Opposes freezing old Bitcoin holdings.",
-          "Households should prepare for potential service disruptions."
-        ],
-        "btc_view": "Neutral, emphasizing measured upgrades and preparedness for disruptions.",
-        "eth_view": "Not specified",
-        "price_target": "Not specified"
-      },
-      {
-        "name": "Arthur Hayes",
-        "firm": "BitMEX",
-        "stance": "Bearish",
-        "key_quote": "Arthur Hayes warns Bitcoin could revisit $41,000 as he predicts more market pain before a major buying opportunity around Christmas.",
-        "quote_source": "FinanceFeeds",
-        "quote_date": "December 10, 2026",
-        "key_views": [
-          "Bitcoin may have established a market bottom near $41,000.",
-          "Diminishing concerns about AI and quantum computing could support recovery.",
-          "Economic consequences of AI-assisted cyberattacks could threaten financial infrastructure."
-        ],
-        "btc_view": "Bearish in the short term, expecting more pain before a buying opportunity.",
-        "eth_view": "Not specified",
-        "price_target": "$41,000 as a potential market bottom."
-      },
-      {
-        "name": "Peter Schiff",
-        "firm": "Euro Pacific Asset Management",
-        "stance": "Very Bearish",
-        "key_quote": "Bitcoin's 2026 performance is one of its worst annual percentage performances, but its loss in market capitalization has surpassed those of previous years.",
+        "name": "Balaji Srinivasan",
+        "firm": "Former Coinbase CTO, Author of 'The Network State'",
+        "stance": "Very Bullish",
+        "key_quote": "I have never been more bullish on crypto.",
         "quote_source": "X (formerly Twitter)",
-        "quote_date": "December 14, 2026",
+        "quote_date": "February 5, 2026",
         "key_views": [
-          "Bitcoin has declined by 46% year-to-date in 2026.",
-          "Market capitalization loss in 2026 is significant in dollar terms.",
-          "Gold is outperforming Bitcoin over the longer term."
+          "Crypto is building a 'code-based order' as the 'rules-based order' collapses.",
+          "Blockchain networks can provide infrastructure for a borderless economic system.",
+          "Calls for more crypto tools for refugees and stateless people."
         ],
-        "btc_view": "Very Bearish, highlighting significant losses and underperformance compared to gold.",
-        "eth_view": "Not specified",
-        "price_target": "Bitcoin could end 2026 with a loss, followed by another losing year in 2027."
+        "btc_view": "Very bullish, viewing crypto as foundational infrastructure for a new global system.",
+        "eth_view": "Not specified, but his broader crypto views encompass Ethereum's potential.",
+        "price_target": "Not specified, focuses on structural shifts rather than short-term price."
       },
       {
-        "name": "Vitalik Buterin",
-        "firm": "Ethereum",
-        "stance": "Neutral",
-        "key_quote": "Vitalik Buterin criticized recent, vague announcements surrounding potential artificial intelligence breakthroughs in cryptography, warning that such secrecy fuels unfounded speculation.",
-        "quote_source": "CryptoPotato",
-        "quote_date": "December 03, 2026",
+        "name": "Jamie Dimon",
+        "firm": "JPMorgan Chase",
+        "stance": "Very Bearish",
+        "key_quote": "I personally think that bitcoin is worthless.",
+        "quote_source": "Institute of International Finance (IIF) Annual Membership Meeting",
+        "quote_date": "October 11, 2021",
         "key_views": [
-          "Criticizes the 'toxic social game' of cryptography announcements.",
-          "Advocates for open-science disclosures and responsible disclosure protocols.",
-          "Concerns about AI undermining cryptographic standards are growing."
+          "Bitcoin is 'worthless' and questions its scarcity.",
+          "Governments will regulate the industry.",
+          "JPMorgan is preparing for post-quantum encryption by July 1, 2027."
         ],
-        "btc_view": "Not specified",
+        "btc_view": "Consistently bearish, viewing Bitcoin as having no intrinsic value.",
+        "eth_view": "Acknowledges blockchain and stablecoins can be real, but focuses on regulation.",
+        "price_target": "Not specified, but maintains a strong negative stance."
+      },
+      {
+        "name": "Willy Woo",
+        "firm": "On-chain Analyst",
+        "stance": "Cautiously Bullish",
+        "key_quote": "Sold 80% of my holdings due to fears that AI could threaten Bitcoin's code.",
+        "quote_source": "Implied by Peter Schiff's commentary",
+        "quote_date": "December 7, 2026 (referencing prior action)",
+        "key_views": [
+          "Sold a significant portion of Bitcoin holdings.",
+          "Concerns about AI posing long-term security threats to Bitcoin's code.",
+          "Previously called a market bottom."
+        ],
+        "btc_view": "Cautiously bullish, but has taken profits due to emerging AI security concerns.",
         "eth_view": "Not specified",
-        "price_target": "Not specified"
+        "price_target": "Not specified, has recently reduced exposure."
       }
     ],
-    "synthesis": "This week's crypto commentary is dominated by discussions around AI and quantum computing threats to cryptography, with a mix of bullish and bearish outlooks. While some, like Michael Saylor, view current price drops as buying opportunities and emphasize Bitcoin's upgradeability, others, like Peter Schiff, predict further significant declines. There's a general consensus on the need for cryptographic upgrades, but disagreement on the urgency and pace, with figures like Nic Carter urging immediate action and others like Andreas Antonopoulos advocating for a less panicked approach.",
+    "synthesis": "This week's commentary reveals a stark divide between staunch Bitcoin bulls like Michael Saylor, who sees current prices as a 'sale,' and persistent bears such as Peter Schiff and Nouriel Roubini, who predict further declines and dismiss crypto's value. Meanwhile, key figures like Vitalik Buterin and Andreas Antonopoulos are focused on the technological future and security, particularly concerning AI and quantum computing threats, with Buterin expressing unwavering commitment to Ethereum.",
     "themes": [
-      "Quantum and AI Threats to Cryptography",
-      "Bitcoin's Upgradeability and Security",
-      "Market Sentiment and Price Predictions",
-      "Federal Reserve Policy and Liquidity"
+      "Quantum Computing and AI Threats to Cryptography",
+      "Bitcoin's Current Market Valuation and Future Price Targets",
+      "The Long-Term Viability and Role of Cryptocurrencies in a Changing World Order"
     ]
   },
   "crypto_status": "fresh"
