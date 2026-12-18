@@ -1456,9 +1456,14 @@ except Exception as e:
 # NO invented values (DATA_INTEGRITY_STANDARD).
 #   bake     : did THIS bake run, and when (fresh = this process reached here).
 #   ppi      : the live PPI (SPY/VIX/VVIX + baked-universe breadth) — score + level.
-#   engines  : return = MLPred effective date; `current` = dated within 10 days of
-#              this bake. (`c78q` and `engines.binary` - the Katalepsis book - and the
-#              per-sleeve `strategies` map were removed 2026-12-17: all sleeves retired.)
+#   engines  : return = the served predictions' effective date (a month-end); `current`
+#              = it is the latest month-end a healthy chain serves (see
+#              bake/system_status_engines.py, 2026-12-18: the old "within 10 days" rule read
+#              stale from the 11th of every month). A bake without quant-historical (the
+#              cloud rebake) carries both this and the watchdog block forward from the
+#              published data named by BAKE_PUBLISHED_DATA instead of writing nulls.
+#              (`c78q` and `engines.binary` - the Katalepsis book - and the per-sleeve
+#              `strategies` map were removed 2026-12-17: all sleeves retired.)
 #   market   : a bake-time snapshot of the US session (rth/pre/after/closed). The
 #              landing recomputes this client-side from the live clock; this is the
 #              SSR/fallback default only.
@@ -1480,15 +1485,6 @@ try:
         if 9 * 60 + 30 <= _mins < 16 * 60:  return "rth"
         if 16 * 60 <= _mins < 20 * 60:      return "after"
         return "closed"
-
-    def _is_current(iso_date, days=10):
-        if not iso_date:
-            return False, None
-        try:
-            _d = datetime.fromisoformat(str(iso_date)[:10])
-            return (_bake_now - _d).days <= days, _d.strftime("%Y-%m-%d")
-        except Exception:
-            return False, None
 
     # --- PPI: computed LIVE/daily, DECOUPLED from the monthly c78q ETL. Inputs are
     # only live market data (SPY/VIX/VVIX from keyless Yahoo) + baked-universe breadth
@@ -1521,20 +1517,20 @@ try:
     # P&L), the per-sleeve `strategies` map (including the axia/horme/krasis "retired"
     # fallback), or `engines.binary`, which was the c78q TARGET BOOK's as-of date. The bake
     # reads no rebalance_schedule.json, c78q.json or *_strategy.json any more.
+    from system_status_engines import predictions_current, return_as_of, watchdog_block
+    # BAKE_PUBLISHED_DATA: the data directory the site already serves (the cloud rebake
+    # points it at quant-dashboard-pro-v2's public/data). Unset on the local nightly, which
+    # has its own predictions CSV and watchdog_status.json.
+    _published = os.environ.get("BAKE_PUBLISHED_DATA") or None
     _mlpred_eff = _eff if "_eff" in dir() else None
-    _ret_cur, _ret_d = _is_current(_mlpred_eff)
+    _ret_asof, _ret_src = return_as_of(_mlpred_eff, _published)
+    _ret_cur, _ret_d = predictions_current(_ret_asof, _bake_now)
 
     # --- watchdog flag: ops/chain_watchdog.py (quant-historical) drops watchdog_status.json
     # into public/data on every run; fold it in so the landing HUD FRESH/STALE badge can
-    # reflect pipeline health on the next bake. Absent file = watchdog state unknown (null).
-    _watchdog = None
-    try:
-        if os.path.exists(f"{OUT}/watchdog_status.json"):
-            _wd = json.load(open(f"{OUT}/watchdog_status.json"))
-            _watchdog = {"ok": bool(_wd.get("ok")), "alerts": _wd.get("alerts") or [],
-                         "checked_at": _wd.get("checked_at")}
-    except Exception:
-        pass
+    # reflect pipeline health on the next bake. The cloud rebake has no local copy and reads
+    # the published one; null only when neither exists (watchdog state unknown).
+    _watchdog, _watchdog_src = watchdog_block(OUT, _published)
 
     _status = {
         "bake": {"fresh": True, "at": _bake_now.replace(microsecond=0).isoformat()},
@@ -1547,13 +1543,16 @@ try:
         "_meta": {
             "ppi_as_of": _ppi_as_of,
             "ppi_breadth_pct": round(_ppi_breadth, 1) if _ppi_breadth is not None else None,
+            "return_as_of_source": _ret_src,
+            "watchdog_source": _watchdog_src,
             "source": "PPI computed live (SPY/VIX/VVIX + baked-universe breadth); "
                       "mlpred effective_date; US session snapshot",
         },
     }
     json.dump(deep_clean(_status), open(f"{OUT}/system_status.json", "w"), indent=2)
     log(f"wrote system_status.json (ppi={_ppi.get('score')} {_ppi.get('level')}, "
-        f"market={_status['market']['state']}, mlpred_asof={_ret_d})")
+        f"market={_status['market']['state']}, mlpred_asof={_ret_d} current={_ret_cur} "
+        f"[{_ret_src}], watchdog [{_watchdog_src}])")
 
     # keep the freshness manifest in sync (upsert, never clobber sibling entries)
     try:
