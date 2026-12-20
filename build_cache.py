@@ -234,9 +234,9 @@ SUPPLEMENTAL = [
 # HOLDINGS GO IN TWO PLACES, TICKERS ONLY (2026-12-20). A held stock that is in no list above is
 # added to PORTFOLIO_STOCKS here; a held fund is added to the "Portfolio funds" group at the end
 # of ETFS below. This repo is public: never write share counts, weights or cost basis in it.
-# ANT waits for the missing-data scoring fix.
-# SPCX waits too: adding it changes other stocks' ratings (full-bake comparison, 2026-12-20).
-PORTFOLIO_STOCKS = ["CLS","IREN","ASTS","RKLB","BMNR","ONDS","CRDO","LITE","TH"]
+# SPCX (Space Exploration Technologies Corp., listed 2026-06-12) and ANT (Anthropic, PBC, listed
+# 2026-11-19) have short histories: what a year of closes cannot supply stays blank, never 0.
+PORTFOLIO_STOCKS = ["CLS","IREN","ASTS","RKLB","BMNR","ONDS","CRDO","LITE","TH","SPCX","ANT"]
 
 ETFS = [
     # Broad market
