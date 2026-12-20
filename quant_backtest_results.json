@@ -1,5 +1,5 @@
 {
-  "last_run_utc": "2026-12-14T03:14:48.759557+00:00",
+  "last_run_utc": "2026-12-20T16:43:26.568785+00:00",
   "strategy_label": "TOP-25 equal-weight \u00b7 quarterly rebalance \u00b7 2011+ (EDGAR point-in-time era)",
   "source": "build_quant_backtest.py (per-preset rebuild 2026-07-02)",
   "parameters": {
@@ -19,22 +19,22 @@
     "realistic_strategy": {
       "n_periods": 62,
       "win_rate_pct": 80.64516129032258,
-      "avg_return_pct": 4.443310194826782,
-      "avg_win_pct": 8.04588829665116,
-      "avg_loss_pct": -10.56743189610813,
+      "avg_return_pct": 4.467581958088176,
+      "avg_win_pct": 8.04492936906557,
+      "avg_loss_pct": -10.438032254317637,
       "best_period_pct": 30.00198314828991,
       "worst_period_pct": -36.19684701664624,
-      "total_compounded_pct": 960.3135146044124
+      "total_compounded_pct": 977.9992209989281
     },
     "theoretical_max_strategy": {
       "n_periods": 62,
       "win_rate_pct": 100.0,
-      "avg_return_pct": 15.729839618997094,
-      "avg_win_pct": 15.729839618997094,
+      "avg_return_pct": 15.745522540132589,
+      "avg_win_pct": 15.745522540132589,
       "avg_loss_pct": 0,
       "best_period_pct": 42.36593345710005,
       "worst_period_pct": 3.5102197013155494,
-      "total_compounded_pct": 759928.7093739539
+      "total_compounded_pct": 767125.1899061998
     },
     "spy_benchmark": {
       "n_periods": 62,
@@ -46,7 +46,7 @@
       "worst_period_pct": -24.231231693867926,
       "total_compounded_pct": 428.8638272062652
     },
-    "avg_data_quality_across_run": 85.90335021196465
+    "avg_data_quality_across_run": 85.93299416648208
   },
   "presets": {
     "equal": {
@@ -58,39 +58,39 @@
         "momentum": 0.25
       },
       "headline": {
-        "cagr_pct": 16.45,
-        "sharpe": 0.85,
+        "cagr_pct": 16.58,
+        "sharpe": 0.86,
         "max_dd_pct": -36.37,
         "win_rate_pct": 80.6,
         "n_periods": 62,
-        "total_compounded_pct": 960.3
+        "total_compounded_pct": 978.0
       },
       "checkpoint_returns_pct": [
         12.9371,
         2.0702,
-        -11.1942,
+        -10.5765,
         14.4062,
         15.6415,
         -6.7022,
-        7.4645,
+        7.4099,
         1.9764,
         11.3862,
         4.437,
         10.3097,
         12.3628,
         2.7912,
-        3.6724,
-        3.7307,
-        1.5162,
+        3.7044,
+        4.0305,
+        0.9467,
         6.3747,
-        -2.5834,
-        -12.1648,
+        -2.5884,
+        -11.1384,
         2.4947,
-        0.5444,
-        2.3185,
-        4.5684,
-        4.6805,
-        5.8801,
+        0.3538,
+        2.4801,
+        4.0418,
+        4.6086,
+        6.3641,
         6.7541,
         8.7469,
         9.1884,
@@ -106,7 +106,7 @@
         30.002,
         9.9441,
         11.5257,
-        15.6547,
+        16.0417,
         12.0903,
         1.3964,
         11.0958,
@@ -125,9 +125,9 @@
         -7.3364,
         27.8447,
         12.5569,
-        1.2883,
-        -0.3197,
-        6.96,
+        1.2795,
+        -0.4061,
+        6.9697,
         null,
         null
       ]
@@ -141,12 +141,12 @@
         "momentum": 0.8
       },
       "headline": {
-        "cagr_pct": 27.73,
-        "sharpe": 1.04,
+        "cagr_pct": 27.84,
+        "sharpe": 1.05,
         "max_dd_pct": -28.98,
-        "win_rate_pct": 77.4,
+        "win_rate_pct": 75.8,
         "n_periods": 62,
-        "total_compounded_pct": 4339.0
+        "total_compounded_pct": 4400.0
       },
       "checkpoint_returns_pct": [
         11.5889,
@@ -170,9 +170,9 @@
         -14.7455,
         8.6671,
         -1.1191,
-        -5.6809,
+        -4.5274,
         9.732,
-        -4.3879,
+        -1.8512,
         3.2048,
         7.7641,
         7.3062,
@@ -189,11 +189,11 @@
         56.0597,
         22.1342,
         36.1945,
-        20.1367,
+        17.7299,
         8.6298,
-        0.2179,
-        18.2364,
-        -9.2012,
+        -0.1791,
+        17.9891,
+        -9.0555,
         -19.8022,
         3.6275,
         12.4979,
@@ -224,39 +224,39 @@
         "momentum": 0.2
       },
       "headline": {
-        "cagr_pct": 16.64,
-        "sharpe": 0.91,
+        "cagr_pct": 16.44,
+        "sharpe": 0.9,
         "max_dd_pct": -37.32,
-        "win_rate_pct": 82.3,
+        "win_rate_pct": 79.0,
         "n_periods": 62,
-        "total_compounded_pct": 987.4
+        "total_compounded_pct": 958.5
       },
       "checkpoint_returns_pct": [
         11.6555,
-        4.1062,
-        -9.6887,
-        10.2982,
-        13.2631,
+        2.8393,
+        -9.9504,
+        10.5203,
+        13.932,
         -4.6306,
-        8.2498,
-        3.2556,
+        7.7727,
+        2.8328,
         10.0304,
         3.9358,
-        10.5015,
-        8.9608,
-        8.1184,
-        5.1993,
-        0.3333,
-        6.388,
+        10.0436,
+        8.4618,
+        9.5645,
+        4.9499,
+        -0.1002,
+        7.2336,
         4.1648,
-        1.3311,
-        -8.4938,
+        1.247,
+        -9.0055,
         2.8154,
-        -0.4396,
-        0.6846,
-        2.0969,
-        5.9748,
-        8.4591,
+        -1.5877,
+        -0.7954,
+        2.0942,
+        5.5495,
+        9.3734,
         7.0225,
         8.4971,
         10.7691,
@@ -291,9 +291,9 @@
         -6.5139,
         24.5049,
         5.3398,
-        -2.1316,
-        7.2674,
-        5.0839,
+        -2.0256,
+        8.3011,
+        5.1813,
         null,
         null
       ]
@@ -303,8 +303,8 @@
     {
       "date": "2011-01-01",
       "n_candidates_screened": 949,
-      "n_qualified": 534,
-      "avg_data_quality": 70.76779026217228,
+      "n_qualified": 532,
+      "avg_data_quality": 70.82706766917293,
       "spy_return_pct": 4.801252025347484,
       "top_picks": [
         {
@@ -734,8 +734,8 @@
     {
       "date": "2011-04-01",
       "n_candidates_screened": 957,
-      "n_qualified": 555,
-      "avg_data_quality": 73.63963963963964,
+      "n_qualified": 552,
+      "avg_data_quality": 73.68659420289855,
       "spy_return_pct": -0.8862130904028572,
       "top_picks": [
         {
@@ -1155,8 +1155,8 @@
           "n_simulated": 25
         },
         "v_heavy": {
-          "realistic": 4.106244561942768,
-          "max": 10.684328233789667,
+          "realistic": 2.839258033780295,
+          "max": 10.328277447222952,
           "n_picks": 25,
           "n_simulated": 25
         }
@@ -1165,8 +1165,8 @@
     {
       "date": "2011-07-01",
       "n_candidates_screened": 958,
-      "n_qualified": 570,
-      "avg_data_quality": 73.28070175438596,
+      "n_qualified": 567,
+      "avg_data_quality": 73.32451499118166,
       "spy_return_pct": -13.34378387210236,
       "top_picks": [
         {
@@ -1474,22 +1474,6 @@
           }
         },
         {
-          "ticker": "TECH",
-          "composite_score": 81.25,
-          "data_quality": 70,
-          "weight": 0.04,
-          "entry_price": 20.842500686645508,
-          "realistic_return_pct": -17.284398689431672,
-          "max_return_pct": 2.111064470257671,
-          "pillar_scores": {
-            "momentum": 90,
-            "valuation": 90,
-            "growth": 50,
-            "profitability": 95,
-            "financial_health": 50
-          }
-        },
-        {
           "ticker": "INTC",
           "composite_score": 80.53819349587519,
           "data_quality": 100,
@@ -1568,14 +1552,30 @@
             "profitability": 65,
             "financial_health": 90
           }
+        },
+        {
+          "ticker": "ZD",
+          "composite_score": 78.75,
+          "data_quality": 60,
+          "weight": 0.04,
+          "entry_price": 24.547826766967773,
+          "realistic_return_pct": -1.8420169926786294,
+          "max_return_pct": 13.354588232240994,
+          "pillar_scores": {
+            "momentum": 90,
+            "valuation": 80,
+            "growth": 50,
+            "profitability": 95,
+            "financial_health": 50
+          }
         }
       ],
-      "portfolio_return_realistic": -11.194153987994332,
-      "portfolio_return_max": 10.519423675792854,
+      "portfolio_return_realistic": -10.57645872012421,
+      "portfolio_return_max": 10.969164626272189,
       "preset_returns": {
         "equal": {
-          "realistic": -11.194153987994332,
-          "max": 10.519423675792854,
+          "realistic": -10.57645872012421,
+          "max": 10.969164626272189,
           "n_picks": 25,
           "n_simulated": 25
         },
@@ -1586,8 +1586,8 @@
           "n_simulated": 25
         },
         "v_heavy": {
-          "realistic": -9.688655209909385,
-          "max": 10.91915290258565,
+          "realistic": -9.950367544749689,
+          "max": 10.84411731978342,
           "n_picks": 25,
           "n_simulated": 25
         }
@@ -1596,8 +1596,8 @@
     {
       "date": "2011-10-01",
       "n_candidates_screened": 959,
-      "n_qualified": 678,
-      "avg_data_quality": 67.72861356932154,
+      "n_qualified": 675,
+      "avg_data_quality": 67.74074074074075,
       "spy_return_pct": 14.163558311289428,
       "top_picks": [
         {
@@ -2017,8 +2017,8 @@
           "n_simulated": 25
         },
         "v_heavy": {
-          "realistic": 10.298177379538423,
-          "max": 20.353638535368074,
+          "realistic": 10.520293171691028,
+          "max": 20.63281720101833,
           "n_picks": 25,
           "n_simulated": 25
         }
@@ -2027,8 +2027,8 @@
     {
       "date": "2012-01-01",
       "n_candidates_screened": 963,
-      "n_qualified": 813,
-      "avg_data_quality": 74.32964329643296,
+      "n_qualified": 809,
+      "avg_data_quality": 74.36959208899876,
       "spy_return_pct": 11.247055951286764,
       "top_picks": [
         {
@@ -2448,8 +2448,8 @@
           "n_simulated": 25
         },
         "v_heavy": {
-          "realistic": 13.263100405093319,
-          "max": 18.253210883902053,
+          "realistic": 13.931974435016118,
+          "max": 18.97143806487866,
           "n_picks": 25,
           "n_simulated": 25
         }
@@ -2458,8 +2458,8 @@
     {
       "date": "2012-04-01",
       "n_candidates_screened": 970,
-      "n_qualified": 825,
-      "avg_data_quality": 76.56969696969696,
+      "n_qualified": 821,
+      "avg_data_quality": 76.57734470158343,
       "spy_return_pct": -4.046806530297153,
       "top_picks": [
         {
@@ -2889,8 +2889,8 @@
     {
       "date": "2012-07-01",
       "n_candidates_screened": 977,
-      "n_qualified": 830,
-      "avg_data_quality": 77.01204819277109,
+      "n_qualified": 826,
+      "avg_data_quality": 77.02179176755448,
       "spy_return_pct": 5.464806251599121,
       "top_picks": [
         {
@@ -3150,22 +3150,6 @@
           }
         },
         {
-          "ticker": "TECH",
-          "composite_score": 78.42550345228415,
-          "data_quality": 85,
-          "weight": 0.04,
-          "entry_price": 18.549999237060547,
-          "realistic_return_pct": -3.045814824510552,
-          "max_return_pct": 2.4528298782731084,
-          "pillar_scores": {
-            "momentum": 58.7020138091366,
-            "valuation": 90,
-            "growth": 70,
-            "profitability": 95,
-            "financial_health": 50
-          }
-        },
-        {
           "ticker": "WAB",
           "composite_score": 77.88063100058177,
           "data_quality": 100,
@@ -3292,14 +3276,30 @@
             "profitability": 65,
             "financial_health": 90
           }
+        },
+        {
+          "ticker": "ACIW",
+          "composite_score": 75.0,
+          "data_quality": 80,
+          "weight": 0.04,
+          "entry_price": 14.736666679382324,
+          "realistic_return_pct": -4.410764202461541,
+          "max_return_pct": 5.2703006597955095,
+          "pillar_scores": {
+            "momentum": 90,
+            "valuation": 50,
+            "growth": 95,
+            "profitability": 65,
+            "financial_health": 50
+          }
         }
       ],
-      "portfolio_return_realistic": 7.464510904063802,
-      "portfolio_return_max": 14.230423205837779,
+      "portfolio_return_realistic": 7.4099129289457615,
+      "portfolio_return_max": 14.343122037098674,
       "preset_returns": {
         "equal": {
-          "realistic": 7.464510904063802,
-          "max": 14.230423205837779,
+          "realistic": 7.4099129289457615,
+          "max": 14.343122037098674,
           "n_picks": 25,
           "n_simulated": 25
         },
@@ -3310,8 +3310,8 @@
           "n_simulated": 25
         },
         "v_heavy": {
-          "realistic": 8.249777253845917,
-          "max": 15.116292435145045,
+          "realistic": 7.77273557617249,
+          "max": 15.052700747785762,
           "n_picks": 25,
           "n_simulated": 25
         }
@@ -3320,8 +3320,8 @@
     {
       "date": "2012-10-01",
       "n_candidates_screened": 981,
-      "n_qualified": 840,
-      "avg_data_quality": 77.58928571428571,
+      "n_qualified": 836,
+      "avg_data_quality": 77.58373205741627,
       "spy_return_pct": 1.1846147438690537,
       "top_picks": [
         {
@@ -3741,8 +3741,8 @@
           "n_simulated": 25
         },
         "v_heavy": {
-          "realistic": 3.2556265297380413,
-          "max": 7.642239449291659,
+          "realistic": 2.832807855876547,
+          "max": 7.650838560604435,
           "n_picks": 25,
           "n_simulated": 25
         }
@@ -3751,8 +3751,8 @@
     {
       "date": "2013-01-01",
       "n_candidates_screened": 985,
-      "n_qualified": 843,
-      "avg_data_quality": 80.61091340450771,
+      "n_qualified": 839,
+      "avg_data_quality": 80.60190703218117,
       "spy_return_pct": 6.278240669740294,
       "top_picks": [
         {
@@ -4182,8 +4182,8 @@
     {
       "date": "2013-04-01",
       "n_candidates_screened": 993,
-      "n_qualified": 850,
-      "avg_data_quality": 81.84117647058824,
+      "n_qualified": 846,
+      "avg_data_quality": 81.82033096926713,
       "spy_return_pct": 3.22332501180955,
       "top_picks": [
         {
@@ -4613,8 +4613,8 @@
     {
       "date": "2013-07-01",
       "n_candidates_screened": 1004,
-      "n_qualified": 856,
-      "avg_data_quality": 81.79906542056075,
+      "n_qualified": 852,
+      "avg_data_quality": 81.77816901408451,
       "spy_return_pct": 4.678980554784074,
       "top_picks": [
         {
@@ -5034,8 +5034,8 @@
           "n_simulated": 25
         },
         "v_heavy": {
-          "realistic": 10.501480891097463,
-          "max": 16.97555912091431,
+          "realistic": 10.043579360567023,
+          "max": 16.708216614079035,
           "n_picks": 25,
           "n_simulated": 25
         }
@@ -5044,8 +5044,8 @@
     {
       "date": "2013-10-01",
       "n_candidates_screened": 1009,
-      "n_qualified": 862,
-      "avg_data_quality": 82.35498839907193,
+      "n_qualified": 858,
+      "avg_data_quality": 82.33682983682984,
       "spy_return_pct": 8.55085112759516,
       "top_picks": [
         {
@@ -5465,8 +5465,8 @@
           "n_simulated": 25
         },
         "v_heavy": {
-          "realistic": 8.960841186786888,
-          "max": 14.380860274621128,
+          "realistic": 8.461822417249705,
+          "max": 14.431219317681164,
           "n_picks": 25,
           "n_simulated": 25
         }
@@ -5475,8 +5475,8 @@
     {
       "date": "2014-01-01",
       "n_candidates_screened": 1022,
-      "n_qualified": 868,
-      "avg_data_quality": 82.62672811059907,
+      "n_qualified": 864,
+      "avg_data_quality": 82.60995370370371,
       "spy_return_pct": 3.2582586778524414,
       "top_picks": [
         {
@@ -5896,8 +5896,8 @@
           "n_simulated": 25
         },
         "v_heavy": {
-          "realistic": 8.118448675216875,
-          "max": 12.991932057876307,
+          "realistic": 9.564526503315427,
+          "max": 14.077985427143354,
           "n_picks": 25,
           "n_simulated": 25
         }
@@ -5906,8 +5906,8 @@
     {
       "date": "2014-04-01",
       "n_candidates_screened": 1030,
-      "n_qualified": 880,
-      "avg_data_quality": 83.02272727272727,
+      "n_qualified": 876,
+      "avg_data_quality": 83.0079908675799,
       "spy_return_pct": 3.9681281384877156,
       "top_picks": [
         {
@@ -6068,22 +6068,6 @@
             "growth": 95,
             "profitability": 95,
             "financial_health": 40
-          }
-        },
-        {
-          "ticker": "TECH",
-          "composite_score": 82.5,
-          "data_quality": 85,
-          "weight": 0.04,
-          "entry_price": 21.342500686645508,
-          "realistic_return_pct": 8.433872222793685,
-          "max_return_pct": 8.433872222793685,
-          "pillar_scores": {
-            "momentum": 90,
-            "valuation": 90,
-            "growth": 55,
-            "profitability": 95,
-            "financial_health": 50
           }
         },
         {
@@ -6309,14 +6293,30 @@
             "profitability": 80,
             "financial_health": 50
           }
+        },
+        {
+          "ticker": "MPWR",
+          "composite_score": 78.75,
+          "data_quality": 85,
+          "weight": 0.04,
+          "entry_price": 38.77000045776367,
+          "realistic_return_pct": 9.233938545493437,
+          "max_return_pct": 9.569252103864061,
+          "pillar_scores": {
+            "momentum": 90,
+            "valuation": 90,
+            "growth": 70,
+            "profitability": 65,
+            "financial_health": 50
+          }
         }
       ],
-      "portfolio_return_realistic": 3.6724320253059552,
-      "portfolio_return_max": 6.699087776524953,
+      "portfolio_return_realistic": 3.704434678213945,
+      "portfolio_return_max": 6.744502971767769,
       "preset_returns": {
         "equal": {
-          "realistic": 3.6724320253059552,
-          "max": 6.699087776524953,
+          "realistic": 3.704434678213945,
+          "max": 6.744502971767769,
           "n_picks": 25,
           "n_simulated": 25
         },
@@ -6327,8 +6327,8 @@
           "n_simulated": 25
         },
         "v_heavy": {
-          "realistic": 5.199310212712943,
-          "max": 7.6679954401235655,
+          "realistic": 4.949895280975307,
+          "max": 7.474694259850886,
           "n_picks": 25,
           "n_simulated": 25
         }
@@ -6337,8 +6337,8 @@
     {
       "date": "2014-07-01",
       "n_candidates_screened": 1044,
-      "n_qualified": 885,
-      "avg_data_quality": 83.12429378531074,
+      "n_qualified": 881,
+      "avg_data_quality": 83.11010215664018,
       "spy_return_pct": 0.2588410445087643,
       "top_picks": [
         {
@@ -6534,22 +6534,6 @@
           }
         },
         {
-          "ticker": "TECH",
-          "composite_score": 82.5,
-          "data_quality": 85,
-          "weight": 0.04,
-          "entry_price": 23.142499923706055,
-          "realistic_return_pct": 1.3071179523189627,
-          "max_return_pct": 4.450688949081188,
-          "pillar_scores": {
-            "momentum": 75,
-            "valuation": 90,
-            "growth": 70,
-            "profitability": 95,
-            "financial_health": 50
-          }
-        },
-        {
           "ticker": "UTHR",
           "composite_score": 82.5,
           "data_quality": 85,
@@ -6740,14 +6724,30 @@
             "profitability": 50,
             "financial_health": 90
           }
+        },
+        {
+          "ticker": "UNP",
+          "composite_score": 78.75,
+          "data_quality": 90,
+          "weight": 0.04,
+          "entry_price": 99.75,
+          "realistic_return_pct": 8.802003788768797,
+          "max_return_pct": 9.854638427122493,
+          "pillar_scores": {
+            "momentum": 75,
+            "valuation": 90,
+            "growth": 55,
+            "profitability": 95,
+            "financial_health": 75
+          }
         }
       ],
-      "portfolio_return_realistic": 3.730729598573562,
-      "portfolio_return_max": 10.358411572078627,
+      "portfolio_return_realistic": 4.030525032031555,
+      "portfolio_return_max": 10.574569551200277,
       "preset_returns": {
         "equal": {
-          "realistic": 3.730729598573562,
-          "max": 10.358411572078627,
+          "realistic": 4.030525032031555,
+          "max": 10.574569551200277,
           "n_picks": 25,
           "n_simulated": 25
         },
@@ -6758,8 +6758,8 @@
           "n_simulated": 25
         },
         "v_heavy": {
-          "realistic": 0.33331875756388724,
-          "max": 6.510333742659197,
+          "realistic": -0.10016365097590306,
+          "max": 6.425029857613874,
           "n_picks": 25,
           "n_simulated": 25
         }
@@ -6768,8 +6768,8 @@
     {
       "date": "2014-10-01",
       "n_candidates_screened": 1051,
-      "n_qualified": 900,
-      "avg_data_quality": 83.17777777777778,
+      "n_qualified": 896,
+      "avg_data_quality": 83.1640625,
       "spy_return_pct": 6.81759690449545,
       "top_picks": [
         {
@@ -6914,22 +6914,6 @@
             "growth": 95,
             "profitability": 95,
             "financial_health": 40
-          }
-        },
-        {
-          "ticker": "TECH",
-          "composite_score": 82.5,
-          "data_quality": 85,
-          "weight": 0.04,
-          "entry_price": 23.387500762939453,
-          "realistic_return_pct": -0.16034368892101036,
-          "max_return_pct": 1.4216933813720123,
-          "pillar_scores": {
-            "momentum": 75,
-            "valuation": 90,
-            "growth": 70,
-            "profitability": 95,
-            "financial_health": 50
           }
         },
         {
@@ -7171,14 +7155,30 @@
             "profitability": 80,
             "financial_health": 90
           }
+        },
+        {
+          "ticker": "OLED",
+          "composite_score": 77.61935690171761,
+          "data_quality": 85,
+          "weight": 0.04,
+          "entry_price": 32.63999938964844,
+          "realistic_return_pct": -14.399506567029515,
+          "max_return_pct": 0.7965751871702753,
+          "pillar_scores": {
+            "momentum": 60.47742760687044,
+            "valuation": 60,
+            "growth": 95,
+            "profitability": 95,
+            "financial_health": 50
+          }
         }
       ],
-      "portfolio_return_realistic": 1.5162405855224856,
-      "portfolio_return_max": 9.126881586730843,
+      "portfolio_return_realistic": 0.9466740703981453,
+      "portfolio_return_max": 9.101876858962774,
       "preset_returns": {
         "equal": {
-          "realistic": 1.5162405855224856,
-          "max": 9.126881586730843,
+          "realistic": 0.9466740703981453,
+          "max": 9.101876858962774,
           "n_picks": 25,
           "n_simulated": 25
         },
@@ -7189,8 +7189,8 @@
           "n_simulated": 25
         },
         "v_heavy": {
-          "realistic": 6.38801506693442,
-          "max": 12.078741503553676,
+          "realistic": 7.233553802119056,
+          "max": 12.860998755926595,
           "n_picks": 25,
           "n_simulated": 25
         }
@@ -7199,8 +7199,8 @@
     {
       "date": "2015-01-01",
       "n_candidates_screened": 1061,
-      "n_qualified": 911,
-      "avg_data_quality": 83.1284302963776,
+      "n_qualified": 907,
+      "avg_data_quality": 83.0981256890849,
       "spy_return_pct": 0.4916564287762218,
       "top_picks": [
         {
@@ -7630,8 +7630,8 @@
     {
       "date": "2015-04-01",
       "n_candidates_screened": 1070,
-      "n_qualified": 915,
-      "avg_data_quality": 83.50273224043715,
+      "n_qualified": 911,
+      "avg_data_quality": 83.4742041712404,
       "spy_return_pct": 0.07292618254689741,
       "top_picks": [
         {
@@ -7712,22 +7712,6 @@
             "growth": 95,
             "profitability": 95,
             "financial_health": 60
-          }
-        },
-        {
-          "ticker": "TECH",
-          "composite_score": 82.91304288854921,
-          "data_quality": 100,
-          "weight": 0.04,
-          "entry_price": 25.072500228881836,
-          "realistic_return_pct": -1.814736941080672,
-          "max_return_pct": 2.4628589073237395,
-          "pillar_scores": {
-            "momentum": 61.65217155419686,
-            "valuation": 90,
-            "growth": 85,
-            "profitability": 95,
-            "financial_health": 90
           }
         },
         {
@@ -8033,14 +8017,30 @@
             "profitability": 95,
             "financial_health": 90
           }
+        },
+        {
+          "ticker": "BXMT",
+          "composite_score": 75.26839662262033,
+          "data_quality": 75,
+          "weight": 0.04,
+          "entry_price": 28.3700008392334,
+          "realistic_return_pct": -1.9386715831483972,
+          "max_return_pct": 11.173775052942874,
+          "pillar_scores": {
+            "momentum": 51.073586490481304,
+            "valuation": 60,
+            "growth": 95,
+            "profitability": 95,
+            "financial_health": 50
+          }
         }
       ],
-      "portfolio_return_realistic": -2.583440689360436,
-      "portfolio_return_max": 10.692652373275644,
+      "portfolio_return_realistic": -2.588398075043145,
+      "portfolio_return_max": 11.04108901910041,
       "preset_returns": {
         "equal": {
-          "realistic": -2.583440689360436,
-          "max": 10.692652373275644,
+          "realistic": -2.588398075043145,
+          "max": 11.04108901910041,
           "n_picks": 25,
           "n_simulated": 25
         },
@@ -8051,8 +8051,8 @@
           "n_simulated": 25
         },
         "v_heavy": {
-          "realistic": 1.331141556250727,
-          "max": 11.616078822106793,
+          "realistic": 1.2470181438665486,
+          "max": 11.867301863631601,
           "n_picks": 25,
           "n_simulated": 25
         }
@@ -8061,8 +8061,8 @@
     {
       "date": "2015-07-01",
       "n_candidates_screened": 1084,
-      "n_qualified": 926,
-      "avg_data_quality": 83.4719222462203,
+      "n_qualified": 922,
+      "avg_data_quality": 83.44360086767895,
       "spy_return_pct": -9.33976138930723,
       "top_picks": [
         {
@@ -8175,22 +8175,6 @@
             "growth": 70,
             "profitability": 80,
             "financial_health": 50
-          }
-        },
-        {
-          "ticker": "TECH",
-          "composite_score": 81.38859378271022,
-          "data_quality": 100,
-          "weight": 0.04,
-          "entry_price": 24.61750030517578,
-          "realistic_return_pct": -7.758707519993553,
-          "max_return_pct": 12.785616108272782,
-          "pillar_scores": {
-            "momentum": 55.554375130840896,
-            "valuation": 90,
-            "growth": 85,
-            "profitability": 95,
-            "financial_health": 90
           }
         },
         {
@@ -8464,14 +8448,30 @@
             "profitability": 65,
             "financial_health": 75
           }
+        },
+        {
+          "ticker": "NVDA",
+          "composite_score": 75.0,
+          "data_quality": 100,
+          "weight": 0.04,
+          "entry_price": 0.5027499794960022,
+          "realistic_return_pct": 17.901548890926755,
+          "max_return_pct": 18.249632917177696,
+          "pillar_scores": {
+            "momentum": 75,
+            "valuation": 90,
+            "growth": 70,
+            "profitability": 65,
+            "financial_health": 75
+          }
         }
       ],
-      "portfolio_return_realistic": -12.164761599905775,
-      "portfolio_return_max": 7.323050126908753,
+      "portfolio_return_realistic": -11.138351343468964,
+      "portfolio_return_max": 7.54161079926495,
       "preset_returns": {
         "equal": {
-          "realistic": -12.164761599905775,
-          "max": 7.323050126908753,
+          "realistic": -11.138351343468964,
+          "max": 7.54161079926495,
           "n_picks": 25,
           "n_simulated": 25
         },
@@ -8482,8 +8482,8 @@
           "n_simulated": 25
         },
         "v_heavy": {
-          "realistic": -8.493770959532746,
-          "max": 9.232790039374175,
+          "realistic": -9.005474740392295,
+          "max": 8.751993500436166,
           "n_picks": 25,
           "n_simulated": 25
         }
@@ -8492,8 +8492,8 @@
     {
       "date": "2015-10-01",
       "n_candidates_screened": 1093,
-      "n_qualified": 930,
-      "avg_data_quality": 83.91397849462365,
+      "n_qualified": 926,
+      "avg_data_quality": 83.88768898488121,
       "spy_return_pct": 7.182630220295833,
       "top_picks": [
         {
@@ -8923,8 +8923,8 @@
     {
       "date": "2016-01-01",
       "n_candidates_screened": 1099,
-      "n_qualified": 946,
-      "avg_data_quality": 83.82663847780127,
+      "n_qualified": 942,
+      "avg_data_quality": 83.8004246284501,
       "spy_return_pct": 2.6017289903398706,
       "top_picks": [
         {
@@ -9216,22 +9216,6 @@
           }
         },
         {
-          "ticker": "TECH",
-          "composite_score": 76.26366960962376,
-          "data_quality": 100,
-          "weight": 0.04,
-          "entry_price": 22.5,
-          "realistic_return_pct": 5.166668362087674,
-          "max_return_pct": 6.177775065104166,
-          "pillar_scores": {
-            "momentum": 50.054678438495046,
-            "valuation": 90,
-            "growth": 70,
-            "profitability": 95,
-            "financial_health": 90
-          }
-        },
-        {
           "ticker": "BXMT",
           "composite_score": 76.25,
           "data_quality": 75,
@@ -9326,14 +9310,30 @@
             "profitability": 80,
             "financial_health": 20
           }
+        },
+        {
+          "ticker": "GPN",
+          "composite_score": 72.5,
+          "data_quality": 100,
+          "weight": 0.04,
+          "entry_price": 64.51000213623047,
+          "realistic_return_pct": 0.4030297600779615,
+          "max_return_pct": 1.224617717201499,
+          "pillar_scores": {
+            "momentum": 90,
+            "valuation": 80,
+            "growth": 55,
+            "profitability": 65,
+            "financial_health": 20
+          }
         }
       ],
-      "portfolio_return_realistic": 0.5443652959489106,
-      "portfolio_return_max": 6.816454870392059,
+      "portfolio_return_realistic": 0.3538197518685221,
+      "portfolio_return_max": 6.618328576475952,
       "preset_returns": {
         "equal": {
-          "realistic": 0.5443652959489106,
-          "max": 6.816454870392059,
+          "realistic": 0.3538197518685221,
+          "max": 6.618328576475952,
           "n_picks": 25,
           "n_simulated": 25
         },
@@ -9344,8 +9344,8 @@
           "n_simulated": 25
         },
         "v_heavy": {
-          "realistic": -0.43963551428294556,
-          "max": 5.324001670316062,
+          "realistic": -1.5876787483524104,
+          "max": 5.226423229571083,
           "n_picks": 25,
           "n_simulated": 25
         }
@@ -9354,8 +9354,8 @@
     {
       "date": "2016-04-01",
       "n_candidates_screened": 1100,
-      "n_qualified": 952,
-      "avg_data_quality": 84.14390756302521,
+      "n_qualified": 948,
+      "avg_data_quality": 84.11919831223629,
       "spy_return_pct": -0.12564977244183914,
       "top_picks": [
         {
@@ -9551,22 +9551,6 @@
           }
         },
         {
-          "ticker": "TECH",
-          "composite_score": 76.80699696598302,
-          "data_quality": 100,
-          "weight": 0.04,
-          "entry_price": 23.6299991607666,
-          "realistic_return_pct": 15.298357202097842,
-          "max_return_pct": 20.79983533680283,
-          "pillar_scores": {
-            "momentum": 52.22798786393206,
-            "valuation": 90,
-            "growth": 70,
-            "profitability": 95,
-            "financial_health": 90
-          }
-        },
-        {
           "ticker": "ICE",
           "composite_score": 76.26595747616686,
           "data_quality": 90,
@@ -9757,26 +9741,42 @@
             "profitability": 80,
             "financial_health": 50
           }
+        },
+        {
+          "ticker": "MPT",
+          "composite_score": 74.33996168574777,
+          "data_quality": 90,
+          "weight": 0.04,
+          "entry_price": 12.979999542236328,
+          "realistic_return_pct": 19.337444664111192,
+          "max_return_pct": 19.337444664111192,
+          "pillar_scores": {
+            "momentum": 67.35984674299107,
+            "valuation": 40,
+            "growth": 95,
+            "profitability": 95,
+            "financial_health": 20
+          }
         }
       ],
-      "portfolio_return_realistic": 2.318513154333081,
-      "portfolio_return_max": 11.55456915160397,
+      "portfolio_return_realistic": 2.4800766528136147,
+      "portfolio_return_max": 11.496073524696303,
       "preset_returns": {
         "equal": {
-          "realistic": 2.318513154333081,
-          "max": 11.55456915160397,
+          "realistic": 2.4800766528136147,
+          "max": 11.496073524696303,
           "n_picks": 25,
           "n_simulated": 25
         },
         "m_heavy": {
-          "realistic": -5.680910509967171,
-          "max": 12.467397721851745,
+          "realistic": -4.527436742449772,
+          "max": 13.089027479556192,
           "n_picks": 25,
           "n_simulated": 25
         },
         "v_heavy": {
-          "realistic": 0.6846351544554381,
-          "max": 9.66281388146641,
+          "realistic": -0.7953840560977942,
+          "max": 9.311671600036194,
           "n_picks": 25,
           "n_simulated": 25
         }
@@ -9785,8 +9785,8 @@
     {
       "date": "2016-07-01",
       "n_candidates_screened": 1103,
-      "n_qualified": 953,
-      "avg_data_quality": 84.42812172088142,
+      "n_qualified": 949,
+      "avg_data_quality": 84.40463645943098,
       "spy_return_pct": 2.2675278907944043,
       "top_picks": [
         {
@@ -9899,22 +9899,6 @@
             "growth": 95,
             "profitability": 50,
             "financial_health": 10
-          }
-        },
-        {
-          "ticker": "TECH",
-          "composite_score": 80.0,
-          "data_quality": 100,
-          "weight": 0.04,
-          "entry_price": 28.1924991607666,
-          "realistic_return_pct": -3.9992858393981616,
-          "max_return_pct": 2.128227008355124,
-          "pillar_scores": {
-            "momentum": 75,
-            "valuation": 80,
-            "growth": 70,
-            "profitability": 95,
-            "financial_health": 90
           }
         },
         {
@@ -10188,14 +10172,30 @@
             "profitability": 35,
             "financial_health": 60
           }
+        },
+        {
+          "ticker": "LPG",
+          "composite_score": 72.5,
+          "data_quality": 90,
+          "weight": 0.04,
+          "entry_price": 7.050000190734863,
+          "realistic_return_pct": -17.163120644126494,
+          "max_return_pct": 7.801414170463665,
+          "pillar_scores": {
+            "momentum": 10,
+            "valuation": 90,
+            "growth": 95,
+            "profitability": 95,
+            "financial_health": 60
+          }
         }
       ],
-      "portfolio_return_realistic": 4.568385637650695,
-      "portfolio_return_max": 11.93184465974628,
+      "portfolio_return_realistic": 4.041832245461561,
+      "portfolio_return_max": 12.158772146230621,
       "preset_returns": {
         "equal": {
-          "realistic": 4.568385637650695,
-          "max": 11.93184465974628,
+          "realistic": 4.041832245461561,
+          "max": 12.158772146230621,
           "n_picks": 25,
           "n_simulated": 25
         },
@@ -10206,8 +10206,8 @@
           "n_simulated": 25
         },
         "v_heavy": {
-          "realistic": 2.096872621618282,
-          "max": 10.687710133853532,
+          "realistic": 2.094152018028764,
+          "max": 10.688173835778256,
           "n_picks": 25,
           "n_simulated": 25
         }
@@ -10216,8 +10216,8 @@
     {
       "date": "2016-10-01",
       "n_candidates_screened": 1113,
-      "n_qualified": 957,
-      "avg_data_quality": 84.5559038662487,
+      "n_qualified": 953,
+      "avg_data_quality": 84.53305351521512,
       "spy_return_pct": 3.591621115878687,
       "top_picks": [
         {
@@ -10429,22 +10429,6 @@
           }
         },
         {
-          "ticker": "TECH",
-          "composite_score": 78.88033582847864,
-          "data_quality": 100,
-          "weight": 0.04,
-          "entry_price": 27.375,
-          "realistic_return_pct": -6.09132252871718,
-          "max_return_pct": 1.52511248305508,
-          "pillar_scores": {
-            "momentum": 60.52134331391456,
-            "valuation": 90,
-            "growth": 70,
-            "profitability": 95,
-            "financial_health": 90
-          }
-        },
-        {
           "ticker": "ANIP",
           "composite_score": 78.75,
           "data_quality": 95,
@@ -10619,26 +10603,42 @@
             "profitability": 50,
             "financial_health": 75
           }
+        },
+        {
+          "ticker": "BDX",
+          "composite_score": 75.0,
+          "data_quality": 95,
+          "weight": 0.04,
+          "entry_price": 137.85089111328125,
+          "realistic_return_pct": -7.889606335749192,
+          "max_return_pct": -0.30044732259517065,
+          "pillar_scores": {
+            "momentum": 90,
+            "valuation": 50,
+            "growth": 95,
+            "profitability": 65,
+            "financial_health": 40
+          }
         }
       ],
-      "portfolio_return_realistic": 4.680516472588183,
-      "portfolio_return_max": 12.959945211072604,
+      "portfolio_return_realistic": 4.608585120306902,
+      "portfolio_return_max": 12.886922818846594,
       "preset_returns": {
         "equal": {
-          "realistic": 4.680516472588183,
-          "max": 12.959945211072604,
+          "realistic": 4.608585120306902,
+          "max": 12.886922818846594,
           "n_picks": 25,
           "n_simulated": 25
         },
         "m_heavy": {
-          "realistic": -4.3878867179429815,
-          "max": 7.343895826659687,
+          "realistic": -1.8512243558445474,
+          "max": 10.068594129673738,
           "n_picks": 25,
           "n_simulated": 25
         },
         "v_heavy": {
-          "realistic": 5.974778789915985,
-          "max": 13.99906627033132,
+          "realistic": 5.549508145911907,
+          "max": 13.96243528383897,
           "n_picks": 25,
           "n_simulated": 25
         }
@@ -10647,8 +10647,8 @@
     {
       "date": "2017-01-01",
       "n_candidates_screened": 1124,
-      "n_qualified": 963,
-      "avg_data_quality": 84.7092419522326,
+      "n_qualified": 959,
+      "avg_data_quality": 84.68717413972888,
       "spy_return_pct": 4.479664398781438,
       "top_picks": [
         {
@@ -10940,22 +10940,6 @@
           }
         },
         {
-          "ticker": "TECH",
-          "composite_score": 76.25,
-          "data_quality": 100,
-          "weight": 0.04,
-          "entry_price": 25.707500457763672,
-          "realistic_return_pct": -1.9060576189552647,
-          "max_return_pct": 5.222206575479959,
-          "pillar_scores": {
-            "momentum": 75,
-            "valuation": 80,
-            "growth": 70,
-            "profitability": 80,
-            "financial_health": 75
-          }
-        },
-        {
           "ticker": "WSFS",
           "composite_score": 76.25,
           "data_quality": 85,
@@ -11050,14 +11034,30 @@
             "profitability": 50,
             "financial_health": 60
           }
+        },
+        {
+          "ticker": "CENTA",
+          "composite_score": 75.0,
+          "data_quality": 100,
+          "weight": 0.04,
+          "entry_price": 24.719999313354492,
+          "realistic_return_pct": 10.194176892239197,
+          "max_return_pct": 13.786411976976943,
+          "pillar_scores": {
+            "momentum": 90,
+            "valuation": 90,
+            "growth": 70,
+            "profitability": 50,
+            "financial_health": 60
+          }
         }
       ],
-      "portfolio_return_realistic": 5.880115903440072,
-      "portfolio_return_max": 12.901062735337666,
+      "portfolio_return_realistic": 6.364125283887851,
+      "portfolio_return_max": 13.243630951397545,
       "preset_returns": {
         "equal": {
-          "realistic": 5.880115903440072,
-          "max": 12.901062735337666,
+          "realistic": 6.364125283887851,
+          "max": 13.243630951397545,
           "n_picks": 25,
           "n_simulated": 25
         },
@@ -11068,8 +11068,8 @@
           "n_simulated": 25
         },
         "v_heavy": {
-          "realistic": 8.459087811796485,
-          "max": 15.10400936958154,
+          "realistic": 9.373425281989032,
+          "max": 15.73321627199668,
           "n_picks": 25,
           "n_simulated": 25
         }
@@ -11078,8 +11078,8 @@
     {
       "date": "2017-04-01",
       "n_candidates_screened": 1130,
-      "n_qualified": 976,
-      "avg_data_quality": 84.74897540983606,
+      "n_qualified": 972,
+      "avg_data_quality": 84.71707818930041,
       "spy_return_pct": 2.749331224391861,
       "top_picks": [
         {
@@ -11509,8 +11509,8 @@
     {
       "date": "2017-07-01",
       "n_candidates_screened": 1138,
-      "n_qualified": 984,
-      "avg_data_quality": 84.77642276422765,
+      "n_qualified": 980,
+      "avg_data_quality": 84.74489795918367,
       "spy_return_pct": 3.724036482244751,
       "top_picks": [
         {
@@ -11940,8 +11940,8 @@
     {
       "date": "2017-10-01",
       "n_candidates_screened": 1141,
-      "n_qualified": 990,
-      "avg_data_quality": 84.9949494949495,
+      "n_qualified": 986,
+      "avg_data_quality": 84.96450304259635,
       "spy_return_pct": 5.762514903806497,
       "top_picks": [
         {
@@ -12371,8 +12371,8 @@
     {
       "date": "2018-01-01",
       "n_candidates_screened": 1152,
-      "n_qualified": 996,
-      "avg_data_quality": 85.02510040160642,
+      "n_qualified": 992,
+      "avg_data_quality": 84.99495967741936,
       "spy_return_pct": -2.976522799051442,
       "top_picks": [
         {
@@ -12802,8 +12802,8 @@
     {
       "date": "2018-04-01",
       "n_candidates_screened": 1161,
-      "n_qualified": 1005,
-      "avg_data_quality": 85.09950248756219,
+      "n_qualified": 1001,
+      "avg_data_quality": 85.06993006993007,
       "spy_return_pct": 5.212262929315306,
       "top_picks": [
         {
@@ -13233,8 +13233,8 @@
     {
       "date": "2018-07-01",
       "n_candidates_screened": 1172,
-      "n_qualified": 1013,
-      "avg_data_quality": 85.07403751233959,
+      "n_qualified": 1009,
+      "avg_data_quality": 85.04459861248762,
       "spy_return_pct": 6.937400458089235,
       "top_picks": [
         {
@@ -13664,8 +13664,8 @@
     {
       "date": "2018-10-01",
       "n_candidates_screened": 1179,
-      "n_qualified": 1023,
-      "avg_data_quality": 86.10948191593353,
+      "n_qualified": 1019,
+      "avg_data_quality": 86.08439646712463,
       "spy_return_pct": -14.331748960631352,
       "top_picks": [
         {
@@ -14095,8 +14095,8 @@
     {
       "date": "2019-01-01",
       "n_candidates_screened": 1187,
-      "n_qualified": 1030,
-      "avg_data_quality": 87.33009708737865,
+      "n_qualified": 1026,
+      "avg_data_quality": 87.30019493177387,
       "spy_return_pct": 14.30570373039528,
       "top_picks": [
         {
@@ -14526,8 +14526,8 @@
     {
       "date": "2019-04-01",
       "n_candidates_screened": 1191,
-      "n_qualified": 1039,
-      "avg_data_quality": 88.29162656400385,
+      "n_qualified": 1035,
+      "avg_data_quality": 88.26570048309179,
       "spy_return_pct": 2.5084888796024205,
       "top_picks": [
         {
@@ -14957,8 +14957,8 @@
     {
       "date": "2019-07-01",
       "n_candidates_screened": 1202,
-      "n_qualified": 1046,
-      "avg_data_quality": 88.39388145315488,
+      "n_qualified": 1042,
+      "avg_data_quality": 88.36852207293666,
       "spy_return_pct": -0.0879421505798763,
       "top_picks": [
         {
@@ -15388,8 +15388,8 @@
     {
       "date": "2019-10-01",
       "n_candidates_screened": 1205,
-      "n_qualified": 1054,
-      "avg_data_quality": 88.94686907020873,
+      "n_qualified": 1050,
+      "avg_data_quality": 88.92380952380952,
       "spy_return_pct": 9.493928954109986,
       "top_picks": [
         {
@@ -15819,8 +15819,8 @@
     {
       "date": "2020-01-01",
       "n_candidates_screened": 1209,
-      "n_qualified": 1064,
-      "avg_data_quality": 89.4125939849624,
+      "n_qualified": 1060,
+      "avg_data_quality": 89.39150943396227,
       "spy_return_pct": -24.231231693867926,
       "top_picks": [
         {
@@ -16250,8 +16250,8 @@
     {
       "date": "2020-04-01",
       "n_candidates_screened": 1213,
-      "n_qualified": 1069,
-      "avg_data_quality": 90.02806361085126,
+      "n_qualified": 1065,
+      "avg_data_quality": 90.0093896713615,
       "spy_return_pct": 25.273204549109124,
       "top_picks": [
         {
@@ -16681,8 +16681,8 @@
     {
       "date": "2020-07-01",
       "n_candidates_screened": 1216,
-      "n_qualified": 1071,
-      "avg_data_quality": 90.13071895424837,
+      "n_qualified": 1067,
+      "avg_data_quality": 90.11246485473289,
       "spy_return_pct": 7.036586009460921,
       "top_picks": [
         {
@@ -17112,8 +17112,8 @@
     {
       "date": "2020-10-01",
       "n_candidates_screened": 1228,
-      "n_qualified": 1076,
-      "avg_data_quality": 90.4042750929368,
+      "n_qualified": 1072,
+      "avg_data_quality": 90.38712686567165,
       "spy_return_pct": 10.369683362025809,
       "top_picks": [
         {
@@ -17543,8 +17543,8 @@
     {
       "date": "2021-01-01",
       "n_candidates_screened": 1239,
-      "n_qualified": 1082,
-      "avg_data_quality": 90.5083179297597,
+      "n_qualified": 1078,
+      "avg_data_quality": 90.49165120593692,
       "spy_return_pct": 10.187362980595575,
       "top_picks": [
         {
@@ -17884,22 +17884,6 @@
           }
         },
         {
-          "ticker": "HZO",
-          "composite_score": 76.25,
-          "data_quality": 100,
-          "weight": 0.04,
-          "entry_price": 35.029998779296875,
-          "realistic_return_pct": 40.822162575150514,
-          "max_return_pct": 76.33457781982693,
-          "pillar_scores": {
-            "momentum": 90,
-            "valuation": 80,
-            "growth": 85,
-            "profitability": 50,
-            "financial_health": 90
-          }
-        },
-        {
           "ticker": "META",
           "composite_score": 76.25,
           "data_quality": 95,
@@ -17946,20 +17930,36 @@
             "profitability": 80,
             "financial_health": 90
           }
+        },
+        {
+          "ticker": "HCI",
+          "composite_score": 75.44279339071187,
+          "data_quality": 90,
+          "weight": 0.04,
+          "entry_price": 52.29999923706055,
+          "realistic_return_pct": 50.49713237605097,
+          "max_return_pct": 50.764817637409884,
+          "pillar_scores": {
+            "momentum": 61.77117356284746,
+            "valuation": 80,
+            "growth": 95,
+            "profitability": 65,
+            "financial_health": 40
+          }
         }
       ],
-      "portfolio_return_realistic": 15.654665366477682,
-      "portfolio_return_max": 22.848754048434877,
+      "portfolio_return_realistic": 16.0416641585137,
+      "portfolio_return_max": 21.825963641138195,
       "preset_returns": {
         "equal": {
-          "realistic": 15.654665366477682,
-          "max": 22.848754048434877,
+          "realistic": 16.0416641585137,
+          "max": 21.825963641138195,
           "n_picks": 25,
           "n_simulated": 25
         },
         "m_heavy": {
-          "realistic": 20.136685932858555,
-          "max": 47.28671578290445,
+          "realistic": 17.729897092517003,
+          "max": 45.390492948203885,
           "n_picks": 25,
           "n_simulated": 25
         },
@@ -17974,8 +17974,8 @@
     {
       "date": "2021-04-01",
       "n_candidates_screened": 1247,
-      "n_qualified": 1094,
-      "avg_data_quality": 90.55301645338209,
+      "n_qualified": 1090,
+      "avg_data_quality": 90.53669724770643,
       "spy_return_pct": 6.852053920458821,
       "top_picks": [
         {
@@ -18405,8 +18405,8 @@
     {
       "date": "2021-07-01",
       "n_candidates_screened": 1261,
-      "n_qualified": 1102,
-      "avg_data_quality": 90.4627949183303,
+      "n_qualified": 1098,
+      "avg_data_quality": 90.44626593806922,
       "spy_return_pct": 0.9339543246648369,
       "top_picks": [
         {
@@ -18820,8 +18820,8 @@
           "n_simulated": 25
         },
         "m_heavy": {
-          "realistic": 0.21792725225442627,
-          "max": 9.061307289495646,
+          "realistic": -0.1791325553523823,
+          "max": 8.69257165834122,
           "n_picks": 25,
           "n_simulated": 25
         },
@@ -18836,8 +18836,8 @@
     {
       "date": "2021-10-01",
       "n_candidates_screened": 1271,
-      "n_qualified": 1114,
-      "avg_data_quality": 90.43087971274686,
+      "n_qualified": 1109,
+      "avg_data_quality": 90.41929666366096,
       "spy_return_pct": 9.653651061734003,
       "top_picks": [
         {
@@ -19251,8 +19251,8 @@
           "n_simulated": 25
         },
         "m_heavy": {
-          "realistic": 18.236422526158893,
-          "max": 27.911391129771996,
+          "realistic": 17.98908629693866,
+          "max": 28.026656648359367,
           "n_picks": 25,
           "n_simulated": 25
         },
@@ -19267,8 +19267,8 @@
     {
       "date": "2022-01-01",
       "n_candidates_screened": 1280,
-      "n_qualified": 1127,
-      "avg_data_quality": 90.40372670807453,
+      "n_qualified": 1122,
+      "avg_data_quality": 90.3921568627451,
       "spy_return_pct": -5.1893363067066804,
       "top_picks": [
         {
@@ -19682,8 +19682,8 @@
           "n_simulated": 25
         },
         "m_heavy": {
-          "realistic": -9.201192419258854,
-          "max": 8.64566102041938,
+          "realistic": -9.055529976503033,
+          "max": 8.345494981849203,
           "n_picks": 25,
           "n_simulated": 25
         },
@@ -19698,8 +19698,8 @@
     {
       "date": "2022-04-01",
       "n_candidates_screened": 1283,
-      "n_qualified": 1135,
-      "avg_data_quality": 90.91629955947137,
+      "n_qualified": 1130,
+      "avg_data_quality": 90.90707964601769,
       "spy_return_pct": -15.826199123081205,
       "top_picks": [
         {
@@ -20129,8 +20129,8 @@
     {
       "date": "2022-07-01",
       "n_candidates_screened": 1283,
-      "n_qualified": 1141,
-      "avg_data_quality": 90.7361963190184,
+      "n_qualified": 1136,
+      "avg_data_quality": 90.72623239436619,
       "spy_return_pct": -4.839466520317195,
       "top_picks": [
         {
@@ -20560,8 +20560,8 @@
     {
       "date": "2022-10-01",
       "n_candidates_screened": 1283,
-      "n_qualified": 1145,
-      "avg_data_quality": 90.9650655021834,
+      "n_qualified": 1140,
+      "avg_data_quality": 90.94298245614036,
       "spy_return_pct": 4.315214521243352,
       "top_picks": [
         {
@@ -20991,8 +20991,8 @@
     {
       "date": "2023-01-01",
       "n_candidates_screened": 1287,
-      "n_qualified": 1146,
-      "avg_data_quality": 91.11256544502618,
+      "n_qualified": 1141,
+      "avg_data_quality": 91.091148115688,
       "spy_return_pct": 7.911875506362437,
       "top_picks": [
         {
@@ -21422,8 +21422,8 @@
     {
       "date": "2023-04-01",
       "n_candidates_screened": 1288,
-      "n_qualified": 1148,
-      "avg_data_quality": 91.44163763066202,
+      "n_qualified": 1143,
+      "avg_data_quality": 91.42169728783902,
       "spy_return_pct": 7.991238681688191,
       "top_picks": [
         {
@@ -21853,8 +21853,8 @@
     {
       "date": "2023-07-01",
       "n_candidates_screened": 1295,
-      "n_qualified": 1150,
-      "avg_data_quality": 91.35652173913043,
+      "n_qualified": 1145,
+      "avg_data_quality": 91.33624454148472,
       "spy_return_pct": -3.675161054677688,
       "top_picks": [
         {
@@ -22284,8 +22284,8 @@
     {
       "date": "2023-10-01",
       "n_candidates_screened": 1300,
-      "n_qualified": 1151,
-      "avg_data_quality": 91.53344917463076,
+      "n_qualified": 1146,
+      "avg_data_quality": 91.51396160558464,
       "spy_return_pct": 11.233062711905804,
       "top_picks": [
         {
@@ -22715,8 +22715,8 @@
     {
       "date": "2024-01-01",
       "n_candidates_screened": 1303,
-      "n_qualified": 1156,
-      "avg_data_quality": 91.53979238754326,
+      "n_qualified": 1151,
+      "avg_data_quality": 91.52041702867072,
       "spy_return_pct": 9.772566075416158,
       "top_picks": [
         {
@@ -23146,8 +23146,8 @@
     {
       "date": "2024-04-01",
       "n_candidates_screened": 1307,
-      "n_qualified": 1166,
-      "avg_data_quality": 91.53945111492281,
+      "n_qualified": 1161,
+      "avg_data_quality": 91.52024117140397,
       "spy_return_pct": 4.224758444379583,
       "top_picks": [
         {
@@ -23577,8 +23577,8 @@
     {
       "date": "2024-07-01",
       "n_candidates_screened": 1309,
-      "n_qualified": 1168,
-      "avg_data_quality": 91.54965753424658,
+      "n_qualified": 1163,
+      "avg_data_quality": 91.530524505589,
       "spy_return_pct": 4.791495683587785,
       "top_picks": [
         {
@@ -24008,8 +24008,8 @@
     {
       "date": "2024-10-01",
       "n_candidates_screened": 1312,
-      "n_qualified": 1170,
-      "avg_data_quality": 91.65384615384616,
+      "n_qualified": 1165,
+      "avg_data_quality": 91.63519313304721,
       "spy_return_pct": 3.446937454582145,
       "top_picks": [
         {
@@ -24439,8 +24439,8 @@
     {
       "date": "2025-01-01",
       "n_candidates_screened": 1314,
-      "n_qualified": 1176,
-      "avg_data_quality": 91.69642857142857,
+      "n_qualified": 1171,
+      "avg_data_quality": 91.67805294619983,
       "spy_return_pct": -8.199918110332234,
       "top_picks": [
         {
@@ -24870,8 +24870,8 @@
     {
       "date": "2025-04-01",
       "n_candidates_screened": 1315,
-      "n_qualified": 1181,
-      "avg_data_quality": 91.99407281964437,
+      "n_qualified": 1178,
+      "avg_data_quality": 91.86757215619694,
       "spy_return_pct": 10.10393722856398,
       "top_picks": [
         {
@@ -25301,8 +25301,8 @@
     {
       "date": "2025-07-01",
       "n_candidates_screened": 1317,
-      "n_qualified": 1197,
-      "avg_data_quality": 91.29490392648287,
+      "n_qualified": 1193,
+      "avg_data_quality": 91.44593461860855,
       "spy_return_pct": 7.452435269533966,
       "top_picks": [
         {
@@ -25732,8 +25732,8 @@
     {
       "date": "2025-10-01",
       "n_candidates_screened": 1317,
-      "n_qualified": 1222,
-      "avg_data_quality": 90.2291325695581,
+      "n_qualified": 1223,
+      "avg_data_quality": 90.73998364677024,
       "spy_return_pct": 2.7765722521739407,
       "top_picks": [
         {
@@ -25894,6 +25894,22 @@
             "growth": 95,
             "profitability": 80,
             "financial_health": 75
+          }
+        },
+        {
+          "ticker": "TSM",
+          "composite_score": 81.25,
+          "data_quality": 65,
+          "weight": 0.04,
+          "entry_price": 279.2900085449219,
+          "realistic_return_pct": 7.264842066156565,
+          "max_return_pct": 11.045868151260274,
+          "pillar_scores": {
+            "momentum": 90,
+            "valuation": 90,
+            "growth": 50,
+            "profitability": 95,
+            "financial_health": 90
           }
         },
         {
@@ -26119,30 +26135,14 @@
             "profitability": 80,
             "financial_health": 10
           }
-        },
-        {
-          "ticker": "NMIH",
-          "composite_score": 77.44568187530892,
-          "data_quality": 90,
-          "weight": 0.04,
-          "entry_price": 38.34000015258789,
-          "realistic_return_pct": 7.485651853058339,
-          "max_return_pct": 9.050603043539386,
-          "pillar_scores": {
-            "momentum": 54.7827275012357,
-            "valuation": 90,
-            "growth": 70,
-            "profitability": 95,
-            "financial_health": 90
-          }
         }
       ],
-      "portfolio_return_realistic": 1.2883011372182918,
-      "portfolio_return_max": 13.022929048767589,
+      "portfolio_return_realistic": 1.279468745742221,
+      "portfolio_return_max": 13.102739653076426,
       "preset_returns": {
         "equal": {
-          "realistic": 1.2883011372182918,
-          "max": 13.022929048767589,
+          "realistic": 1.279468745742221,
+          "max": 13.102739653076426,
           "n_picks": 25,
           "n_simulated": 25
         },
@@ -26153,8 +26153,8 @@
           "n_simulated": 25
         },
         "v_heavy": {
-          "realistic": -2.1316413784898476,
-          "max": 8.517713406119045,
+          "realistic": -2.025622463343823,
+          "max": 8.598308624630024,
           "n_picks": 25,
           "n_simulated": 25
         }
@@ -26164,7 +26164,7 @@
       "date": "2026-01-01",
       "n_candidates_screened": 1318,
       "n_qualified": 1224,
-      "avg_data_quality": 90.20424836601308,
+      "avg_data_quality": 90.7843137254902,
       "spy_return_pct": -4.0019272661615135,
       "top_picks": [
         {
@@ -26376,6 +26376,22 @@
           }
         },
         {
+          "ticker": "TSM",
+          "composite_score": 78.60626178648835,
+          "data_quality": 65,
+          "weight": 0.04,
+          "entry_price": 303.8900146484375,
+          "realistic_return_pct": 11.566682747752832,
+          "max_return_pct": 27.588927670059494,
+          "pillar_scores": {
+            "momentum": 79.42504714595337,
+            "valuation": 90,
+            "growth": 50,
+            "profitability": 95,
+            "financial_health": 90
+          }
+        },
+        {
           "ticker": "CLSK",
           "composite_score": 78.15306099093691,
           "data_quality": 100,
@@ -26550,30 +26566,14 @@
             "profitability": 65,
             "financial_health": 60
           }
-        },
-        {
-          "ticker": "DCOM",
-          "composite_score": 75.00654498536734,
-          "data_quality": 75,
-          "weight": 0.04,
-          "entry_price": 30.09000015258789,
-          "realistic_return_pct": 13.725493676210679,
-          "max_return_pct": 20.837488953034853,
-          "pillar_scores": {
-            "momentum": 55.026179941469366,
-            "valuation": 80,
-            "growth": 70,
-            "profitability": 95,
-            "financial_health": 50
-          }
         }
       ],
-      "portfolio_return_realistic": -0.3197235946815212,
-      "portfolio_return_max": 16.38777605335897,
+      "portfolio_return_realistic": -0.4060760318198351,
+      "portfolio_return_max": 16.657833602039954,
       "preset_returns": {
         "equal": {
-          "realistic": -0.3197235946815212,
-          "max": 16.38777605335897,
+          "realistic": -0.4060760318198351,
+          "max": 16.657833602039954,
           "n_picks": 25,
           "n_simulated": 25
         },
@@ -26584,8 +26584,8 @@
           "n_simulated": 25
         },
         "v_heavy": {
-          "realistic": 7.26743340043767,
-          "max": 21.007400771620073,
+          "realistic": 8.30105348986772,
+          "max": 21.53952920327902,
           "n_picks": 25,
           "n_simulated": 25
         }
@@ -26595,7 +26595,7 @@
       "date": "2026-04-01",
       "n_candidates_screened": 1319,
       "n_qualified": 1224,
-      "avg_data_quality": 90.4779411764706,
+      "avg_data_quality": 91.0702614379085,
       "spy_return_pct": 9.579699112808663,
       "top_picks": [
         {
@@ -26919,6 +26919,22 @@
           }
         },
         {
+          "ticker": "TSM",
+          "composite_score": 76.50081473266115,
+          "data_quality": 65,
+          "weight": 0.04,
+          "entry_price": 337.95001220703125,
+          "realistic_return_pct": 18.83709745378928,
+          "max_return_pct": 19.834293936416163,
+          "pillar_scores": {
+            "momentum": 71.0032589306446,
+            "valuation": 90,
+            "growth": 50,
+            "profitability": 95,
+            "financial_health": 90
+          }
+        },
+        {
           "ticker": "INCY",
           "composite_score": 76.49437137601501,
           "data_quality": 100,
@@ -26967,44 +26983,28 @@
           }
         },
         {
-          "ticker": "KRYS",
+          "ticker": "CNQ",
           "composite_score": 75.0,
-          "data_quality": 90,
+          "data_quality": 65,
           "weight": 0.04,
-          "entry_price": 258.32000732421875,
-          "realistic_return_pct": 11.083154254822714,
-          "max_return_pct": 11.083154254822714,
+          "entry_price": 48.72999954223633,
+          "realistic_return_pct": -2.3599378657594476,
+          "max_return_pct": 0.8824139323110028,
           "pillar_scores": {
             "momentum": 90,
-            "valuation": 20,
-            "growth": 95,
-            "profitability": 95,
-            "financial_health": 90
-          }
-        },
-        {
-          "ticker": "PFS",
-          "composite_score": 74.93775816106273,
-          "data_quality": 75,
-          "weight": 0.04,
-          "entry_price": 21.15999984741211,
-          "realistic_return_pct": 5.15122949172043,
-          "max_return_pct": 8.648392896514437,
-          "pillar_scores": {
-            "momentum": 59.7510326442509,
-            "valuation": 90,
-            "growth": 55,
-            "profitability": 95,
-            "financial_health": 50
+            "valuation": 80,
+            "growth": 50,
+            "profitability": 80,
+            "financial_health": 75
           }
         }
       ],
-      "portfolio_return_realistic": 6.959998638911263,
-      "portfolio_return_max": 10.600715488396174,
+      "portfolio_return_realistic": 6.969709672570731,
+      "portfolio_return_max": 10.640121917091776,
       "preset_returns": {
         "equal": {
-          "realistic": 6.959998638911263,
-          "max": 10.600715488396174,
+          "realistic": 6.969709672570731,
+          "max": 10.640121917091776,
           "n_picks": 25,
           "n_simulated": 25
         },
@@ -27015,8 +27015,8 @@
           "n_simulated": 25
         },
         "v_heavy": {
-          "realistic": 5.083901422161864,
-          "max": 9.320683700426207,
+          "realistic": 5.181331918548392,
+          "max": 9.357285825898225,
           "n_picks": 25,
           "n_simulated": 25
         }
@@ -27026,7 +27026,7 @@
       "date": "2026-07-01",
       "n_candidates_screened": 1319,
       "n_qualified": 1223,
-      "avg_data_quality": 90.6050695012265,
+      "avg_data_quality": 91.12019623875716,
       "spy_return_pct": null,
       "top_picks": [],
       "portfolio_return_realistic": null,
@@ -27056,7 +27056,7 @@
       "date": "2026-10-01",
       "n_candidates_screened": 1319,
       "n_qualified": 1223,
-      "avg_data_quality": 90.68683565004088,
+      "avg_data_quality": 91.18560915780867,
       "spy_return_pct": null,
       "top_picks": [],
       "portfolio_return_realistic": null,
