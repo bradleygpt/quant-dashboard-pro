@@ -231,6 +231,11 @@ SUPPLEMENTAL = [
 # (reconcile_broad_universe) but the research universe never followed, so the dashboard
 # search knew only TGT. Low ADV (~$20M/63d median): the strategies may pick it, but it is
 # in THIS list so it can be researched, not as an endorsement.
+# HOLDINGS GO IN TWO PLACES, TICKERS ONLY (2026-12-20). A held stock that is in no list above is
+# added to PORTFOLIO_STOCKS here; a held fund is added to the "Portfolio funds" group at the end
+# of ETFS below. This repo is public: never write share counts, weights or cost basis in it.
+# ANT waits for the missing-data scoring fix.
+# SPCX waits too: adding it changes other stocks' ratings (full-bake comparison, 2026-12-20).
 PORTFOLIO_STOCKS = ["CLS","IREN","ASTS","RKLB","BMNR","ONDS","CRDO","LITE","TH"]
 
 ETFS = [
@@ -285,6 +290,10 @@ ETFS = [
     "IDEV",  # iShares Core MSCI Intl Developed
     "IEMG",  # iShares Core MSCI Emerging Markets
     "SCHC",  # Schwab International Small-Cap Equity
+    # ── Portfolio funds (2026-12-20; see PORTFOLIO_STOCKS above) ──
+    "TQQQ",  # ProShares UltraPro QQQ (3x daily)
+    "SPXL",  # Direxion Daily S&P 500 Bull 3X Shares
+    "SOXL",  # Direxion Daily Semiconductor Bull 3X Shares
 ]
 
 SECTOR_OVERRIDES = {
