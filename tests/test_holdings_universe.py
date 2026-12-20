@@ -13,7 +13,7 @@ import pytest
 import build_cache
 from scoring import score_universe
 
-HELD_STOCKS = {"MSTR"}
+HELD_STOCKS = {"ANT", "SPCX", "MSTR"}
 HELD_FUNDS = {"TQQQ", "SPXL", "SOXL", "IBIT"}
 PORTFOLIO_STOCKS_BEFORE = {"CLS", "IREN", "ASTS", "RKLB", "BMNR", "ONDS", "CRDO", "LITE", "TH"}
 
