@@ -1,5 +1,5 @@
 {
-  "last_run_utc": "2026-12-13T20:18:17.120227+00:00",
+  "last_run_utc": "2026-12-20T11:20:07.261246+00:00",
   "parameters": {
     "start_year": 2005,
     "hold_days": 14,
@@ -8,34 +8,34 @@
   },
   "aggregate_metrics": {
     "realistic_strategy": {
-      "n_periods": 13,
-      "win_rate_pct": 61.53846153846154,
-      "avg_return_pct": 0.6551433634137379,
+      "n_periods": 14,
+      "win_rate_pct": 57.14285714285714,
+      "avg_return_pct": 0.5848371119525728,
       "avg_win_pct": 1.6707805540038085,
-      "avg_loss_pct": -0.9698761415303749,
+      "avg_loss_pct": -0.8630874774490748,
       "best_period_pct": 2.2084159452251924,
       "worst_period_pct": -2.081375768534698,
-      "total_compounded_pct": 8.716603697414804
+      "total_compounded_pct": 8.358769348609641
     },
     "theoretical_max_strategy": {
-      "n_periods": 13,
+      "n_periods": 14,
       "win_rate_pct": 100.0,
-      "avg_return_pct": 4.094177857752583,
-      "avg_win_pct": 4.094177857752583,
+      "avg_return_pct": 4.062712926100921,
+      "avg_win_pct": 4.062712926100921,
       "avg_loss_pct": 0,
       "best_period_pct": 9.601984029561779,
       "worst_period_pct": 0.7305135843712579,
-      "total_compounded_pct": 67.95867676931866
+      "total_compounded_pct": 74.09533056390332
     },
     "spy_benchmark": {
-      "n_periods": 13,
-      "win_rate_pct": 53.84615384615385,
-      "avg_return_pct": 0.23460321549213514,
-      "avg_win_pct": 1.85320117646041,
+      "n_periods": 14,
+      "win_rate_pct": 57.14285714285714,
+      "avg_return_pct": 0.24121204698610907,
+      "avg_win_pct": 1.6624418864538302,
       "avg_loss_pct": -1.6537610723041858,
       "best_period_pct": 3.8509415486043856,
       "worst_period_pct": -2.3001629118449585,
-      "total_compounded_pct": 2.8334119158737403
+      "total_compounded_pct": 3.1698076236109873
     }
   },
   "monthly_results": [
@@ -1602,16 +1602,127 @@
     {
       "date": "2006-02-01",
       "n_candidates_screened": 197,
-      "n_qualified": 80,
-      "top_picks": [],
-      "portfolio_return_realistic": null,
-      "portfolio_return_max": null,
-      "spy_return_pct": null
+      "n_qualified": 98,
+      "top_picks": [
+        {
+          "ticker": "FIS",
+          "swing_score": 80,
+          "weight": 0.11065006915629322,
+          "entry_price": 43.45000076293945,
+          "target_price": 44.92000307355608,
+          "stop_price": 42.71499960763114,
+          "realistic_return_pct": -1.6916021689353518,
+          "realistic_exit_reason": "stop",
+          "max_return_pct": -9.13694165936431
+        },
+        {
+          "ticker": "PG",
+          "swing_score": 75,
+          "weight": 0.1037344398340249,
+          "entry_price": 59.22999954223633,
+          "target_price": 60.52428545270648,
+          "stop_price": 58.58285658700125,
+          "realistic_return_pct": 2.185186426596557,
+          "realistic_exit_reason": "target",
+          "max_return_pct": 2.9883512940119172
+        },
+        {
+          "ticker": "PSA",
+          "swing_score": 75,
+          "weight": 0.1037344398340249,
+          "entry_price": 72.56999969482422,
+          "target_price": 74.98857225690568,
+          "stop_price": 71.36071341378349,
+          "realistic_return_pct": -1.6663721732480319,
+          "realistic_exit_reason": "stop",
+          "max_return_pct": 5.759956349391998
+        },
+        {
+          "ticker": "KLAC",
+          "swing_score": 73,
+          "weight": 0.10096818810511757,
+          "entry_price": 5.197999954223633,
+          "target_price": 5.50942850112915,
+          "stop_price": 5.042285680770874,
+          "realistic_return_pct": 1.0580959758172555,
+          "realistic_exit_reason": "timeout",
+          "max_return_pct": 3.674489927342419
+        },
+        {
+          "ticker": "CSCO",
+          "swing_score": 70,
+          "weight": 0.09681881051175657,
+          "entry_price": 18.56999969482422,
+          "target_price": 19.44571467808315,
+          "stop_price": 18.132142203194753,
+          "realistic_return_pct": -2.3578755994891254,
+          "realistic_exit_reason": "stop",
+          "max_return_pct": 7.592891063994475
+        },
+        {
+          "ticker": "VZ",
+          "swing_score": 70,
+          "weight": 0.09681881051175657,
+          "entry_price": 28.472557067871094,
+          "target_price": 29.410423006330216,
+          "stop_price": 28.00362409864153,
+          "realistic_return_pct": 3.293929436065389,
+          "realistic_exit_reason": "target",
+          "max_return_pct": 9.854707519249294
+        },
+        {
+          "ticker": "BMY",
+          "swing_score": 70,
+          "weight": 0.09681881051175657,
+          "entry_price": 22.790000915527344,
+          "target_price": 23.737143380301337,
+          "stop_price": 22.316429683140345,
+          "realistic_return_pct": -2.077978119186224,
+          "realistic_exit_reason": "stop",
+          "max_return_pct": 1.3602433237778992
+        },
+        {
+          "ticker": "QCOM",
+          "swing_score": 70,
+          "weight": 0.09681881051175657,
+          "entry_price": 47.959999084472656,
+          "target_price": 50.56285531180245,
+          "stop_price": 46.65857097080776,
+          "realistic_return_pct": -2.7135699301675817,
+          "realistic_exit_reason": "stop",
+          "max_return_pct": 0.7297795986232093
+        },
+        {
+          "ticker": "PNC",
+          "swing_score": 70,
+          "weight": 0.09681881051175657,
+          "entry_price": 64.86000061035156,
+          "target_price": 67.76857485089982,
+          "stop_price": 63.40571349007743,
+          "realistic_return_pct": -2.2421941205502067,
+          "realistic_exit_reason": "stop",
+          "max_return_pct": 8.248532876620482
+        },
+        {
+          "ticker": "WM",
+          "swing_score": 70,
+          "weight": 0.09681881051175657,
+          "entry_price": 31.579999923706055,
+          "target_price": 32.51857130868094,
+          "stop_price": 31.110714231218612,
+          "realistic_return_pct": 2.972043658145582,
+          "realistic_exit_reason": "target",
+          "max_return_pct": 7.188089157375288
+        }
+      ],
+      "portfolio_return_realistic": -0.3291441570425737,
+      "portfolio_return_max": 3.6536688146293095,
+      "spy_return_pct": 0.3271268564077704
     },
     {
       "date": "2006-03-01",
       "n_candidates_screened": 197,
-      "n_qualified": 0,
+      "n_qualified": 55,
       "top_picks": [],
       "portfolio_return_realistic": null,
       "portfolio_return_max": null,
