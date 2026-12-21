@@ -195,3 +195,17 @@ def test_quarterly_history_reads_operating_revenue_when_total_revenue_is_gone():
     assert [q["revenueRaw"] for q in qh] == [140.0, 130.0, 120.0, 110.0, 100.0]
     assert qh[0]["revenueGrowth"] == pytest.approx(0.4)
     assert build_cache.revenue_growth_qoq(qh) == pytest.approx(round(140 / 130 - 1, 4))
+
+
+def test_portfolio_leaves_out_missing_scores_and_treats_a_fund_as_a_fund():
+    from portfolio import analyze_portfolio
+    scored = _scored()
+    rated = [t for t in scored.index if t.startswith("S")][:2]
+    holdings = [{"ticker": rated[0], "shares": 10}, {"ticker": rated[1], "shares": 10},
+                {"ticker": "NEW", "shares": 10}, {"ticker": "TQQQ", "shares": 10}]
+    a = analyze_portfolio(holdings, scored)
+    df = a["holdings_df"].set_index("ticker")
+    assert df.at["TQQQ", "type"] == "etf" and df.at["TQQQ", "overall_rating"] == "N/A (ETF)"
+    w = df["weight"]; c = scored["composite_score"]
+    expected = (w[rated[0]] * c[rated[0]] + w[rated[1]] * c[rated[1]]) / (w[rated[0]] + w[rated[1]])
+    assert a["weighted_composite"] == pytest.approx(expected)
