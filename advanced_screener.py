@@ -21,7 +21,7 @@ FILTERABLE_METRICS = {
         {"key": "enterpriseToEbitda", "name": "EV / EBITDA", "type": "range", "default_min": 0, "default_max": 100, "step": 1.0},
     ],
     "Growth": [
-        {"key": "revenueGrowth", "name": "Revenue Growth (QoQ)", "type": "pct_range", "default_min": -50, "default_max": 100, "step": 5.0},
+        {"key": "revenueGrowth", "name": "Revenue Growth (YoY)", "type": "pct_range", "default_min": -50, "default_max": 100, "step": 5.0},
         {"key": "earningsGrowth", "name": "Earnings Growth (QoQ)", "type": "pct_range", "default_min": -50, "default_max": 200, "step": 5.0},
         {"key": "earningsQuarterlyGrowth", "name": "Earnings Growth (YoY)", "type": "pct_range", "default_min": -50, "default_max": 200, "step": 5.0},
     ],

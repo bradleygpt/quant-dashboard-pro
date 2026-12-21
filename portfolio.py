@@ -47,18 +47,25 @@ def analyze_portfolio(holdings, scored_df, sector_stats=None):
             row = scored_df.loc[ticker]
             price = row.get("currentPrice", 0)
             market_value = shares * price
+            # A fund in the scored universe is a fund: no stock score, and it does not dilute the
+            # stock averages. A missing score stays missing, never 0 (2026-12-21).
+            row_is_etf = row.get("sector") == "ETF"
             matched_stocks.append({
                 "ticker": ticker, "shares": shares, "price": price,
                 "market_value": market_value, "cost_basis": cost_basis,
                 "gain_pct": ((price - cost_basis) / cost_basis * 100) if cost_basis and cost_basis > 0 else None,
-                "sector": row.get("sector", "Unknown"), "type": "stock",
-                "composite_score": row.get("composite_score", 0),
-                "overall_rating": row.get("overall_rating", "Hold"),
-                "valuation_score": row.get("Valuation_score", 0),
-                "growth_score": row.get("Growth_score", 0),
-                "profitability_score": row.get("Profitability_score", 0),
-                "momentum_score": row.get("Momentum_score", 0),
-                "eps_rev_score": row.get("EPS Revisions_score", 0),
+                "sector": row.get("sector", "Unknown"), "type": "etf" if row_is_etf else "stock",
+                "composite_score": row.get("composite_score"),
+                "overall_rating": "N/A (ETF)" if row_is_etf else row.get("overall_rating"),
+                "valuation_score": row.get("Valuation_score"),
+                "growth_score": row.get("Growth_score"),
+                "profitability_score": row.get("Profitability_score"),
+                "momentum_score": row.get("Momentum_score"),
+                "eps_rev_score": row.get("EPS Revisions_score"),
+                # the fund summary (top_etfs) reads these for every fund
+                "momentum_1m": row.get("momentum_1m"), "momentum_3m": row.get("momentum_3m"),
+                "momentum_6m": row.get("momentum_6m"), "momentum_12m": row.get("momentum_12m"),
+                "expenseRatio": row.get("expenseRatio"), "ytdReturn": row.get("ytdReturn"),
                 "market_cap_b": row.get("marketCapB", 0),
                 "shortName": row.get("shortName", ticker),
             })
@@ -75,8 +82,8 @@ def analyze_portfolio(holdings, scored_df, sector_stats=None):
                 "type": "etf" if is_etf else "stock",
                 "composite_score": None,
                 "overall_rating": "N/A (ETF)" if is_etf else "Not Scored",
-                "valuation_score": 0, "growth_score": 0,
-                "profitability_score": 0, "momentum_score": 0, "eps_rev_score": 0,
+                "valuation_score": None, "growth_score": None,
+                "profitability_score": None, "momentum_score": None, "eps_rev_score": None,
                 "market_cap_b": 0,
                 "shortName": cached.get("shortName", ticker),
                 "expenseRatio": cached.get("expenseRatio"),
@@ -100,7 +107,10 @@ def analyze_portfolio(holdings, scored_df, sector_stats=None):
 
     stocks_only = port_df[port_df["type"] == "stock"]
     stocks_weight = stocks_only["weight"].sum()
-    weighted_composite = (stocks_only["weight"] * stocks_only["composite_score"]).sum() / stocks_weight if not stocks_only.empty and stocks_weight > 0 else 0
+    # averages over the holdings that have the value: a stock without a score is left out
+    _rated = stocks_only[pd.to_numeric(stocks_only["composite_score"], errors="coerce").notna()] if not stocks_only.empty else stocks_only
+    _rated_w = _rated["weight"].sum() if not _rated.empty else 0
+    weighted_composite = (_rated["weight"] * pd.to_numeric(_rated["composite_score"])).sum() / _rated_w if _rated_w > 0 else 0
 
     etf_weight = port_df[port_df["type"] == "etf"]["weight"].sum()
     stock_weight = 1 - etf_weight
@@ -108,8 +118,10 @@ def analyze_portfolio(holdings, scored_df, sector_stats=None):
     pillar_scores = {}
     for pillar in ["valuation", "growth", "profitability", "momentum", "eps_rev"]:
         col = f"{pillar}_score"
-        if col in stocks_only.columns and not stocks_only.empty and stocks_weight > 0:
-            pillar_scores[pillar] = (stocks_only["weight"] * stocks_only[col]).sum() / stocks_weight
+        vals = pd.to_numeric(stocks_only[col], errors="coerce") if col in stocks_only.columns else None
+        have_w = stocks_only["weight"][vals.notna()].sum() if vals is not None and not stocks_only.empty else 0
+        if have_w > 0:
+            pillar_scores[pillar] = (stocks_only["weight"][vals.notna()] * vals[vals.notna()]).sum() / have_w
         else:
             pillar_scores[pillar] = 0
 

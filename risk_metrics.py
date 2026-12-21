@@ -102,7 +102,9 @@ def compute_max_drawdown(returns_or_prices, is_returns=True):
         return None
 
     if is_returns:
-        cum = np.cumprod(1 + arr)
+        # start from the first close (1.0): a fall on the first day is a drawdown too
+        # (until 2026-12-21 the series started after the first return and missed it)
+        cum = np.concatenate([[1.0], np.cumprod(1 + arr)])
     else:
         cum = arr / arr[0]
 
