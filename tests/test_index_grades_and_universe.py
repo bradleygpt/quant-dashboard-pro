@@ -209,3 +209,12 @@ def test_portfolio_leaves_out_missing_scores_and_treats_a_fund_as_a_fund():
     w = df["weight"]; c = scored["composite_score"]
     expected = (w[rated[0]] * c[rated[0]] + w[rated[1]] * c[rated[1]]) / (w[rated[0]] + w[rated[1]])
     assert a["weighted_composite"] == pytest.approx(expected)
+
+
+def test_max_drawdown_counts_a_fall_on_the_first_day():
+    import numpy as np
+    import risk_metrics as rm
+    rets = np.array([-0.30, 0.10, 0.05])          # from the first close: 1.0 -> 0.70 -> 0.77 -> 0.8085
+    assert rm.compute_max_drawdown(rets) == pytest.approx(30.0)
+    prices = np.array([100.0, 70.0, 77.0, 80.85])
+    assert rm.compute_max_drawdown(prices, is_returns=False) == pytest.approx(30.0)

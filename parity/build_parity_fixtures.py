@@ -213,11 +213,44 @@ def risk_reference(closes_by_ticker):
     return out
 
 
+def register_ml_forecasts(qh_dir):
+    """The bake blends the ML 12-month forecasts into fair value (bake.py _load_pred12 +
+    set_ml_forecasts, 2026-10-20); the references must too, or every top-25 tier that rests
+    on fair value differs. Reads the newest universe_predictions CSV; registers nothing if none."""
+    import glob
+    import statistics
+    import pandas as pd
+    from fairvalue import set_ml_forecasts
+    for d in (os.path.join(qh_dir, "mlpred_v7_data", "reports", "predictions"), os.path.join(qh_dir, "reports", "predictions")):
+        files = sorted(glob.glob(os.path.join(d, "universe_predictions_*.csv")))
+        if not files:
+            continue
+        df = pd.read_csv(files[-1])
+        col = "pred_12m_level" if "pred_12m_level" in df.columns else "pred_12m"
+        preds = {}
+        for _, r in df.iterrows():
+            try:
+                f = float(r.get(col))
+            except (TypeError, ValueError):
+                continue
+            if not (math.isnan(f) or math.isinf(f)):
+                preds[str(r.get("ticker", ""))] = f
+        if preds:
+            set_ml_forecasts(preds, statistics.median(preds.values()))
+            log(f"  ML forecasts: {len(preds)} from {os.path.basename(files[-1])}")
+            return os.path.basename(files[-1])
+    log("  ML forecasts: none found; fair value without the ML method")
+    return None
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--data", required=True, help="the bake's public/data directory")
     ap.add_argument("--out", required=True, help="quant-dashboard-pro-v2/scripts")
+    ap.add_argument("--quant-historical", default=os.path.join(os.path.dirname(ROOT), "quant-historical"),
+                    help="checkout holding the predictions CSV the bake used (read only)")
     a = ap.parse_args()
+    predictions = register_ml_forecasts(a.quant_historical)
     uni = {f: json.load(open(os.path.join(a.data, f"universe_floor{f}.json"))) for f in ("0", "10")}
     closes = {}
     for t in RISK_TICKERS:
@@ -234,6 +267,7 @@ def main():
             "risk_oracle.json": risk_reference(closes)}
     inputs = {"generated_at": datetime.now().isoformat(timespec="seconds"),
               "note": "inputs the parity references were computed from; scripts/validate-*.ts read these",
+              "ml_forecasts": predictions,
               "universe": uni, "doppelganger_db": doppelganger_db(), "prices": closes}
     for name, obj in {**refs, "parity_inputs.json": inputs}.items():
         with open(os.path.join(a.out, name), "w") as f:
