@@ -35,6 +35,12 @@ jobs:
           python build_cache.py
           echo "Completed at $(date)"
 
+      - name: Refresh index weights for the leveraged index funds (non-blocking)
+        run: |
+          # TQQQ, SPXL and SOXL are graded by the index they track; the weights come from each
+          # fund's own free daily holdings file. A failure keeps the committed weights.
+          python build_index_weights.py || echo "index weights refresh failed (non-blocking)"
+
       - name: Verify cache file was created
         run: |
           if [ ! -f "fundamentals_cache.json" ]; then
@@ -48,7 +54,7 @@ jobs:
         run: |
           git config --global user.name 'GitHub Actions Bot'
           git config --global user.email 'actions@github.com'
-          git add fundamentals_cache.json fundamentals_cache_meta.json
+          git add fundamentals_cache.json fundamentals_cache_meta.json index_weights.json
           # Show what we're about to commit (visible in logs)
           echo "=== Status before commit ==="
           git status

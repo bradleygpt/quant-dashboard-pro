@@ -27,21 +27,21 @@ except ImportError as e:
 
 SP500 = [
     "AAPL","ABBV","ABT","ACN","ADBE","ADI","ADM","ADP","ADSK","AEE",
-    "AEP","AES","AFL","AIG","AIZ","AJG","AKAM","ALB","ALGN","ALK",
+    "AEP","AFL","AIG","AIZ","AJG","AKAM","ALB","ALGN","ALK",
     "ALL","ALLE","AMAT","AMCR","AMD","AME","AMGN","AMP","AMT","AMZN",
     "ANET","AON","AOS","APA","APD","APH","APTV","ARE","ATO",
-    "AVB","AVGO","AVY","AWK","AXP","AZO","BA","BAC","BAX","BBWI",
-    "BBY","BDX","BEN","BF-B","BG","BIIB","BIO","BK","BKNG","BKR",
+    "AVGO","AVY","AWK","AXP","AZO","BA","BAC","BAX","BBWI",
+    "BBY","BDX","BEN","BF-B","BG","BIIB","BIO","BNY","BKNG","BKR",
     "BLK","BMY","BR","BRK-B","BRO","BSX","BWA","BXP","C","CAG",
     "CAH","CARR","CAT","CB","CBOE","CBRE","CCI","CCL","CDNS",
     "CDW","CE","CEG","CF","CFG","CHD","CHRW","CHTR","CI","CINF",
     "CL","CLX","CMCSA","CME","CMG","CMI","CMS","CNC","CNP",
     "COF","COO","COP","COST","CPB","CPRT","CPT","CRL","CRM","CSCO",
-    "CSGP","CSX","CTAS","CTRA","CTSH","CTVA","CVS","CVX","CZR",
+    "CSGP","CSX","CTAS","CTSH","CTVA","CVS","CVX","CZR",
     "D","DAL","DD","DE","DG","DGX","DHI","DHR","DIS",
     "DLR","DLTR","DOV","DOW","DPZ","DRI","DTE","DUK","DVA","DVN",
-    "DXCM","EA","EBAY","ECL","ED","EFX","EIX","EL","EMN","EMR",
-    "ENPH","EOG","EPAM","EQIX","EQR","EQT","ES","ESS","ETN","ETR",
+    "DXCM","EBAY","ECL","ED","EFX","EIX","EL","EMN","EMR",
+    "ENPH","EOG","EPAM","EQIX","VMRK","EQT","ES","ESS","ETN","ETR",
     "ETSY","EVRG","EW","EXC","EXPD","EXPE","EXR","F","FANG","FAST",
     "FCX","FDS","FDX","FE","FFIV","FIS","FISV","FITB",
     "FMC","FOX","FOXA","FRT","FTNT","FTV","GD","GE","GEHC","GEN",
@@ -54,29 +54,29 @@ SP500 = [
     "L","LDOS","LEN","LH","LHX","LIN","LKQ","LLY","LMT","LNC",
     "LNT","LOW","LRCX","LULU","LUV","LVS","LW","LYB","LYV","MA",
     "MAA","MAR","MAS","MCD","MCHP","MCK","MCO","MDLZ","MDT","MET",
-    "META","MGM","MHK","MKC","MKTX","MLM","MMC","MMM","MNST","MO",
+    "META","MGM","MHK","MKC","MKTX","MLM","MRSH","MMM","MNST","MO",
     "MOH","MOS","MPC","MPWR","MRK","MRNA","MS","MSCI","MSFT",
     "MSI","MTB","MTCH","MTD","MU","NCLH","NDAQ","NDSN","NEE","NEM",
     "NFLX","NI","NKE","NOC","NOW","NRG","NSC","NTAP","NTRS","NUE",
-    "NVDA","NVR","NWL","NWS","NWSA","NXPI","O","ODFL","OGN","OKE",
+    "NVDA","NVR","NWL","NWS","NWSA","NXPI","O","ODFL","OKE",
     "OMC","ON","ORCL","ORLY","OTIS","OXY","PAYC","PAYX","PCAR",
     "PCG","PEG","PEP","PFE","PFG","PG","PGR","PH","PHM",
     "PKG","PLD","PM","PNC","PNR","PNW","POOL","PPG","PPL",
-    "PRU","PSA","PSX","PTC","PVH","PWR","PYPL","QCOM","QRVO","RCL",
+    "PRU","PSA","PSX","PTC","PVH","PWR","PYPL","QCOM","RCL",
     "REG","REGN","RF","RHI","RJF","RL","RMD","ROK","ROL",
-    "ROP","ROST","RSG","RTX","RVTY","SBAC","SBUX","SCHW","SEE","SHW",
+    "ROP","ROST","RSG","RTX","RVTY","SBAC","SBUX","SCHW","SHW",
     "SJM","SLB","SNA","SNPS","SO","SPG","SPGI","SRE","STE","STLD",
     "STT","STX","STZ","SWK","SWKS","SYF","SYK","SYY","T","TAP",
-    "TDG","TDY","TECH","TEL","TER","TFC","TFX","TGT","TMO","TMUS",
+    "TDG","TDY","TEL","TER","TFC","TFX","TGT","TMO","TMUS",
     "TPR","TRGP","TRMB","TROW","TRV","TSCO","TSLA","TSN","TT","TTWO",
     "TXN","TXT","TYL","UAL","UDR","UHS","ULTA","UNH","UNP","UPS",
     "URI","USB","V","VFC","VICI","VLO","VMC","VRSK","VRSN","VRTX",
-    "VTR","VTRS","VZ","WAB","WAT","WBD","WDC","WEC","WELL",
+    "VTR","VTRS","VZ","WAB","WAT","WDC","WEC","WELL",
     "WFC","WHR","WM","WMB","WMT","WRB","WST","WTW","WY",
     "WYNN","XEL","XOM","XRAY","XYL","YUM","ZBH","ZBRA","ZION","ZTS",
     "COIN","PLTR","CRWD","DASH","DDOG","SNOW","NET","ZS","MDB",
     "TTD","PANW","ABNB","HOOD","RBLX","ARM","SMCI","VST",
-    "DECK","AXON","FICO","GDDY","HUBB","TW","GEV","VLTO","KVUE",
+    "DECK","AXON","FICO","GDDY","HUBB","TW","GEV","VLTO",
     "SOLV","SW",
 ]
 
@@ -84,82 +84,82 @@ NASDAQ100_EXTRA = ["APP","ASML","AZN","CCEP","GFS","HON","MRVL","TEAM","WDAY"]
 
 SP400_EXTRA = [
     "ACGL","ACM","ACI","AFRM","AFG","AGCO","ALNY","ALLY",
-    "ARMK","ARES","ARW","ATR","AVTR","BFAM","BJ","BLD","BMRN",
+    "ARMK","ARES","ARW","ATR","AVTR","BFAM","BJ","BMRN",
     "BROS","BURL","CART","CAVA","CBSH","CCK","CHDN","CHE","CG",
-    "CGNX","CLH","COHR","COKE","CRUS","CVNA","CW","CYBR",
+    "CGNX","CLH","COHR","COKE","CRUS","CVNA","CW",
     "DAR","DINO","DKS","DOCU","DOX","DT","DUOL","ENTG","ENSG",
-    "EPRT","ESI","ESTC","EVR","EWBC","EXP","EXAS","FIVE","FIX",
+    "EPRT","ESI","ESTC","EVR","EWBC","EXP","FIVE","FIX",
     "FNB","FND","FNF","FSLR","FSS","FTI","GATX","GBCI","GLPI",
-    "GPK","H","HALO","HGV","HLI","HOLX","HP","HQY","HRB",
-    "IAC","IBKR","ICL","ICLR","IDCC","IDA","INSP","IOT","IRTC",
-    "ITT","JEF","JLL","KNSL","KNX","LAMR","LBRDA","LBRDK","LEA",
-    "LFUS","LNTH","LSCC","MANH","MASI","MEDP","MIDD","MKSI",
+    "GPK","H","HALO","HGV","HLI","HP","HQY","HRB",
+    "PPLI","IBKR","ICL","ICLR","IDCC","IDA","INSP","IOT","IRTC",
+    "ITT","JEF","JLL","KNSL","KNX","LAMR","LEA",
+    "LFUS","LNTH","LSCC","MANH","MEDP","MIDD","MKSI",
     "MORN","MTDR","MTN","MTZ","NBIX","NEU","NNN","NOV","NVT",
     "OLED","OLN","ORI","OVV","PCOR","PCTY","PEN","PII","PLNT",
-    "PNFP","PPC","PSTG","PRI","RBA","RBC","RGA","RGLD","RNR",
-    "SAM","SAIA","SBRA","SCI","SFM","SKX","SMAR","SSD","ST",
+    "PNFP","PPC","P","PRI","RBA","RBC","RGA","RGLD","RNR",
+    "SAM","SAIA","SBRA","SCI","SFM","SSD","ST",
     "TNET","TOST","TPG","TPL","TREX","TWLO","UHAL","UTHR",
-    "VEEV","VOYA","VVV","WAL","WBS","WCC","WEN","WEX","WH",
+    "VEEV","VOYA","VVV","WAL","WCC","WEN","WEX","WH",
     "WMS","WSC","WSM","WPC","YETI","ZWS",
 ]
 
 SP600_EXTRA = [
-    "AAMI", "AAP", "AAT", "ABCB", "ABG", "ABM", "ABR", "ACA", "ACAD", "ACHC",
+    "AAMI", "AAP", "AAT", "ABCB", "ABG", "ABM", "ABR", "ACAD", "ACHC",
     "ACIW", "ACLS", "ACMR", "ACT", "ADAM", "ADEA", "ADMA", "ADNT", "ADT", "ADUS",
     "AEO", "AESI", "AGO", "AGX", "AGYS", "AHCO", "AIN", "AIR", "AKR", "ALG",
-    "ALGT", "ALKS", "ALRM", "AMN", "AMPH", "AMR", "AMRX", "AMSF", "AMTM", "AMWD",
-    "ANDE", "ANIP", "AORT", "AOSL", "APAM", "APLE", "APLS", "APOG", "ARCB", "ARI",
+    "ALGT", "ALKS", "ALRM", "AMN", "AMPH", "AMR", "AMRX", "AMSF", "AMTM",
+    "ANDE", "ANIP", "AORT", "AOSL", "APAM", "APLE", "APOG", "ARCB",
     "ARLO", "AROC", "ARR", "ASO", "ASTE", "ASTH", "ATEN", "ATMU", "AUB", "AVA",
-    "AVNS", "AWI", "AWR", "AX", "AZTA", "AZZ", "BANC", "BANF", "BANR", "BCC",
-    "BCPC", "BFH", "BFS", "BGC", "BHE", "BJRI", "BKE", "BKU", "BL", "BLFS",
+    "AWI", "AWR", "AX", "AZTA", "AZZ", "BANC", "BANF", "BANR", "BCC",
+    "BCPC", "BFH", "BFS", "BGC", "BHE", "BJRI", "BKE", "BKU", "BL",
     "BMI", "BNL", "BOH", "BOOT", "BOX", "BRC", "BTSG", "BTU", "BXMT", "CABO",
     "CAKE", "CALM", "CALX", "CARG", "CATY", "CBRL", "CBU", "CC", "CCOI", "CCS",
     "CENT", "CENTA", "CENX", "CERT", "CFFN", "CHCO", "CHEF", "CLB", "CLSK", "CNK",
     "CNMD", "CNR", "CNS", "CNXN", "COCO", "COHU", "COLL", "CON", "CORT", "CPF",
-    "CPK", "CPRX", "CRC", "CRGY", "CRI", "CRK", "CRSR", "CRVL", "CSGS", "CSR",
+    "CPK", "CRC", "CRGY", "CRI", "CRK", "CRSR", "CRVL", "CSR",
     "CSW", "CTKB", "CTS", "CUBI", "CURB", "CVBF", "CVCO", "CVI", "CVSA", "CWEN",
     "CWEN-A", "CWK", "CWST", "CWT", "CXM", "CXW", "DAN", "DBD", "DCH", "DCOM",
     "DEA", "DEI", "DFH", "DFIN", "DGII", "DIOD", "DLX", "DNOW", "DORM", "DRH",
-    "DV", "DXC", "DXPE", "EAT", "ECG", "ECPG", "EFC", "EGBN", "EIG", "EMBC",
-    "ENOV", "ENR", "ENVA", "EPAC", "EPC", "ESE", "ETD", "EVTC", "EXPI", "EXTR",
-    "EYE", "EZPW", "FBK", "FBNC", "FBP", "FBRT", "FCF", "FCPT", "FDP", "FELE",
+    "DXC", "DXPE", "EAT", "ECG", "ECPG", "EFC", "EGBN", "EIG", "EMBC",
+    "ENOV", "ENR", "ENVA", "EPAC", "EPC", "ESE", "ETD", "EVTC", "AGNT", "EXTR",
+    "EYE", "EZPW", "FBK", "FBNC", "FBP", "FBRT", "FCF", "FCPT", "DMC", "FELE",
     "FFBC", "FHB", "FIBK", "FIZZ", "FORM", "FOXF", "FRPT", "FTDR", "FTRE", "FUL",
-    "FULT", "FUN", "FWRD", "GBX", "GDEN", "GDYN", "GEO", "GFF", "GIII", "GKOS",
+    "FULT", "FUN", "FWRD", "GBX", "GDYN", "GEO", "GFF", "GIII", "GKOS",
     "GNL", "GNW", "GO", "GOGO", "GOLF", "GPI", "GRBK", "GSHD", "GTES", "GTM",
     "GTY", "GVA", "HAFC", "HASI", "HAYW", "HCC", "HCI", "HCSG", "HE", "HFWA",
-    "HIW", "HLIT", "HLX", "HMN", "HNI", "HOPE", "HRMY", "HSTM", "HTH", "HTLD",
-    "HTZ", "HUBG", "HWKN", "HZO", "IART", "IBP", "ICHR", "ICUI", "IIIN", "IIPR",
-    "INDB", "INDV", "INSW", "INVA", "IOSP", "IPAR", "IRDM", "ITGR", "ITRI", "JBGS",
+    "HIW", "HLIT", "HOS", "HMN", "HNI", "HOPE", "HRMY", "HSTM", "HTH", "HTLD",
+    "HTZ", "HUBG", "HWKN", "IART", "IBP", "ICHR", "ICUI", "IIIN", "IIPR",
+    "INDB", "INSW", "INVA", "IOSP", "IPAR", "ITRI", "JBGS",
     "JBLU", "JBSS", "JJSF", "JOE", "JXN", "KAI", "KALU", "KFY", "KGS", "KLIC",
-    "KMPR", "KMT", "KN", "KNTK", "KOP", "KRYS", "KSS", "KTB", "KW", "KWR",
-    "LAUR", "LBRT", "LCII", "LEG", "LGIH", "LGND", "LIF", "LKFN", "LMAT", "LNN",
-    "LPG", "LQDT", "LRN", "LTC", "LTH", "LUMN", "LXP", "LYFT", "LZ", "LZB",
-    "MAC", "MAN", "MARA", "MATW", "MATX", "MBC", "MBIN", "MC", "MCRI", "MCW",
+    "KMPR", "KMT", "KN", "KNTK", "KOP", "KRYS", "KSS", "KTB", "KWR",
+    "LAUR", "LBRT", "LCII", "LGIH", "LGND", "LIF", "LKFN", "LMAT", "LNN",
+    "LPG", "LQDT", "LRN", "LTC", "LTH", "LUMN", "LYFT", "LZ", "LZB",
+    "MAC", "MAN", "MARA", "MATW", "MATX", "MBC", "MBIN", "MC", "MCRI",
     "MCY", "MD", "MDU", "MGEE", "MGY", "MHO", "MIR", "MLKN", "MMI", "MMSI",
     "MNRO", "MPT", "MRCY", "MRP", "MRTN", "MSEX", "MSGS", "MTH", "MTRN", "MTUS",
     "MTX", "MWA", "MXL", "MYRG", "NABL", "NATL", "NAVI", "NBHC", "NBTB", "NE",
     "NEO", "NEOG", "NGVT", "NHC", "NMIH", "NOG", "NPK", "NPO", "NSIT", "NSP",
     "NSSC", "NTCT", "NVRI", "NWBI", "NWN", "NX", "NXRT", "OFG", "OI", "OII",
     "OMCL", "OSIS", "OSW", "OTTR", "OUT", "OXM", "PAHC", "PARR", "PATK", "PAYO",
-    "PBH", "PBI", "PCRX", "PDFS", "PEB", "PECO", "PENG", "PENN", "PFBC", "PFS",
+    "PBH", "PBI", "PDFS", "PEB", "PECO", "PENG", "PENN", "PFBC", "PFS",
     "PGNY", "PHIN", "PI", "PIPR", "PJT", "PLAB", "PLMR", "PLUS", "PLXS", "PMT",
-    "POWI", "POWL", "PRA", "PRAA", "PRDO", "PRG", "PRGO", "PRGS", "PRIM", "PRK",
+    "POWI", "POWL", "PRAA", "PRDO", "PRG", "PRGO", "PRGS", "PRIM", "PRK",
     "PRKS", "PRLB", "PRSU", "PRVA", "PSMT", "PTCT", "PTEN", "PTGX", "PZZA", "QDEL",
-    "QNST", "QTWO", "RAMP", "RCUS", "RDN", "RDNT", "RES", "REX", "REYN", "REZI",
+    "QNST", "QTWO", "RCUS", "RDN", "RDNT", "RES", "REX", "REYN", "REZI",
     "RHP", "RITM", "RNG", "RNST", "ROCK", "ROG", "RRR", "RUN", "RUSHA", "RWT",
     "RXO", "SABR", "SAFE", "SAFT", "SAH", "SANM", "SBCF", "SBH", "SBSI", "SCHL",
-    "SCL", "SCSC", "SDGR", "SEDG", "SEM", "SEZL", "SFBS", "SFNC", "SHAK", "SHEN",
+    "SCL", "SCSC", "SDGR", "SEDG", "SEZL", "SFBS", "SFNC", "SHAK", "SHEN",
     "SHO", "SHOO", "SIG", "SKT", "SKY", "SKYW", "SLG", "SLVM", "SM", "SMP",
-    "SMPL", "SMTC", "SNCY", "SNDR", "SNEX", "SONO", "SPHR", "SPNT", "SPSC", "SRPT",
-    "SSTK", "STAA", "STBA", "STC", "STEL", "STEP", "STRA", "SUPN", "SXI", "SXT",
+    "SMPL", "SMTC", "SNDR", "SNEX", "SONO", "SPHR", "SPNT", "SPSC", "SRPT",
+    "SSTK", "STAA", "STBA", "STC", "STEP", "STRA", "SUPN", "SXI", "SXT",
     "TALO", "TBBK", "TDC", "TDS", "TDW", "TFIN", "TGTX", "THRM", "TILE", "TMDX",
-    "TMP", "TNC", "TNDM", "TPH", "TR", "TRIP", "TRMK", "TRN", "TRNO", "TRST",
-    "TRUP", "TWO", "UA", "UAA", "UCB", "UCTT", "UE", "UFCS", "UFPT", "UHT",
+    "TMP", "TNC", "TNDM", "TR", "TRIP", "TRMK", "TRN", "TRNO", "TRST",
+    "TRUP", "UA", "UAA", "UCB", "UCTT", "UE", "UFCS", "UFPT", "UHT",
     "UNF", "UNFI", "UNIT", "UPBD", "UPWK", "URBN", "USPH", "UTL", "UVV", "VAC",
-    "VCEL", "VCTR", "VCYT", "VECO", "VGNT", "VIAV", "VIR", "VIRT", "VITL", "VRE",
-    "VRRM", "VRTS", "VSAT", "VSCO", "VSEC", "VSH", "VSNT", "VSTS", "VTOL", "VYX",
+    "VCEL", "VCTR", "VCYT", "VECO", "VGNT", "VIAV", "VIR", "VIRT", "VITL",
+    "VRRM", "VRTS", "VSAT", "VSXY", "VSEC", "VSH", "VSNT", "VSTS", "VTOL", "VYX",
     "WABC", "WAFD", "WAY", "WD", "WDFC", "WERN", "WGO", "WHD", "WINA", "WKC",
-    "WLY", "WOR", "WRLD", "WS", "WSFS", "WSR", "WT", "WU", "WWW", "XHR",
+    "WLY", "WOR", "WRLD", "WS", "WSFS", "WT", "WU", "WWW", "XHR",
     "XNCR", "XPEL", "YELP", "YOU", "ZD",
 ]
 
@@ -189,11 +189,11 @@ SUPPLEMENTAL = [
     # ── 2023 IPOs ──
     "KVYO",   # Klaviyo (Sep 2023)
     "VFS",    # VinFast (Aug 2023, Vietnamese EV)
-    "TBPH",   # Theravance Biopharma
+      # Theravance Biopharma
     # ── Pre-2022 missing names ──
     "BE",     # Bloom Energy
     "CHWY",   # Chewy
-    "ROKU",   # Roku
+      # Roku
     # ── Crypto/digital mining ──
     "RIOT",   # Riot Platforms
     "CIFR",   # Cipher Mining
@@ -303,6 +303,19 @@ SECTOR_OVERRIDES = {
     "JKHY": {"sector": "Technology", "industry": "Information Technology Services"},
 }
 
+# Universe maintenance, 2026-12-21. Checked against the Nasdaq Trader symbol directories
+# (nasdaqlisted.txt + otherlisted.txt, 2026-12-20) and each company's SEC submissions
+# (current tickers, Form 25 delisting, Form 15 deregistration, merger filings).
+# Still trading under a new symbol, so the list now carries the new one:
+#   BK->BNY, PSTG->P (Everpure), VSCO->VSXY, FDP->DMC (Del Monte), EQR->VMRK (Vivmark),
+#   HLX->HOS (Hornbeck Offshore), IAC->PPLI (People Inc), EXPI->AGNT, MMC->MRSH (Marsh).
+# Removed: no longer listed on any US exchange (Form 25 filed, mostly after a merger vote):
+#   ACA AES AMWD APLS ARI AVB AVNS BLD BLFS CPRX CSGS CTRA DV EA GDEN HZO IRDM ITGR KVUE KW
+#   LBRDA LBRDK LEG LXP MASI MCW OGN PCRX PRA QRVO RAMP ROKU SEM SNCY STEL TBPH TECH TPH
+#   TWO (now OTC only, TWOD) VRE WBD WBS WSR, and INDV (its company is now Supernus, SUPN,
+#   already listed). Yahoo stopped pricing all of them between May and December 2026.
+#   Also dropped, already absent from the cache (acquired, no current SEC ticker or listing):
+#   CYBR EXAS HOLX SEE SKX SMAR.
 ALL_STOCKS = sorted(set(SP500 + NASDAQ100_EXTRA + SP400_EXTRA + SP600_EXTRA + SUPPLEMENTAL + PORTFOLIO_STOCKS))
 ALL_ETFS = sorted(set(ETFS))
 
@@ -362,7 +375,11 @@ def fetch_quarterly_history(t, max_quarters=12):
         rev_by_q = {}
         ni_by_q = {}
         for q in quarters:
+            # Yahoo's statements now label the line "Operating Revenue" (2026-12; "Total Revenue"
+            # is gone for most tickers), so fresh builds were storing no revenue at all.
             rev_by_q[q] = get_val(income, "Total Revenue", q)
+            if rev_by_q[q] is None:
+                rev_by_q[q] = get_val(income, "Operating Revenue", q)
             ni_by_q[q] = get_val(income, "Net Income", q)
 
         for i, q in enumerate(quarters):
@@ -597,6 +614,31 @@ def _price_fields(close):
     return out
 
 
+# Revenue growth quarter over quarter, from the quarterly income statements this build already
+# fetches (2026-12-21). Yahoo's .info has no revenueQuarterlyGrowth key at all (yfinance 1.3
+# returns only revenueGrowth, earningsGrowth and earningsQuarterlyGrowth), so the Growth input
+# stored under that name was blank for every stock. Yahoo's revenueGrowth is the latest
+# quarter's year-over-year change; this is the sequential change the model labels "QoQ"
+# (build_predictions.py has always read the field as revenue_growth_qoq).
+def revenue_growth_qoq(qhist):
+    """Latest quarter's revenue against the quarter before it, or None.
+
+    Needs two consecutive quarters (quarter ends 60 to 120 days apart) with positive revenue."""
+    if not qhist or len(qhist) < 2:
+        return None
+    q0, q1 = qhist[0] or {}, qhist[1] or {}
+    r0, r1 = q0.get("revenueRaw"), q1.get("revenueRaw")
+    try:
+        d0 = datetime.strptime(str(q0.get("date"))[:10], "%Y-%m-%d")
+        d1 = datetime.strptime(str(q1.get("date"))[:10], "%Y-%m-%d")
+        r0, r1 = float(r0), float(r1)
+    except (TypeError, ValueError):
+        return None
+    if not (60 <= (d0 - d1).days <= 120) or r0 <= 0 or r1 <= 0:
+        return None
+    return round(r0 / r1 - 1, 4)
+
+
 def build_rescue_record(ticker, kind="stock"):
     """A fresh fetch failed (throttled). Keep the ticker alive: last-known
     fundamentals from the committed cache + a fresh batch price/technicals.
@@ -613,6 +655,8 @@ def build_rescue_record(ticker, kind="stock"):
     else:
         rec["price_source"] = "prev"
     rec["stale_fundamentals"] = bool(prev)
+    if kind == "stock":
+        rec["revenueQuarterlyGrowth"] = revenue_growth_qoq(rec.get("quarterly_history"))
     rec["lastUpdated"] = datetime.now().isoformat()
     return rec
 
@@ -686,7 +730,7 @@ def fetch_stock(ticker):
             "enterpriseToRevenue": info.get("enterpriseToRevenue"),
             "revenueGrowth": info.get("revenueGrowth"),
             "earningsGrowth": info.get("earningsGrowth"),
-            "revenueQuarterlyGrowth": info.get("revenueQuarterlyGrowth"),
+            "revenueQuarterlyGrowth": revenue_growth_qoq(qhist),
             "earningsQuarterlyGrowth": info.get("earningsQuarterlyGrowth"),
             "grossMargins": info.get("grossMargins"),
             "operatingMargins": info.get("operatingMargins"),

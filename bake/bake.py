@@ -164,6 +164,28 @@ if _n_total == 0 or _null_rate > 0.50:
 base_preview = score_universe(base_raw, EQUAL, sector_relative=True, preset_name="equal")
 end = datetime.now().date()
 start = end - timedelta(days=400)
+
+# Fund grades from the underlying index (TQQQ, SPXL, SOXL): the index-weighted grade of the
+# index each one tracks, from the all-stock equal-weight scores, with the fund's leverage and
+# realized one-year volatility beside it. Weights: index_weights.json (build_index_weights.py).
+# Never fatal: a failure leaves the funds without an index grade, as before.
+INDEX_GRADES = {}
+try:
+    from index_grade import build_index_grades, fund_kind
+
+    def _fund_closes(t):
+        pr = price_cache.get_prices(t, start, end)
+        if pr is None or not len(pr):
+            return None
+        col = "close" if "close" in pr.columns else ("Close" if "Close" in pr.columns else None)
+        return None if col is None else pr[col].astype(float).tolist()
+
+    INDEX_GRADES = build_index_grades(base_preview, _fund_closes)
+    log(f"  index grades: " + ", ".join(f"{k} {v['grade']} ({v['index']}, {v['coverage']:.0%} of weight)"
+                                         for k, v in INDEX_GRADES.items()))
+except Exception as _ie:
+    log(f"  index grades skipped: {_ie}")
+    fund_kind = lambda row: None  # noqa: E731
 PH = {}
 for t in base_preview[base_preview["sector"] != "ETF"].index.tolist():
     try:
@@ -324,6 +346,13 @@ def bake_floor(floor):
             # inputs missing per pillar, and the pillars with too few inputs to grade.
             row["missing"] = missing_inputs(r, sourced)
             row["ungraded"] = [p for p in PILLARS if pillars[p] is None]
+        if is_etf:
+            _kind = fund_kind({"sector": sector, "industry": r.get("industry"), "name": row["name"]})
+            if _kind:
+                row["fundKind"] = _kind          # e.g. IBIT: a bitcoin fund, no grade
+            if tk in INDEX_GRADES:
+                row["fundKind"] = f"{INDEX_GRADES[tk]['leverage']}x leveraged {INDEX_GRADES[tk]['index']} fund"
+                row["indexGrade"] = INDEX_GRADES[tk]
         if ma_col:
             row["ma_score"] = num(r.get(ma_col))
         # authoritative per-preset composite + rating (null for a fund: never a stock rating)
