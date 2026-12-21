@@ -12,7 +12,9 @@ Rating system aligned to the Top25 1Q-reselect backtested strategy:
 - High composite score alone does NOT grant Strong Buy or Strong Buy+ status.
   Value-relative-to-price is the gate.
 - Hold / Sell / Strong Sell use score bands for ranks 26+.
-- ETFs use score-band logic since they are not part of the portfolio strategy.
+- A missing input is left out, never ranked best or worst; a stock missing a weighted
+  pillar is "Not rated" (see the Missing data note below).
+- Funds get no stock grade, composite or rating and take no part in the stock ranks.
 """
 import numpy as np
 import pandas as pd
@@ -34,6 +36,108 @@ TOP_PORTFOLIO_N = 25
 # based on score gaps) has been removed.
 
 
+# ── Missing data (2026-12-21) ──────────────────────────────────────
+# A missing input is left out: it is never ranked as the best or the worst value. Until
+# 2026-12-21 every rank used na_option="bottom", which put a missing value at the top of a
+# higher-is-better metric: a stock with no price history got A+ Momentum, and ANT (listed
+# 2026-11-19) ranked 21st of 1,294 on 5 of 6 missing momentum inputs.
+#
+# A pillar is graded only when at least half of its inputs are present (rounded down, never
+# fewer than one). Inputs the source supplies for no stock at all are not counted
+# (revenueQuarterlyGrowth has been blank for every stock). A stock missing a pillar that
+# the preset weights is "Not rated" for that preset: no composite, no rank, no tier.
+#
+# Funds are not stocks: they take no part in the stock ranks and get no stock grade,
+# composite or rating (owner's rule).
+FUND_SECTOR = "ETF"
+NOT_RATED = "Not rated"
+FUND_RATING = "Not applicable (fund)"
+MIN_SECTOR = 10
+
+
+def _rank_pct(col: pd.Series, groups: pd.Series | None, higher_is_better: bool) -> pd.Series:
+    """Percentile 0-100 among present values; a missing value stays NaN."""
+    if groups is not None:
+        # Rank within each sector, but a sector too small to be a peer group (e.g. a lone
+        # "Unknown"-sector IPO like MCW) falls back to the all-stock rank, so a singleton
+        # sector cannot award a deterministic A+.
+        sec_n = groups.map(groups.value_counts())
+        sec_pct = col.groupby(groups).rank(pct=True)
+        uni_pct = col.rank(pct=True)
+        pct = sec_pct.where(sec_n >= MIN_SECTOR, uni_pct)
+    else:
+        pct = col.rank(pct=True)
+    return (pct if higher_is_better else 1 - pct) * 100
+
+
+def pillar_scores_full(data_or_df, sector_relative: bool = True) -> dict:
+    """The one pillar computation (score_universe and bake.unrounded_pillars both use it).
+
+    Returns a dict with full-precision "scores" (DataFrame, pillar -> score, NaN when the
+    pillar is not graded), "metric_grades" and "metric_pct" (column key -> Series, NaN for a
+    missing input or a fund), "inputs" (pillar -> Series of inputs present), and "sourced"
+    (pillar -> list of (yf_key, display_name) the source supplies for at least one stock).
+    """
+    df = (data_or_df if isinstance(data_or_df, pd.DataFrame)
+          else pd.DataFrame.from_dict(data_or_df, orient="index"))
+    is_stock = (df["sector"] != FUND_SECTOR) if "sector" in df.columns else pd.Series(True, index=df.index)
+    st = df[is_stock]
+    groups = st["sector"] if (sector_relative and "sector" in st.columns) else None
+
+    scores, inputs, sourced = {}, {}, {}
+    metric_grades, metric_pct = {}, {}
+    for pillar_name, metrics in PILLAR_METRICS.items():
+        nums, present = [], []
+        sourced[pillar_name] = []
+        for yf_key, display_name, higher_is_better in metrics:
+            if yf_key not in st.columns:
+                continue
+            col = pd.to_numeric(st[yf_key], errors="coerce")
+            pct = _rank_pct(col, groups, higher_is_better).reindex(df.index)
+            grades = pct.map(lambda p: None if pd.isna(p) else _percentile_to_grade(p))
+            key = f"{pillar_name}|{display_name}"
+            metric_grades[key] = grades
+            metric_pct[key] = pct
+            if col.notna().any():
+                sourced[pillar_name].append((yf_key, display_name))
+                nums.append(grades.map(GRADE_SCORES).astype(float))
+                present.append(pct.notna())
+        if nums:
+            have = pd.concat(present, axis=1).sum(axis=1)
+            need = max(1, len(nums) // 2)
+            avg = pd.concat(nums, axis=1).mean(axis=1, skipna=True)
+            scores[pillar_name] = avg.where(have >= need)
+            inputs[pillar_name] = have.where(is_stock, 0).astype(int)
+        else:
+            scores[pillar_name] = pd.Series(np.nan, index=df.index)
+            inputs[pillar_name] = pd.Series(0, index=df.index)
+    return {"scores": pd.DataFrame(scores, index=df.index), "metric_grades": metric_grades,
+            "metric_pct": metric_pct, "inputs": inputs, "sourced": sourced}
+
+
+def missing_inputs(row, sourced: dict) -> dict:
+    """{pillar: [display names of the inputs this stock is missing]} for pillars missing any."""
+    out = {}
+    for pillar_name, metrics in sourced.items():
+        miss = [name for key, name in metrics
+                if pd.isna(pd.to_numeric(row.get(key), errors="coerce"))]
+        if miss:
+            out[pillar_name] = miss
+    return out
+
+
+def composite_full(pillars: pd.DataFrame, weights: dict[str, float]) -> pd.Series:
+    """Weighted composite at full precision; NaN when a pillar the weights use is not graded."""
+    composite = pd.Series(0.0, index=pillars.index)
+    for pillar_name, w in weights.items():
+        if w and pillar_name in pillars.columns:
+            composite = composite + pillars[pillar_name] * w
+    total_weight = sum(w for p, w in weights.items() if p in pillars.columns)
+    if total_weight > 0:
+        composite = composite / total_weight * (sum(weights.values()))
+    return composite
+
+
 def score_universe(
     data: dict[str, dict],
     weights: dict[str, float] | None = None,
@@ -52,67 +156,17 @@ def score_universe(
     df = pd.DataFrame.from_dict(data, orient="index")
     df.index.name = "ticker"
 
-    # Score each pillar
-    pillar_scores = {}
-    pillar_grades = {}
-    metric_grades = {}
-    metric_percentiles = {}
+    full = pillar_scores_full(df, sector_relative=sector_relative)
+    pillar_scores = {p: full["scores"][p] for p in PILLAR_METRICS}
+    pillar_grades = {p: s.map(lambda v: None if pd.isna(v) else _score_to_grade(v))
+                     for p, s in pillar_scores.items()}
+    metric_grades = full["metric_grades"]
+    metric_percentiles = full["metric_pct"]
 
-    for pillar_name, metrics in PILLAR_METRICS.items():
-        pillar_metric_scores = []
-        for yf_key, display_name, higher_is_better in metrics:
-            if yf_key not in df.columns:
-                continue
-            col = pd.to_numeric(df[yf_key], errors="coerce")
-
-            if sector_relative and "sector" in df.columns:
-                # Rank within each sector — BUT a sector too small to be a real peer
-                # group (e.g. a lone "Unknown"-sector IPO like MCW, the only such name
-                # in 1,359) makes a 1-element group where rank(pct) is a constant 1.0,
-                # awarding a deterministic A+ on every higher-is-better metric (and F on
-                # inverted valuation) → a junk composite that floats to row 1. For those
-                # under-populated sectors, fall back to a universe-wide rank so the grade
-                # reflects the real percentile instead of a singleton artifact.
-                MIN_SECTOR = 10
-                sec_n = df["sector"].map(df["sector"].value_counts())
-                if higher_is_better:
-                    sec_pct = col.groupby(df["sector"]).rank(pct=True, na_option="bottom") * 100
-                    uni_pct = col.rank(pct=True, na_option="bottom") * 100
-                else:
-                    sec_pct = (1 - col.groupby(df["sector"]).rank(pct=True, na_option="bottom")) * 100
-                    uni_pct = (1 - col.rank(pct=True, na_option="bottom")) * 100
-                pct = sec_pct.where(sec_n >= MIN_SECTOR, uni_pct)
-            else:
-                # Universe-wide rank
-                if higher_is_better:
-                    pct = col.rank(pct=True, na_option="bottom") * 100
-                else:
-                    pct = (1 - col.rank(pct=True, na_option="bottom")) * 100
-
-            grades = pct.apply(_percentile_to_grade)
-            grade_nums = grades.map(GRADE_SCORES).fillna(1)
-
-            metric_grades[f"{pillar_name}|{display_name}"] = grades
-            metric_percentiles[f"{pillar_name}|{display_name}"] = pct
-            pillar_metric_scores.append(grade_nums)
-
-        if pillar_metric_scores:
-            pillar_avg = pd.concat(pillar_metric_scores, axis=1).mean(axis=1)
-            pillar_scores[pillar_name] = pillar_avg
-            pillar_grades[pillar_name] = pillar_avg.apply(_score_to_grade)
-        else:
-            pillar_scores[pillar_name] = pd.Series(1, index=df.index)
-            pillar_grades[pillar_name] = pd.Series("F", index=df.index)
-
-    # Weighted composite
-    composite = pd.Series(0.0, index=df.index)
-    for pillar_name, w in weights.items():
-        if pillar_name in pillar_scores:
-            composite += pillar_scores[pillar_name] * w
-
-    total_weight = sum(w for p, w in weights.items() if p in pillar_scores)
-    if total_weight > 0:
-        composite = composite / total_weight * (sum(weights.values()))
+    # Weighted composite (NaN = not rated under these weights)
+    composite = composite_full(full["scores"], weights)
+    if "sector" in df.columns:
+        composite = composite.where(df["sector"] != FUND_SECTOR)
 
     # Build result with ALL raw metric columns
     keep_cols = ["shortName", "sector", "industry", "marketCap", "currentPrice"]
@@ -125,8 +179,9 @@ def score_universe(
     result["marketCapB"] = (result["marketCap"] / 1e9).round(1)
 
     for pillar_name in PILLAR_METRICS:
-        result[f"{pillar_name}_score"] = pillar_scores.get(pillar_name, 1).round(2)
-        result[f"{pillar_name}_grade"] = pillar_grades.get(pillar_name, "F")
+        result[f"{pillar_name}_score"] = pillar_scores[pillar_name].round(2)
+        result[f"{pillar_name}_grade"] = pillar_grades[pillar_name]
+        result[f"{pillar_name}_inputs"] = full["inputs"][pillar_name]
 
     for key, grades in metric_grades.items():
         result[f"metric|{key}"] = grades
@@ -134,13 +189,27 @@ def score_universe(
         result[f"pct|{key}"] = pcts
 
     result["composite_score"] = composite.round(2)
+    # Full precision, for the top-25 order: a tie at two decimals is a display artifact.
+    result["composite_unrounded"] = composite
 
     # Rating assignment: Top25 selected, then tier-classified by QBP/FV
     result["overall_rating"] = _assign_ratings_top25(result, price_histories=price_histories)
 
-    result = result.sort_values("composite_score", ascending=False)
+    result = result.loc[_rank_order(result)]
 
     return result
+
+
+def _rank_order(df: pd.DataFrame) -> list:
+    """Tickers best first: full-precision composite, then ticker A-Z; not rated last.
+
+    One fixed order, so adding or removing any stock cannot swap two tied stocks
+    (KMT and NUE tied at 8.47, NVDA and AFRM at 8.25, on 2026-12-20)."""
+    key = df["composite_unrounded"] if "composite_unrounded" in df.columns else df["composite_score"]
+    k = pd.DataFrame({"c": pd.to_numeric(key, errors="coerce").to_numpy(),
+                      "t": [str(t) for t in df.index]}, index=df.index)
+    k = k.sort_values(["c", "t"], ascending=[False, True], na_position="last", kind="mergesort")
+    return k.index.tolist()
 
 
 def _assign_ratings_top25(scored_df: pd.DataFrame, price_histories: dict | None = None):
@@ -167,8 +236,12 @@ def _assign_ratings_top25(scored_df: pd.DataFrame, price_histories: dict | None 
     Returns:
         Series of ratings indexed by ticker.
     """
-    # Apply Hold/Sell/Strong Sell to all rows by default
-    ratings = scored_df["composite_score"].apply(_score_to_rating_band_capped_at_hold)
+    # Apply Hold/Sell/Strong Sell to all rows by default; a stock without a composite is
+    # not rated, and a fund never gets a stock rating.
+    ratings = scored_df["composite_score"].map(
+        lambda s: NOT_RATED if pd.isna(s) else _score_to_rating_band_capped_at_hold(s)).astype(object)
+    if "sector" in scored_df.columns:
+        ratings[scored_df["sector"] == FUND_SECTOR] = FUND_RATING
 
     # Initialize fair_value and buy_point columns with NaN
     scored_df["fair_value"] = float("nan")
@@ -184,13 +257,13 @@ def _assign_ratings_top25(scored_df: pd.DataFrame, price_histories: dict | None 
     if len(stock_df) == 0:
         return ratings
 
-    # Sort eligible stocks by composite descending; top 25 get tier classification
-    stock_df_sorted = stock_df.sort_values("composite_score", ascending=False)
-    n_take = min(TOP_PORTFOLIO_N, len(stock_df_sorted))
-    top_tickers = set(stock_df_sorted.index[:n_take].tolist())
+    # Rated stocks in one fixed order (_rank_order); the top 25 get tier classification
+    order = _rank_order(stock_df)
+    rated = [t for t in order if pd.notna(stock_df.at[t, "composite_score"])]
+    top_tickers = set(rated[:TOP_PORTFOLIO_N])
 
     # Compute FV and QBP for ALL non-ETF stocks; tier classification only for top 25
-    all_stock_tickers = stock_df_sorted.index.tolist()
+    all_stock_tickers = order
     for ticker in all_stock_tickers:
         tier, fv_val, qbp_val = _classify_top25_tier(ticker, scored_df, price_histories)
         if fv_val is not None:
@@ -358,6 +431,8 @@ def get_pillar_detail(ticker: str, scored_df: pd.DataFrame, sector_stats: dict =
             raw_val = row.get(yf_key)
             grade_key = f"metric|{pillar_name}|{display_name}"
             grade = row.get(grade_key, "N/A")
+            if grade is None or (isinstance(grade, float) and np.isnan(grade)):
+                grade = "N/A"   # a missing input has no grade
             pct_key = f"pct|{pillar_name}|{display_name}"
             percentile = row.get(pct_key)
             # Format raw value

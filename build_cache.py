@@ -554,6 +554,22 @@ def preload_batch_prices(tickers, chunk=120):
     return len(BATCH_PRICE)
 
 
+# A 12-month return needs about a year of closes. Yahoo's 1y range returns about 250, so a
+# near-full year (MIN_CLOSES_12M or more) is accepted over the span it covers. A shorter
+# history gets no 12-month figure: ANT, listed 2026-11-19, showed a 19-day return as its
+# 12-month momentum (2026-12-21).
+MIN_CLOSES_12M = 240
+
+
+def _momentum_12m(n_closes, ret):
+    """12-month return from `ret(days)`, or None when the history is short of a near-full year."""
+    if n_closes >= 253:
+        return ret(252)
+    if n_closes >= MIN_CLOSES_12M:
+        return ret(n_closes - 2)
+    return None
+
+
 def _price_fields(close):
     """Recompute price-derived fields from a Close series (batch history)."""
     out = {}
@@ -573,7 +589,7 @@ def _price_fields(close):
         out["momentum_1m"] = pr(21)
         out["momentum_3m"] = pr(63)
         out["momentum_6m"] = pr(126)
-        out["momentum_12m"] = pr(252) if len(close) >= 253 else pr(max(len(close) - 2, 1))
+        out["momentum_12m"] = _momentum_12m(len(close), pr)
         out["momentum_vs_sma50"] = round((price - sma50) / sma50, 4) if sma50 and sma50 > 0 else None
         out["momentum_vs_sma200"] = round((price - sma200) / sma200, 4) if sma200 and sma200 > 0 else None
     except Exception:
@@ -680,7 +696,7 @@ def fetch_stock(ticker):
             "momentum_1m": pct_ret(21),
             "momentum_3m": pct_ret(63),
             "momentum_6m": pct_ret(126),
-            "momentum_12m": pct_ret(252) if len(close) >= 253 else pct_ret(max(len(close) - 2, 1)),
+            "momentum_12m": _momentum_12m(len(close), pct_ret),
             "momentum_vs_sma50": round((price - sma50) / sma50, 4) if sma50 and sma50 > 0 else None,
             "momentum_vs_sma200": round((price - sma200) / sma200, 4) if sma200 and sma200 > 0 else None,
             "analyst_mean_target_upside": upside,
@@ -737,7 +753,7 @@ def fetch_etf(ticker):
             "fiveYearReturn": info.get("fiveYearAverageReturn"),
             "momentum_1m": pct_ret(21), "momentum_3m": pct_ret(63),
             "momentum_6m": pct_ret(126),
-            "momentum_12m": pct_ret(252) if len(close) >= 253 else pct_ret(max(len(close) - 2, 1)),
+            "momentum_12m": _momentum_12m(len(close), pct_ret),
             "momentum_vs_sma50": round((price - sma50) / sma50, 4) if sma50 and sma50 > 0 else None,
             "momentum_vs_sma200": round((price - sma200) / sma200, 4) if sma200 and sma200 > 0 else None,
             "forwardPE": None, "trailingPE": None, "pegRatio": None,

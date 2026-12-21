@@ -31,7 +31,8 @@ from config import (DEFAULT_PILLAR_WEIGHTS, WEIGHT_PRESETS, ABSOLUTE_THRESHOLDS,
                     GRADE_SCORES, RATING_MAPS_PER_PRESET, RATING_COLORS, GRADE_COLORS,
                     DEFAULT_PRESET)
 from data_fetcher import get_broad_universe, fetch_universe_data
-from scoring import (score_universe, get_sector_stats, get_pillar_detail)
+from scoring import (score_universe, get_sector_stats, get_pillar_detail, pillar_scores_full,
+                     missing_inputs)
 from fairvalue import compute_fair_value, set_ml_forecasts
 from buy_point import compute_buy_point
 import price_cache
@@ -83,42 +84,11 @@ def apply_sector_overrides(raw):
 
 
 def unrounded_pillars(raw):
-    """Reproduce scoring.score_universe's pillar averages WITHOUT the .round(2)
-    that scoring applies when writing result columns. Uses scoring's own
-    _percentile_to_grade + GRADE_SCORES so the math is identical, giving
-    full-precision pillar scores for exact client-side composite recompute."""
-    from scoring import _percentile_to_grade
-    df = pd.DataFrame.from_dict(raw, orient="index")
-    # MIRROR scoring.score_universe's MIN_SECTOR guard EXACTLY: rank within sector, but for
-    # under-populated sectors (<10 members — e.g. a lone "Unknown"-sector name like MCW, the
-    # only such row) fall back to a universe-wide rank. Without this, a singleton sector makes
-    # rank(pct) a constant 1.0 → deterministic A+ on every higher-is-better metric (and F on
-    # inverted valuation) → an inflated junk composite that floats MCW to row 1. This block
-    # previously omitted the guard, so the DISPLAYED pillars diverged from score_universe's
-    # (guarded) composite — keep them identical here.
-    MIN_SECTOR = 10
-    sec_n = df["sector"].map(df["sector"].value_counts())
-    out = {}
-    for pillar_name, metrics in PILLAR_METRICS.items():
-        metric_scores = []
-        for yf_key, _disp, higher in metrics:
-            if yf_key not in df.columns:
-                continue
-            col = pd.to_numeric(df[yf_key], errors="coerce")
-            if higher:
-                sec_pct = col.groupby(df["sector"]).rank(pct=True, na_option="bottom") * 100
-                uni_pct = col.rank(pct=True, na_option="bottom") * 100
-            else:
-                sec_pct = (1 - col.groupby(df["sector"]).rank(pct=True, na_option="bottom")) * 100
-                uni_pct = (1 - col.rank(pct=True, na_option="bottom")) * 100
-            pct = sec_pct.where(sec_n >= MIN_SECTOR, uni_pct)
-            grades = pct.apply(_percentile_to_grade)
-            metric_scores.append(grades.map(GRADE_SCORES).fillna(1))
-        if metric_scores:
-            out[pillar_name] = pd.concat(metric_scores, axis=1).mean(axis=1)
-        else:
-            out[pillar_name] = pd.Series(1.0, index=df.index)
-    return pd.DataFrame(out)
+    """Full-precision pillar scores (NaN when a pillar is not graded) for exact client-side
+    composite recompute. scoring.pillar_scores_full is the one computation score_universe
+    uses too, so the two cannot drift (they were two hand-kept copies until 2026-12-21)."""
+    from scoring import pillar_scores_full
+    return pillar_scores_full(raw)["scores"]
 
 
 def clean(v):
@@ -271,6 +241,7 @@ def bake_floor(floor):
         log(f"  ma_analysis skipped: {e}")
     sector_stats = get_sector_stats(scored)
     upil = unrounded_pillars(raw)  # full-precision pillar scores for exact custom recompute
+    sourced = pillar_scores_full(raw)["sourced"]   # the inputs the source supplies at all
     # sanity: rounding the reproduction must equal scoring's stored columns
     _bad = 0
     for p in PILLARS:
@@ -288,8 +259,10 @@ def bake_floor(floor):
     for tk, r in scored.iterrows():
         sector = r.get("sector")
         is_etf = sector == "ETF"
+        # A fund gets no stock grade, composite, rating, fair value or buy point (owner's
+        # rule); scoring leaves all of them blank for funds.
         pillars = {p: num(upil.loc[tk, p]) for p in PILLARS}
-        grades = {p: r.get(f"{p}_grade") for p in PILLARS}
+        grades = {p: clean(r.get(f"{p}_grade")) for p in PILLARS}
 
         # ── rich detail FIRST (non-ETF get FV/QBP; all get pillar detail) ──
         # Mirror scoring.py _classify_top25_tier: FV/QBP wrapped in try/except so
@@ -346,11 +319,17 @@ def bake_floor(floor):
         if (row["fv"] is not None and _fv_d is not None and abs(row["fv"] - _fv_d) > 0.011) or \
            (row["qbp"] is not None and _qbp_d is not None and abs(row["qbp"] - _qbp_d) > 0.011):
             n_blend_mismatch += 1
+        if not is_etf:
+            # What is missing, so a page can show it in place of a rating not earned:
+            # inputs missing per pillar, and the pillars with too few inputs to grade.
+            row["missing"] = missing_inputs(r, sourced)
+            row["ungraded"] = [p for p in PILLARS if pillars[p] is None]
         if ma_col:
             row["ma_score"] = num(r.get(ma_col))
-        # authoritative per-preset composite + rating
-        row["byPreset"] = {p: {"c": by_preset[p].get(tk, (None, None))[0],
-                               "r": by_preset[p].get(tk, (None, None))[1]}
+        # authoritative per-preset composite + rating (null for a fund: never a stock rating)
+        row["byPreset"] = {p: ({"c": None, "r": None} if is_etf else
+                               {"c": by_preset[p].get(tk, (None, None))[0],
+                                "r": by_preset[p].get(tk, (None, None))[1]})
                            for p in WEIGHT_PRESETS}
         rows.append(row)
 
