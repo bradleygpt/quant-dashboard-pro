@@ -1,15 +1,15 @@
 {
-  "built_at": "2026-12-21T10:18:19.004256",
+  "built_at": "2026-12-21T22:29:01.019194",
   "n_target": 1324,
   "n_records": 1324,
   "n_price": 1324,
-  "n_fresh": 1306,
-  "n_rescued": 18,
+  "n_fresh": 1319,
+  "n_rescued": 5,
   "n_batch_prices": 1322,
   "prev_n_price": 1324,
-  "backoff_pauses": 2,
+  "backoff_pauses": 0,
   "failure_modes": {
-    "empty_info_no_marketcap": 17,
+    "empty_info_no_marketcap": 4,
     "no_history": 1
   }
 }
