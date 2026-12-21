@@ -131,7 +131,7 @@ def test_missing_inputs_names_what_is_missing():
     scored = score_universe(data)
     miss = missing_inputs(scored.loc["NEW"], full["sourced"])
     assert miss["Momentum"] == [n for _, n, _ in PILLAR_METRICS["Momentum"]]
-    assert miss["Growth"] == ["Earnings Growth (QoQ)"]        # never revenueQuarterlyGrowth
+    assert miss["Growth"] == ["EPS Growth (YoY)"]        # never revenueQuarterlyGrowth
     assert missing_inputs(scored.loc["S05"], full["sourced"]) == {}
 
 
