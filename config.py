@@ -127,9 +127,11 @@ PILLAR_METRICS = {
         # Yahoo's revenueGrowth is the latest quarter's year-over-year change; the
         # quarter-over-quarter figure comes from the quarterly statements (2026-12-21).
         ("revenueGrowth", "Revenue Growth (YoY)", True),
-        ("earningsGrowth", "Earnings Growth (QoQ)", True),
+        # Both earnings inputs are year over year (checked against the quarterly statements,
+        # 2026-12-21): Yahoo's earningsGrowth tracks diluted EPS, earningsQuarterlyGrowth net income.
+        ("earningsGrowth", "EPS Growth (YoY)", True),
         ("revenueQuarterlyGrowth", "Revenue Growth (QoQ)", True),
-        ("earningsQuarterlyGrowth", "Earnings Growth (YoY)", True),
+        ("earningsQuarterlyGrowth", "Net Income Growth (YoY)", True),
     ],
     "Profitability": [
         ("grossMargins", "Gross Margin", True),

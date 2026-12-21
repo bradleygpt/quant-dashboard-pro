@@ -218,3 +218,11 @@ def test_max_drawdown_counts_a_fall_on_the_first_day():
     assert rm.compute_max_drawdown(rets) == pytest.approx(30.0)
     prices = np.array([100.0, 70.0, 77.0, 80.85])
     assert rm.compute_max_drawdown(prices, is_returns=False) == pytest.approx(30.0)
+
+
+def test_every_growth_input_says_what_it_measures():
+    from config import PILLAR_METRICS
+    names = {k: n for k, n, _ in PILLAR_METRICS["Growth"]}
+    assert names == {"revenueGrowth": "Revenue Growth (YoY)", "earningsGrowth": "EPS Growth (YoY)",
+                     "revenueQuarterlyGrowth": "Revenue Growth (QoQ)",
+                     "earningsQuarterlyGrowth": "Net Income Growth (YoY)"}

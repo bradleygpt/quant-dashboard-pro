@@ -22,8 +22,8 @@ FILTERABLE_METRICS = {
     ],
     "Growth": [
         {"key": "revenueGrowth", "name": "Revenue Growth (YoY)", "type": "pct_range", "default_min": -50, "default_max": 100, "step": 5.0},
-        {"key": "earningsGrowth", "name": "Earnings Growth (QoQ)", "type": "pct_range", "default_min": -50, "default_max": 200, "step": 5.0},
-        {"key": "earningsQuarterlyGrowth", "name": "Earnings Growth (YoY)", "type": "pct_range", "default_min": -50, "default_max": 200, "step": 5.0},
+        {"key": "earningsGrowth", "name": "EPS Growth (YoY)", "type": "pct_range", "default_min": -50, "default_max": 200, "step": 5.0},
+        {"key": "earningsQuarterlyGrowth", "name": "Net Income Growth (YoY)", "type": "pct_range", "default_min": -50, "default_max": 200, "step": 5.0},
     ],
     "Profitability": [
         {"key": "grossMargins", "name": "Gross Margin", "type": "pct_range", "default_min": 0, "default_max": 100, "step": 5.0},
