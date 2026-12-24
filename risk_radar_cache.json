@@ -1,56 +1,60 @@
 {
-  "last_updated_utc": "2026-12-23T17:05:34.353932+00:00",
-  "last_updated_human": "2026-12-23 17:05 UTC",
+  "last_updated_utc": "2026-12-24T17:06:22.272157+00:00",
+  "last_updated_human": "2026-12-24 17:06 UTC",
   "as_of_window": "December 2026",
   "risks": [
     {
-      "title": "Persistent Inflation and Monetary Policy Tightening",
+      "title": "Persistent Inflation and Further Monetary Tightening",
       "category": "Inflation",
       "severity": "High",
       "direction": "downside",
       "horizon": "2026",
-      "summary": "Inflation remains elevated, prompting central banks, particularly the Federal Reserve, to continue raising interest rates. This tightening cycle risks slowing economic growth and increasing the cost of borrowing.",
-      "watch_for": "PCE price index and CPI readings, Federal Reserve's FOMC statements and Summary of Economic Projections (SEP).",
+      "summary": "Inflation remains elevated, prompting central banks to continue raising interest rates. This tightening of monetary policy risks slowing economic growth more than anticipated.",
+      "watch_for": "November PCE price index data, FOMC statements and press conferences for forward guidance on interest rate policy.",
       "sources": [
         "Federal Reserve (FOMC statement / SEP / minutes), December 2026",
-        "IMF (World Economic Outlook), December 2026",
+        "IMF (World Economic Outlook), October 2026",
+        "JPMorgan (Mid-Year Outlook 2026), July 2026",
         "Guggenheim Investments (Economic Outlook / macro themes), December 2026",
         "KPMG (Economic Compass), December 2026",
-        "Wells Fargo Investment Institute (outlook), December 2026",
-        "JPMorgan (Mid-Year Outlook 2026), July 2026",
+        "Wells Fargo Investment Institute (outlook), December 2025",
+        "Stanford SIEPR (\"US Economy 2026: What to Watch\"), December 2026",
         "World Bank (Global Economic Prospects), November 2026"
       ]
     },
     {
-      "title": "Geopolitical Tensions and Supply Chain Disruptions",
+      "title": "AI Investment Boom and Potential Disruption",
+      "category": "Growth",
+      "severity": "High",
+      "direction": "two-sided",
+      "horizon": "2026",
+      "summary": "The significant investment in Artificial Intelligence is a key driver of current economic growth, but there are concerns about the sustainability of this boom and potential disruptions if the AI trade falters or leads to market bubbles.",
+      "watch_for": "Corporate earnings reports from AI-focused companies, data center construction and investment trends, and market sentiment towards technology stocks.",
+      "sources": [
+        "JPMorgan (Mid-Year Outlook 2026), July 2026",
+        "Guggenheim Investments (Economic Outlook / macro themes), December 2026",
+        "Wells Fargo Investment Institute (outlook), December 2025",
+        "Stanford SIEPR (\"US Economy 2026: What to Watch\"), December 2026",
+        "KPMG (Economic Compass), December 2026",
+        "World Bank (Global Economic Prospects), November 2026",
+        "Federal Reserve (FOMC statement / SEP / minutes), December 2026"
+      ]
+    },
+    {
+      "title": "Geopolitical Fragmentation and Supply Chain Risks",
       "category": "Geopolitical",
       "severity": "High",
       "direction": "downside",
       "horizon": "2026",
-      "summary": "Ongoing geopolitical conflicts, particularly in the Middle East, continue to disrupt energy supplies and contribute to price volatility, impacting global trade and economic stability.",
-      "watch_for": "Developments in the Middle East conflict, shipping through the Strait of Hormuz, and related energy price movements.",
+      "summary": "Ongoing geopolitical tensions and conflicts, such as the situation in the Middle East, continue to pose risks to global supply chains, energy prices, and overall economic stability.",
+      "watch_for": "Developments in the Middle East conflict, trade policy announcements, and any new disruptions to key shipping routes or commodity supplies.",
       "sources": [
-        "IMF (World Economic Outlook), December 2026",
+        "Federal Reserve (FOMC statement / SEP / minutes), December 2026",
+        "IMF (World Economic Outlook), October 2026",
         "JPMorgan (Mid-Year Outlook 2026), July 2026",
         "World Bank (Global Economic Prospects), November 2026",
-        "Wells Fargo Investment Institute (outlook), December 2026"
-      ]
-    },
-    {
-      "title": "AI Investment Boom and Potential Revaluation",
-      "category": "Markets",
-      "severity": "Medium",
-      "direction": "two-sided",
-      "horizon": "2026",
-      "summary": "The surge in Artificial Intelligence (AI) investment is a significant driver of economic activity, but concerns about the sustainability of this boom and potential overvaluation pose a risk of market correction.",
-      "watch_for": "Valuations of AI-related firms, capital expenditure trends in data centers, and investor sentiment towards AI stocks.",
-      "sources": [
-        "JPMorgan (Mid-Year Outlook 2026), July 2026",
-        "Guggenheim Investments (Economic Outlook / macro themes), December 2026",
         "KPMG (Economic Compass), December 2026",
-        "Wells Fargo Investment Institute (outlook), December 2026",
-        "Stanford SIEPR (\"US Economy 2026: What to Watch\"), December 2026",
-        "World Bank (Global Economic Prospects), November 2026"
+        "Guggenheim Investments (Economic Outlook / macro themes), December 2026"
       ]
     },
     {
@@ -59,48 +63,75 @@
       "severity": "Medium",
       "direction": "downside",
       "horizon": "2026",
-      "summary": "Uncertainty surrounding US fiscal policy, including the national debt and potential tariff changes, creates headwinds for economic growth and can impact consumer affordability and business investment.",
-      "watch_for": "Congressional Budget Office (CBO) reports on the budget and economic outlook, and any changes in US trade policy or tariff levels.",
+      "summary": "The trajectory of the US national debt and the potential for fiscal policy shifts, especially with upcoming elections, present risks to economic stability and could impact interest rates and government spending.",
+      "watch_for": "Congressional Budget Office (CBO) reports, Treasury debt issuance data, and political developments related to fiscal policy.",
       "sources": [
-        "Congressional Budget Office (Budget and Economic Outlook), December 2026",
         "Stanford SIEPR (\"US Economy 2026: What to Watch\"), December 2026",
-        "JPMorgan (Mid-Year Outlook 2026), July 2026"
+        "IMF (World Economic Outlook), October 2026"
       ]
     },
     {
-      "title": "Global Growth Divergence and Emerging Market Vulnerabilities",
-      "category": "Growth",
+      "title": "Labor Market Weakness and Stagflation Risks",
+      "category": "Labor",
       "severity": "Medium",
       "direction": "downside",
       "horizon": "2026",
-      "summary": "While global growth shows resilience, it is unevenly distributed, with emerging markets facing particular vulnerabilities due to higher borrowing costs, commodity price volatility, and fiscal pressures.",
-      "watch_for": "Per capita income growth in emerging market and developing economies, and their ability to manage debt and inflation.",
-      "sources": [
-        "IMF (World Economic Outlook), December 2026",
-        "World Bank (Global Economic Prospects), November 2026"
-      ]
-    },
-    {
-      "title": "Labor Market Dynamics and Affordability Challenges",
-      "category": "Labor",
-      "severity": "Low",
-      "direction": "two-sided",
-      "horizon": "2026",
-      "summary": "The labor market remains relatively stable, but concerns about affordability, particularly for essential goods and services, persist and could influence consumer spending and broader economic sentiment.",
-      "watch_for": "Unemployment rate, job growth figures, and consumer price indices for necessities like food, energy, and housing.",
+      "summary": "While job gains have kept pace, there are concerns about a weakening labor market, particularly in the US. This, combined with persistent inflation, raises the risk of stagflation, a scenario of high inflation and high unemployment.",
+      "watch_for": "Monthly employment reports (nonfarm payrolls, unemployment rate, wage growth), and Fed commentary on labor market conditions.",
       "sources": [
         "Federal Reserve (FOMC statement / SEP / minutes), December 2026",
         "Stanford SIEPR (\"US Economy 2026: What to Watch\"), December 2026",
         "KPMG (Economic Compass), December 2026"
       ]
+    },
+    {
+      "title": "Global Growth Slowdown and Uneven Recovery",
+      "category": "Growth",
+      "severity": "Medium",
+      "direction": "downside",
+      "horizon": "2026",
+      "summary": "Global economic growth is projected to slow, with emerging markets facing particular challenges. The recovery is expected to be uneven, with some regions and countries experiencing greater strain than others.",
+      "watch_for": "World Bank and IMF global growth forecasts, regional economic data, and indicators of per capita income growth in developing economies.",
+      "sources": [
+        "World Bank (Global Economic Prospects), November 2026",
+        "IMF (World Economic Outlook), October 2026"
+      ]
+    },
+    {
+      "title": "Financial Market Volatility and Credit Spreads",
+      "category": "Markets",
+      "severity": "Medium",
+      "direction": "two-sided",
+      "horizon": "near-term",
+      "summary": "Markets are experiencing volatility, with concerns about potential widening of credit spreads due to increased credit supply and tightening financial conditions. This could impact borrowing costs and investment returns.",
+      "watch_for": "Credit spread movements, corporate bond issuance data, and central bank statements on financial stability.",
+      "sources": [
+        "Guggenheim Investments (Economic Outlook / macro themes), December 2026",
+        "JPMorgan (Mid-Year Outlook 2026), July 2026",
+        "Wells Fargo Investment Institute (outlook), December 2025"
+      ]
+    },
+    {
+      "title": "Consumer Spending Pressures and Affordability",
+      "category": "Growth",
+      "severity": "Low",
+      "direction": "downside",
+      "horizon": "2026",
+      "summary": "Consumers are facing pressure from inflation and potentially slowing wage growth, impacting their ability to spend. Affordability remains a key concern, particularly for essential goods and services.",
+      "watch_for": "Consumer confidence surveys, retail sales data, and inflation figures for essential goods.",
+      "sources": [
+        "Stanford SIEPR (\"US Economy 2026: What to Watch\"), December 2026",
+        "KPMG (Economic Compass), December 2026",
+        "World Bank (Global Economic Prospects), November 2026"
+      ]
     }
   ],
-  "consensus_note": "There is a strong consensus across institutions regarding the persistence of elevated inflation and the necessity of continued monetary policy tightening by central banks, particularly the Federal Reserve. Geopolitical risks and the AI investment boom are also widely recognized as significant factors shaping the economic landscape. Disagreements appear to lie in the precise timing and magnitude of potential economic slowdowns and market corrections.",
+  "consensus_note": "The dominant narrative across institutions is one of persistent inflation necessitating continued monetary tightening, with significant upside risks from AI investment and downside risks from geopolitical tensions. While most sources agree on the need for caution, there is some divergence on the precise path of inflation and the extent of future rate hikes, with some anticipating a more hawkish stance from the Fed than others.",
   "themes": [
     "Inflation and Monetary Policy",
-    "Geopolitical Risks",
     "Artificial Intelligence (AI) Impact",
-    "Global Growth Divergence",
+    "Geopolitical Risks and Supply Chains",
+    "Global Economic Divergence",
     "Fiscal Sustainability"
   ],
   "status": "fresh"
