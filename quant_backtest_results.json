@@ -1,5 +1,5 @@
 {
-  "last_run_utc": "2026-12-20T16:43:26.568785+00:00",
+  "last_run_utc": "2026-12-27T18:22:17.029267+00:00",
   "strategy_label": "TOP-25 equal-weight \u00b7 quarterly rebalance \u00b7 2011+ (EDGAR point-in-time era)",
   "source": "build_quant_backtest.py (per-preset rebuild 2026-07-02)",
   "parameters": {
@@ -19,22 +19,22 @@
     "realistic_strategy": {
       "n_periods": 62,
       "win_rate_pct": 80.64516129032258,
-      "avg_return_pct": 4.467581958088176,
-      "avg_win_pct": 8.04492936906557,
-      "avg_loss_pct": -10.438032254317637,
+      "avg_return_pct": 4.4512418249089425,
+      "avg_win_pct": 8.020862708827863,
+      "avg_loss_pct": -10.422178524753232,
       "best_period_pct": 30.00198314828991,
       "worst_period_pct": -36.19684701664624,
-      "total_compounded_pct": 977.9992209989281
+      "total_compounded_pct": 967.9001530535872
     },
     "theoretical_max_strategy": {
       "n_periods": 62,
       "win_rate_pct": 100.0,
-      "avg_return_pct": 15.745522540132589,
-      "avg_win_pct": 15.745522540132589,
+      "avg_return_pct": 15.728606403259034,
+      "avg_win_pct": 15.728606403259034,
       "avg_loss_pct": 0,
       "best_period_pct": 42.36593345710005,
       "worst_period_pct": 3.5102197013155494,
-      "total_compounded_pct": 767125.1899061998
+      "total_compounded_pct": 760051.9291160875
     },
     "spy_benchmark": {
       "n_periods": 62,
@@ -46,7 +46,7 @@
       "worst_period_pct": -24.231231693867926,
       "total_compounded_pct": 428.8638272062652
     },
-    "avg_data_quality_across_run": 85.93299416648208
+    "avg_data_quality_across_run": 85.9847790424837
   },
   "presets": {
     "equal": {
@@ -58,12 +58,12 @@
         "momentum": 0.25
       },
       "headline": {
-        "cagr_pct": 16.58,
+        "cagr_pct": 16.51,
         "sharpe": 0.86,
         "max_dd_pct": -36.37,
         "win_rate_pct": 80.6,
         "n_periods": 62,
-        "total_compounded_pct": 978.0
+        "total_compounded_pct": 967.9
       },
       "checkpoint_returns_pct": [
         12.9371,
@@ -82,8 +82,8 @@
         3.7044,
         4.0305,
         0.9467,
-        6.3747,
-        -2.5884,
+        5.8834,
+        -2.3982,
         -11.1384,
         2.4947,
         0.3538,
@@ -96,7 +96,7 @@
         9.1884,
         1.327,
         0.8842,
-        6.0885,
+        5.3764,
         -16.848,
         14.3067,
         1.8968,
@@ -141,12 +141,12 @@
         "momentum": 0.8
       },
       "headline": {
-        "cagr_pct": 27.84,
-        "sharpe": 1.05,
+        "cagr_pct": 27.74,
+        "sharpe": 1.04,
         "max_dd_pct": -28.98,
         "win_rate_pct": 75.8,
         "n_periods": 62,
-        "total_compounded_pct": 4400.0
+        "total_compounded_pct": 4349.2
       },
       "checkpoint_returns_pct": [
         11.5889,
@@ -179,8 +179,8 @@
         6.8571,
         -4.3061,
         17.6201,
-        31.9645,
-        -24.9483,
+        32.0403,
+        -25.8379,
         25.6998,
         13.4863,
         -7.6966,
@@ -224,12 +224,12 @@
         "momentum": 0.2
       },
       "headline": {
-        "cagr_pct": 16.44,
+        "cagr_pct": 16.58,
         "sharpe": 0.9,
         "max_dd_pct": -37.32,
         "win_rate_pct": 79.0,
         "n_periods": 62,
-        "total_compounded_pct": 958.5
+        "total_compounded_pct": 978.4
       },
       "checkpoint_returns_pct": [
         11.6555,
@@ -237,30 +237,30 @@
         -9.9504,
         10.5203,
         13.932,
-        -4.6306,
+        -5.4056,
         7.7727,
         2.8328,
         10.0304,
         3.9358,
-        10.0436,
-        8.4618,
+        10.5731,
+        8.8321,
         9.5645,
         4.9499,
         -0.1002,
-        7.2336,
-        4.1648,
-        1.247,
-        -9.0055,
+        6.6667,
+        4.1572,
+        1.7319,
+        -7.6534,
         2.8154,
         -1.5877,
         -0.7954,
         2.0942,
         5.5495,
         9.3734,
-        7.0225,
-        8.4971,
-        10.7691,
-        0.8745,
+        6.8285,
+        9.0553,
+        10.1117,
+        1.5881,
         0.2786,
         4.7672,
         -15.2416,
@@ -302,7 +302,7 @@
   "monthly_results": [
     {
       "date": "2011-01-01",
-      "n_candidates_screened": 949,
+      "n_candidates_screened": 918,
       "n_qualified": 532,
       "avg_data_quality": 70.82706766917293,
       "spy_return_pct": 4.801252025347484,
@@ -733,7 +733,7 @@
     },
     {
       "date": "2011-04-01",
-      "n_candidates_screened": 957,
+      "n_candidates_screened": 925,
       "n_qualified": 552,
       "avg_data_quality": 73.68659420289855,
       "spy_return_pct": -0.8862130904028572,
@@ -1164,7 +1164,7 @@
     },
     {
       "date": "2011-07-01",
-      "n_candidates_screened": 958,
+      "n_candidates_screened": 926,
       "n_qualified": 567,
       "avg_data_quality": 73.32451499118166,
       "spy_return_pct": -13.34378387210236,
@@ -1595,7 +1595,7 @@
     },
     {
       "date": "2011-10-01",
-      "n_candidates_screened": 959,
+      "n_candidates_screened": 927,
       "n_qualified": 675,
       "avg_data_quality": 67.74074074074075,
       "spy_return_pct": 14.163558311289428,
@@ -2026,9 +2026,9 @@
     },
     {
       "date": "2012-01-01",
-      "n_candidates_screened": 963,
-      "n_qualified": 809,
-      "avg_data_quality": 74.36959208899876,
+      "n_candidates_screened": 931,
+      "n_qualified": 808,
+      "avg_data_quality": 74.375,
       "spy_return_pct": 11.247055951286764,
       "top_picks": [
         {
@@ -2457,9 +2457,9 @@
     },
     {
       "date": "2012-04-01",
-      "n_candidates_screened": 970,
-      "n_qualified": 821,
-      "avg_data_quality": 76.57734470158343,
+      "n_candidates_screened": 938,
+      "n_qualified": 820,
+      "avg_data_quality": 76.58536585365853,
       "spy_return_pct": -4.046806530297153,
       "top_picks": [
         {
@@ -2879,8 +2879,8 @@
           "n_simulated": 25
         },
         "v_heavy": {
-          "realistic": -4.630605811312927,
-          "max": 6.635313467024031,
+          "realistic": -5.405613746536123,
+          "max": 6.532340761595707,
           "n_picks": 25,
           "n_simulated": 25
         }
@@ -2888,9 +2888,9 @@
     },
     {
       "date": "2012-07-01",
-      "n_candidates_screened": 977,
-      "n_qualified": 826,
-      "avg_data_quality": 77.02179176755448,
+      "n_candidates_screened": 945,
+      "n_qualified": 825,
+      "avg_data_quality": 77.03030303030303,
       "spy_return_pct": 5.464806251599121,
       "top_picks": [
         {
@@ -3319,9 +3319,9 @@
     },
     {
       "date": "2012-10-01",
-      "n_candidates_screened": 981,
-      "n_qualified": 836,
-      "avg_data_quality": 77.58373205741627,
+      "n_candidates_screened": 949,
+      "n_qualified": 835,
+      "avg_data_quality": 77.59281437125749,
       "spy_return_pct": 1.1846147438690537,
       "top_picks": [
         {
@@ -3750,9 +3750,9 @@
     },
     {
       "date": "2013-01-01",
-      "n_candidates_screened": 985,
-      "n_qualified": 839,
-      "avg_data_quality": 80.60190703218117,
+      "n_candidates_screened": 953,
+      "n_qualified": 838,
+      "avg_data_quality": 80.59665871121719,
       "spy_return_pct": 6.278240669740294,
       "top_picks": [
         {
@@ -4181,9 +4181,9 @@
     },
     {
       "date": "2013-04-01",
-      "n_candidates_screened": 993,
-      "n_qualified": 846,
-      "avg_data_quality": 81.82033096926713,
+      "n_candidates_screened": 960,
+      "n_qualified": 845,
+      "avg_data_quality": 81.81656804733728,
       "spy_return_pct": 3.22332501180955,
       "top_picks": [
         {
@@ -4612,9 +4612,9 @@
     },
     {
       "date": "2013-07-01",
-      "n_candidates_screened": 1004,
-      "n_qualified": 852,
-      "avg_data_quality": 81.77816901408451,
+      "n_candidates_screened": 971,
+      "n_qualified": 851,
+      "avg_data_quality": 81.7743830787309,
       "spy_return_pct": 4.678980554784074,
       "top_picks": [
         {
@@ -5034,8 +5034,8 @@
           "n_simulated": 25
         },
         "v_heavy": {
-          "realistic": 10.043579360567023,
-          "max": 16.708216614079035,
+          "realistic": 10.573145525592128,
+          "max": 16.9413493223753,
           "n_picks": 25,
           "n_simulated": 25
         }
@@ -5043,9 +5043,9 @@
     },
     {
       "date": "2013-10-01",
-      "n_candidates_screened": 1009,
-      "n_qualified": 858,
-      "avg_data_quality": 82.33682983682984,
+      "n_candidates_screened": 976,
+      "n_qualified": 857,
+      "avg_data_quality": 82.33372228704783,
       "spy_return_pct": 8.55085112759516,
       "top_picks": [
         {
@@ -5465,8 +5465,8 @@
           "n_simulated": 25
         },
         "v_heavy": {
-          "realistic": 8.461822417249705,
-          "max": 14.431219317681164,
+          "realistic": 8.832120887762562,
+          "max": 14.710180511423314,
           "n_picks": 25,
           "n_simulated": 25
         }
@@ -5474,9 +5474,9 @@
     },
     {
       "date": "2014-01-01",
-      "n_candidates_screened": 1022,
-      "n_qualified": 864,
-      "avg_data_quality": 82.60995370370371,
+      "n_candidates_screened": 989,
+      "n_qualified": 863,
+      "avg_data_quality": 82.6071842410197,
       "spy_return_pct": 3.2582586778524414,
       "top_picks": [
         {
@@ -5905,9 +5905,9 @@
     },
     {
       "date": "2014-04-01",
-      "n_candidates_screened": 1030,
-      "n_qualified": 876,
-      "avg_data_quality": 83.0079908675799,
+      "n_candidates_screened": 997,
+      "n_qualified": 875,
+      "avg_data_quality": 83.00571428571429,
       "spy_return_pct": 3.9681281384877156,
       "top_picks": [
         {
@@ -6336,9 +6336,9 @@
     },
     {
       "date": "2014-07-01",
-      "n_candidates_screened": 1044,
-      "n_qualified": 881,
-      "avg_data_quality": 83.11010215664018,
+      "n_candidates_screened": 1011,
+      "n_qualified": 880,
+      "avg_data_quality": 83.10795454545455,
       "spy_return_pct": 0.2588410445087643,
       "top_picks": [
         {
@@ -6767,9 +6767,9 @@
     },
     {
       "date": "2014-10-01",
-      "n_candidates_screened": 1051,
-      "n_qualified": 896,
-      "avg_data_quality": 83.1640625,
+      "n_candidates_screened": 1018,
+      "n_qualified": 895,
+      "avg_data_quality": 83.16201117318435,
       "spy_return_pct": 6.81759690449545,
       "top_picks": [
         {
@@ -7189,8 +7189,8 @@
           "n_simulated": 25
         },
         "v_heavy": {
-          "realistic": 7.233553802119056,
-          "max": 12.860998755926595,
+          "realistic": 6.666684908173613,
+          "max": 12.499407472521403,
           "n_picks": 25,
           "n_simulated": 25
         }
@@ -7198,9 +7198,9 @@
     },
     {
       "date": "2015-01-01",
-      "n_candidates_screened": 1061,
-      "n_qualified": 907,
-      "avg_data_quality": 83.0981256890849,
+      "n_candidates_screened": 1025,
+      "n_qualified": 906,
+      "avg_data_quality": 83.09602649006622,
       "spy_return_pct": 0.4916564287762218,
       "top_picks": [
         {
@@ -7540,22 +7540,6 @@
           }
         },
         {
-          "ticker": "IRDM",
-          "composite_score": 76.25,
-          "data_quality": 85,
-          "weight": 0.04,
-          "entry_price": 9.75,
-          "realistic_return_pct": 4.615382659129608,
-          "max_return_pct": 4.615382659129608,
-          "pillar_scores": {
-            "momentum": 90,
-            "valuation": 80,
-            "growth": 55,
-            "profitability": 80,
-            "financial_health": 50
-          }
-        },
-        {
           "ticker": "SPG",
           "composite_score": 76.25,
           "data_quality": 90,
@@ -7602,14 +7586,30 @@
             "profitability": 80,
             "financial_health": 60
           }
+        },
+        {
+          "ticker": "ED",
+          "composite_score": 75.0,
+          "data_quality": 90,
+          "weight": 0.04,
+          "entry_price": 66.01000213623047,
+          "realistic_return_pct": -7.665507058836719,
+          "max_return_pct": 8.165428291495335,
+          "pillar_scores": {
+            "momentum": 75,
+            "valuation": 90,
+            "growth": 55,
+            "profitability": 80,
+            "financial_health": 60
+          }
         }
       ],
-      "portfolio_return_realistic": 6.37465604013045,
-      "portfolio_return_max": 12.609823802153112,
+      "portfolio_return_realistic": 5.883420451411797,
+      "portfolio_return_max": 12.75182562744774,
       "preset_returns": {
         "equal": {
-          "realistic": 6.37465604013045,
-          "max": 12.609823802153112,
+          "realistic": 5.883420451411797,
+          "max": 12.75182562744774,
           "n_picks": 25,
           "n_simulated": 25
         },
@@ -7620,8 +7620,8 @@
           "n_simulated": 25
         },
         "v_heavy": {
-          "realistic": 4.164846752241531,
-          "max": 10.347164497174154,
+          "realistic": 4.1571887161687275,
+          "max": 10.710819841186105,
           "n_picks": 25,
           "n_simulated": 25
         }
@@ -7629,9 +7629,9 @@
     },
     {
       "date": "2015-04-01",
-      "n_candidates_screened": 1070,
-      "n_qualified": 911,
-      "avg_data_quality": 83.4742041712404,
+      "n_candidates_screened": 1033,
+      "n_qualified": 910,
+      "avg_data_quality": 83.47252747252747,
       "spy_return_pct": 0.07292618254689741,
       "top_picks": [
         {
@@ -7971,22 +7971,6 @@
           }
         },
         {
-          "ticker": "IRDM",
-          "composite_score": 76.25,
-          "data_quality": 85,
-          "weight": 0.04,
-          "entry_price": 9.710000038146973,
-          "realistic_return_pct": -6.385168724236184,
-          "max_return_pct": 14.418121658395433,
-          "pillar_scores": {
-            "momentum": 75,
-            "valuation": 80,
-            "growth": 55,
-            "profitability": 95,
-            "financial_health": 50
-          }
-        },
-        {
           "ticker": "TREX",
           "composite_score": 76.25,
           "data_quality": 100,
@@ -8033,14 +8017,30 @@
             "profitability": 95,
             "financial_health": 50
           }
+        },
+        {
+          "ticker": "APH",
+          "composite_score": 75.0,
+          "data_quality": 100,
+          "weight": 0.04,
+          "entry_price": 14.732500076293945,
+          "realistic_return_pct": -1.6290498549146284,
+          "max_return_pct": 1.0351274515401396,
+          "pillar_scores": {
+            "momentum": 75,
+            "valuation": 90,
+            "growth": 70,
+            "profitability": 65,
+            "financial_health": 60
+          }
         }
       ],
-      "portfolio_return_realistic": -2.588398075043145,
-      "portfolio_return_max": 11.04108901910041,
+      "portfolio_return_realistic": -2.3981533202702825,
+      "portfolio_return_max": 10.505769250826198,
       "preset_returns": {
         "equal": {
-          "realistic": -2.588398075043145,
-          "max": 11.04108901910041,
+          "realistic": -2.3981533202702825,
+          "max": 10.505769250826198,
           "n_picks": 25,
           "n_simulated": 25
         },
@@ -8051,8 +8051,8 @@
           "n_simulated": 25
         },
         "v_heavy": {
-          "realistic": 1.2470181438665486,
-          "max": 11.867301863631601,
+          "realistic": 1.73191038293728,
+          "max": 11.666312139971906,
           "n_picks": 25,
           "n_simulated": 25
         }
@@ -8060,9 +8060,9 @@
     },
     {
       "date": "2015-07-01",
-      "n_candidates_screened": 1084,
-      "n_qualified": 922,
-      "avg_data_quality": 83.44360086767895,
+      "n_candidates_screened": 1046,
+      "n_qualified": 921,
+      "avg_data_quality": 83.44191096634093,
       "spy_return_pct": -9.33976138930723,
       "top_picks": [
         {
@@ -8482,8 +8482,8 @@
           "n_simulated": 25
         },
         "v_heavy": {
-          "realistic": -9.005474740392295,
-          "max": 8.751993500436166,
+          "realistic": -7.653409895857963,
+          "max": 9.00235259597502,
           "n_picks": 25,
           "n_simulated": 25
         }
@@ -8491,9 +8491,9 @@
     },
     {
       "date": "2015-10-01",
-      "n_candidates_screened": 1093,
-      "n_qualified": 926,
-      "avg_data_quality": 83.88768898488121,
+      "n_candidates_screened": 1055,
+      "n_qualified": 925,
+      "avg_data_quality": 83.88648648648649,
       "spy_return_pct": 7.182630220295833,
       "top_picks": [
         {
@@ -8922,9 +8922,9 @@
     },
     {
       "date": "2016-01-01",
-      "n_candidates_screened": 1099,
-      "n_qualified": 942,
-      "avg_data_quality": 83.8004246284501,
+      "n_candidates_screened": 1060,
+      "n_qualified": 941,
+      "avg_data_quality": 83.7991498405951,
       "spy_return_pct": 2.6017289903398706,
       "top_picks": [
         {
@@ -9353,9 +9353,9 @@
     },
     {
       "date": "2016-04-01",
-      "n_candidates_screened": 1100,
-      "n_qualified": 948,
-      "avg_data_quality": 84.11919831223629,
+      "n_candidates_screened": 1061,
+      "n_qualified": 947,
+      "avg_data_quality": 84.1182682154171,
       "spy_return_pct": -0.12564977244183914,
       "top_picks": [
         {
@@ -9784,9 +9784,9 @@
     },
     {
       "date": "2016-07-01",
-      "n_candidates_screened": 1103,
-      "n_qualified": 949,
-      "avg_data_quality": 84.40463645943098,
+      "n_candidates_screened": 1064,
+      "n_qualified": 948,
+      "avg_data_quality": 84.40400843881856,
       "spy_return_pct": 2.2675278907944043,
       "top_picks": [
         {
@@ -10215,9 +10215,9 @@
     },
     {
       "date": "2016-10-01",
-      "n_candidates_screened": 1113,
-      "n_qualified": 953,
-      "avg_data_quality": 84.53305351521512,
+      "n_candidates_screened": 1074,
+      "n_qualified": 952,
+      "avg_data_quality": 84.53256302521008,
       "spy_return_pct": 3.591621115878687,
       "top_picks": [
         {
@@ -10646,9 +10646,9 @@
     },
     {
       "date": "2017-01-01",
-      "n_candidates_screened": 1124,
-      "n_qualified": 959,
-      "avg_data_quality": 84.68717413972888,
+      "n_candidates_screened": 1085,
+      "n_qualified": 958,
+      "avg_data_quality": 84.68684759916492,
       "spy_return_pct": 4.479664398781438,
       "top_picks": [
         {
@@ -11077,9 +11077,9 @@
     },
     {
       "date": "2017-04-01",
-      "n_candidates_screened": 1130,
-      "n_qualified": 972,
-      "avg_data_quality": 84.71707818930041,
+      "n_candidates_screened": 1091,
+      "n_qualified": 971,
+      "avg_data_quality": 84.70133882595263,
       "spy_return_pct": 2.749331224391861,
       "top_picks": [
         {
@@ -11499,8 +11499,8 @@
           "n_simulated": 25
         },
         "v_heavy": {
-          "realistic": 7.022473105337789,
-          "max": 13.11025792607927,
+          "realistic": 6.828479664689066,
+          "max": 13.08170582578023,
           "n_picks": 25,
           "n_simulated": 25
         }
@@ -11508,9 +11508,9 @@
     },
     {
       "date": "2017-07-01",
-      "n_candidates_screened": 1138,
-      "n_qualified": 980,
-      "avg_data_quality": 84.74489795918367,
+      "n_candidates_screened": 1099,
+      "n_qualified": 979,
+      "avg_data_quality": 84.72931562819203,
       "spy_return_pct": 3.724036482244751,
       "top_picks": [
         {
@@ -11930,8 +11930,8 @@
           "n_simulated": 25
         },
         "v_heavy": {
-          "realistic": 8.497053515004056,
-          "max": 12.273108080499878,
+          "realistic": 9.05525570261107,
+          "max": 12.49970628057755,
           "n_picks": 25,
           "n_simulated": 25
         }
@@ -11939,9 +11939,9 @@
     },
     {
       "date": "2017-10-01",
-      "n_candidates_screened": 1141,
-      "n_qualified": 986,
-      "avg_data_quality": 84.96450304259635,
+      "n_candidates_screened": 1102,
+      "n_qualified": 985,
+      "avg_data_quality": 84.94923857868021,
       "spy_return_pct": 5.762514903806497,
       "top_picks": [
         {
@@ -12361,8 +12361,8 @@
           "n_simulated": 25
         },
         "v_heavy": {
-          "realistic": 10.769083553048171,
-          "max": 17.34195072870271,
+          "realistic": 10.111676564674475,
+          "max": 16.46503453514083,
           "n_picks": 25,
           "n_simulated": 25
         }
@@ -12370,9 +12370,9 @@
     },
     {
       "date": "2018-01-01",
-      "n_candidates_screened": 1152,
-      "n_qualified": 992,
-      "avg_data_quality": 84.99495967741936,
+      "n_candidates_screened": 1111,
+      "n_qualified": 991,
+      "avg_data_quality": 84.97981836528758,
       "spy_return_pct": -2.976522799051442,
       "top_picks": [
         {
@@ -12792,8 +12792,8 @@
           "n_simulated": 25
         },
         "v_heavy": {
-          "realistic": 0.8744556693130383,
-          "max": 13.522538163513975,
+          "realistic": 1.5881134997323232,
+          "max": 13.676873775108165,
           "n_picks": 25,
           "n_simulated": 25
         }
@@ -12801,9 +12801,9 @@
     },
     {
       "date": "2018-04-01",
-      "n_candidates_screened": 1161,
-      "n_qualified": 1001,
-      "avg_data_quality": 85.06993006993007,
+      "n_candidates_screened": 1119,
+      "n_qualified": 1000,
+      "avg_data_quality": 85.055,
       "spy_return_pct": 5.212262929315306,
       "top_picks": [
         {
@@ -13232,9 +13232,9 @@
     },
     {
       "date": "2018-07-01",
-      "n_candidates_screened": 1172,
-      "n_qualified": 1009,
-      "avg_data_quality": 85.04459861248762,
+      "n_candidates_screened": 1130,
+      "n_qualified": 1008,
+      "avg_data_quality": 85.0297619047619,
       "spy_return_pct": 6.937400458089235,
       "top_picks": [
         {
@@ -13510,22 +13510,6 @@
           }
         },
         {
-          "ticker": "IRDM",
-          "composite_score": 76.61016974836818,
-          "data_quality": 100,
-          "weight": 0.04,
-          "entry_price": 16.100000381469727,
-          "realistic_return_pct": 39.75154948378973,
-          "max_return_pct": 39.75154948378973,
-          "pillar_scores": {
-            "momentum": 86.44067899347274,
-            "valuation": 90,
-            "growth": 95,
-            "profitability": 35,
-            "financial_health": 40
-          }
-        },
-        {
           "ticker": "EOG",
           "composite_score": 76.32726255269026,
           "data_quality": 90,
@@ -13636,20 +13620,36 @@
             "profitability": 65,
             "financial_health": 10
           }
+        },
+        {
+          "ticker": "AAPL",
+          "composite_score": 74.84592053473477,
+          "data_quality": 100,
+          "weight": 0.04,
+          "entry_price": 46.27750015258789,
+          "realistic_return_pct": 21.949113904621974,
+          "max_return_pct": 23.36448590427016,
+          "pillar_scores": {
+            "momentum": 59.38368213893909,
+            "valuation": 90,
+            "growth": 70,
+            "profitability": 80,
+            "financial_health": 60
+          }
         }
       ],
-      "portfolio_return_realistic": 6.088481490038836,
-      "portfolio_return_max": 15.533664400630919,
+      "portfolio_return_realistic": 5.3763840668721254,
+      "portfolio_return_max": 14.878181857450135,
       "preset_returns": {
         "equal": {
-          "realistic": 6.088481490038836,
-          "max": 15.533664400630919,
+          "realistic": 5.3763840668721254,
+          "max": 14.878181857450135,
           "n_picks": 25,
           "n_simulated": 25
         },
         "m_heavy": {
-          "realistic": 31.96449864626857,
-          "max": 40.07215476144263,
+          "realistic": 32.040322791404954,
+          "max": 40.14797890657902,
           "n_picks": 25,
           "n_simulated": 25
         },
@@ -13663,9 +13663,9 @@
     },
     {
       "date": "2018-10-01",
-      "n_candidates_screened": 1179,
-      "n_qualified": 1019,
-      "avg_data_quality": 86.08439646712463,
+      "n_candidates_screened": 1137,
+      "n_qualified": 1018,
+      "avg_data_quality": 86.07072691552062,
       "spy_return_pct": -14.331748960631352,
       "top_picks": [
         {
@@ -14079,8 +14079,8 @@
           "n_simulated": 25
         },
         "m_heavy": {
-          "realistic": -24.948348374772948,
-          "max": 1.4912221203719747,
+          "realistic": -25.837930970850604,
+          "max": 1.2629639329883773,
           "n_picks": 25,
           "n_simulated": 25
         },
@@ -14094,9 +14094,9 @@
     },
     {
       "date": "2019-01-01",
-      "n_candidates_screened": 1187,
-      "n_qualified": 1026,
-      "avg_data_quality": 87.30019493177387,
+      "n_candidates_screened": 1144,
+      "n_qualified": 1025,
+      "avg_data_quality": 87.28780487804877,
       "spy_return_pct": 14.30570373039528,
       "top_picks": [
         {
@@ -14525,9 +14525,9 @@
     },
     {
       "date": "2019-04-01",
-      "n_candidates_screened": 1191,
-      "n_qualified": 1035,
-      "avg_data_quality": 88.26570048309179,
+      "n_candidates_screened": 1148,
+      "n_qualified": 1034,
+      "avg_data_quality": 88.25435203094777,
       "spy_return_pct": 2.5084888796024205,
       "top_picks": [
         {
@@ -14956,9 +14956,9 @@
     },
     {
       "date": "2019-07-01",
-      "n_candidates_screened": 1202,
-      "n_qualified": 1042,
-      "avg_data_quality": 88.36852207293666,
+      "n_candidates_screened": 1159,
+      "n_qualified": 1041,
+      "avg_data_quality": 88.35734870317003,
       "spy_return_pct": -0.0879421505798763,
       "top_picks": [
         {
@@ -15387,9 +15387,9 @@
     },
     {
       "date": "2019-10-01",
-      "n_candidates_screened": 1205,
-      "n_qualified": 1050,
-      "avg_data_quality": 88.92380952380952,
+      "n_candidates_screened": 1162,
+      "n_qualified": 1049,
+      "avg_data_quality": 88.91325071496664,
       "spy_return_pct": 9.493928954109986,
       "top_picks": [
         {
@@ -15818,9 +15818,9 @@
     },
     {
       "date": "2020-01-01",
-      "n_candidates_screened": 1209,
-      "n_qualified": 1060,
-      "avg_data_quality": 89.39150943396227,
+      "n_candidates_screened": 1166,
+      "n_qualified": 1059,
+      "avg_data_quality": 89.38149197355996,
       "spy_return_pct": -24.231231693867926,
       "top_picks": [
         {
@@ -16249,9 +16249,9 @@
     },
     {
       "date": "2020-04-01",
-      "n_candidates_screened": 1213,
-      "n_qualified": 1065,
-      "avg_data_quality": 90.0093896713615,
+      "n_candidates_screened": 1170,
+      "n_qualified": 1064,
+      "avg_data_quality": 90.0,
       "spy_return_pct": 25.273204549109124,
       "top_picks": [
         {
@@ -16680,9 +16680,9 @@
     },
     {
       "date": "2020-07-01",
-      "n_candidates_screened": 1216,
-      "n_qualified": 1067,
-      "avg_data_quality": 90.11246485473289,
+      "n_candidates_screened": 1173,
+      "n_qualified": 1066,
+      "avg_data_quality": 90.10318949343339,
       "spy_return_pct": 7.036586009460921,
       "top_picks": [
         {
@@ -17111,9 +17111,9 @@
     },
     {
       "date": "2020-10-01",
-      "n_candidates_screened": 1228,
-      "n_qualified": 1072,
-      "avg_data_quality": 90.38712686567165,
+      "n_candidates_screened": 1185,
+      "n_qualified": 1071,
+      "avg_data_quality": 90.3781512605042,
       "spy_return_pct": 10.369683362025809,
       "top_picks": [
         {
@@ -17542,9 +17542,9 @@
     },
     {
       "date": "2021-01-01",
-      "n_candidates_screened": 1239,
-      "n_qualified": 1078,
-      "avg_data_quality": 90.49165120593692,
+      "n_candidates_screened": 1196,
+      "n_qualified": 1077,
+      "avg_data_quality": 90.4828226555246,
       "spy_return_pct": 10.187362980595575,
       "top_picks": [
         {
@@ -17973,9 +17973,9 @@
     },
     {
       "date": "2021-04-01",
-      "n_candidates_screened": 1247,
-      "n_qualified": 1090,
-      "avg_data_quality": 90.53669724770643,
+      "n_candidates_screened": 1203,
+      "n_qualified": 1089,
+      "avg_data_quality": 90.52800734618917,
       "spy_return_pct": 6.852053920458821,
       "top_picks": [
         {
@@ -18404,9 +18404,9 @@
     },
     {
       "date": "2021-07-01",
-      "n_candidates_screened": 1261,
-      "n_qualified": 1098,
-      "avg_data_quality": 90.44626593806922,
+      "n_candidates_screened": 1214,
+      "n_qualified": 1097,
+      "avg_data_quality": 90.43755697356427,
       "spy_return_pct": 0.9339543246648369,
       "top_picks": [
         {
@@ -18835,9 +18835,9 @@
     },
     {
       "date": "2021-10-01",
-      "n_candidates_screened": 1271,
-      "n_qualified": 1109,
-      "avg_data_quality": 90.41929666366096,
+      "n_candidates_screened": 1223,
+      "n_qualified": 1108,
+      "avg_data_quality": 90.41064981949458,
       "spy_return_pct": 9.653651061734003,
       "top_picks": [
         {
@@ -19266,9 +19266,9 @@
     },
     {
       "date": "2022-01-01",
-      "n_candidates_screened": 1280,
-      "n_qualified": 1122,
-      "avg_data_quality": 90.3921568627451,
+      "n_candidates_screened": 1232,
+      "n_qualified": 1120,
+      "avg_data_quality": 90.39732142857143,
       "spy_return_pct": -5.1893363067066804,
       "top_picks": [
         {
@@ -19697,9 +19697,9 @@
     },
     {
       "date": "2022-04-01",
-      "n_candidates_screened": 1283,
-      "n_qualified": 1130,
-      "avg_data_quality": 90.90707964601769,
+      "n_candidates_screened": 1235,
+      "n_qualified": 1128,
+      "avg_data_quality": 90.91312056737588,
       "spy_return_pct": -15.826199123081205,
       "top_picks": [
         {
@@ -20128,9 +20128,9 @@
     },
     {
       "date": "2022-07-01",
-      "n_candidates_screened": 1283,
-      "n_qualified": 1136,
-      "avg_data_quality": 90.72623239436619,
+      "n_candidates_screened": 1235,
+      "n_qualified": 1134,
+      "avg_data_quality": 90.73192239858906,
       "spy_return_pct": -4.839466520317195,
       "top_picks": [
         {
@@ -20559,9 +20559,9 @@
     },
     {
       "date": "2022-10-01",
-      "n_candidates_screened": 1283,
-      "n_qualified": 1140,
-      "avg_data_quality": 90.94298245614036,
+      "n_candidates_screened": 1235,
+      "n_qualified": 1138,
+      "avg_data_quality": 90.93585237258348,
       "spy_return_pct": 4.315214521243352,
       "top_picks": [
         {
@@ -20990,9 +20990,9 @@
     },
     {
       "date": "2023-01-01",
-      "n_candidates_screened": 1287,
-      "n_qualified": 1141,
-      "avg_data_quality": 91.091148115688,
+      "n_candidates_screened": 1239,
+      "n_qualified": 1139,
+      "avg_data_quality": 91.08428446005267,
       "spy_return_pct": 7.911875506362437,
       "top_picks": [
         {
@@ -21421,9 +21421,9 @@
     },
     {
       "date": "2023-04-01",
-      "n_candidates_screened": 1288,
-      "n_qualified": 1143,
-      "avg_data_quality": 91.42169728783902,
+      "n_candidates_screened": 1240,
+      "n_qualified": 1141,
+      "avg_data_quality": 91.41542506573181,
       "spy_return_pct": 7.991238681688191,
       "top_picks": [
         {
@@ -21852,9 +21852,9 @@
     },
     {
       "date": "2023-07-01",
-      "n_candidates_screened": 1295,
-      "n_qualified": 1145,
-      "avg_data_quality": 91.33624454148472,
+      "n_candidates_screened": 1246,
+      "n_qualified": 1143,
+      "avg_data_quality": 91.32983377077865,
       "spy_return_pct": -3.675161054677688,
       "top_picks": [
         {
@@ -22283,9 +22283,9 @@
     },
     {
       "date": "2023-10-01",
-      "n_candidates_screened": 1300,
-      "n_qualified": 1146,
-      "avg_data_quality": 91.51396160558464,
+      "n_candidates_screened": 1251,
+      "n_qualified": 1144,
+      "avg_data_quality": 91.50786713286713,
       "spy_return_pct": 11.233062711905804,
       "top_picks": [
         {
@@ -22714,9 +22714,9 @@
     },
     {
       "date": "2024-01-01",
-      "n_candidates_screened": 1303,
-      "n_qualified": 1151,
-      "avg_data_quality": 91.52041702867072,
+      "n_candidates_screened": 1254,
+      "n_qualified": 1149,
+      "avg_data_quality": 91.51436031331593,
       "spy_return_pct": 9.772566075416158,
       "top_picks": [
         {
@@ -23145,9 +23145,9 @@
     },
     {
       "date": "2024-04-01",
-      "n_candidates_screened": 1307,
-      "n_qualified": 1161,
-      "avg_data_quality": 91.52024117140397,
+      "n_candidates_screened": 1258,
+      "n_qualified": 1159,
+      "avg_data_quality": 91.51423641069889,
       "spy_return_pct": 4.224758444379583,
       "top_picks": [
         {
@@ -23576,9 +23576,9 @@
     },
     {
       "date": "2024-07-01",
-      "n_candidates_screened": 1309,
-      "n_qualified": 1163,
-      "avg_data_quality": 91.530524505589,
+      "n_candidates_screened": 1260,
+      "n_qualified": 1161,
+      "avg_data_quality": 91.51593453919035,
       "spy_return_pct": 4.791495683587785,
       "top_picks": [
         {
@@ -24007,9 +24007,9 @@
     },
     {
       "date": "2024-10-01",
-      "n_candidates_screened": 1312,
-      "n_qualified": 1165,
-      "avg_data_quality": 91.63519313304721,
+      "n_candidates_screened": 1263,
+      "n_qualified": 1163,
+      "avg_data_quality": 91.62080825451419,
       "spy_return_pct": 3.446937454582145,
       "top_picks": [
         {
@@ -24438,9 +24438,9 @@
     },
     {
       "date": "2025-01-01",
-      "n_candidates_screened": 1314,
-      "n_qualified": 1171,
-      "avg_data_quality": 91.67805294619983,
+      "n_candidates_screened": 1265,
+      "n_qualified": 1169,
+      "avg_data_quality": 91.66381522668948,
       "spy_return_pct": -8.199918110332234,
       "top_picks": [
         {
@@ -24869,9 +24869,9 @@
     },
     {
       "date": "2025-04-01",
-      "n_candidates_screened": 1315,
-      "n_qualified": 1178,
-      "avg_data_quality": 91.86757215619694,
+      "n_candidates_screened": 1266,
+      "n_qualified": 1174,
+      "avg_data_quality": 91.9633730834753,
       "spy_return_pct": 10.10393722856398,
       "top_picks": [
         {
@@ -25300,9 +25300,9 @@
     },
     {
       "date": "2025-07-01",
-      "n_candidates_screened": 1317,
-      "n_qualified": 1193,
-      "avg_data_quality": 91.44593461860855,
+      "n_candidates_screened": 1268,
+      "n_qualified": 1177,
+      "avg_data_quality": 91.88190314358539,
       "spy_return_pct": 7.452435269533966,
       "top_picks": [
         {
@@ -25731,9 +25731,9 @@
     },
     {
       "date": "2025-10-01",
-      "n_candidates_screened": 1317,
-      "n_qualified": 1223,
-      "avg_data_quality": 90.73998364677024,
+      "n_candidates_screened": 1268,
+      "n_qualified": 1198,
+      "avg_data_quality": 91.34390651085143,
       "spy_return_pct": 2.7765722521739407,
       "top_picks": [
         {
@@ -26162,9 +26162,9 @@
     },
     {
       "date": "2026-01-01",
-      "n_candidates_screened": 1318,
-      "n_qualified": 1224,
-      "avg_data_quality": 90.7843137254902,
+      "n_candidates_screened": 1269,
+      "n_qualified": 1199,
+      "avg_data_quality": 91.38865721434529,
       "spy_return_pct": -4.0019272661615135,
       "top_picks": [
         {
@@ -26593,9 +26593,9 @@
     },
     {
       "date": "2026-04-01",
-      "n_candidates_screened": 1319,
-      "n_qualified": 1224,
-      "avg_data_quality": 91.0702614379085,
+      "n_candidates_screened": 1270,
+      "n_qualified": 1199,
+      "avg_data_quality": 91.66805671392828,
       "spy_return_pct": 9.579699112808663,
       "top_picks": [
         {
@@ -27024,9 +27024,9 @@
     },
     {
       "date": "2026-07-01",
-      "n_candidates_screened": 1319,
-      "n_qualified": 1223,
-      "avg_data_quality": 91.12019623875716,
+      "n_candidates_screened": 1270,
+      "n_qualified": 1198,
+      "avg_data_quality": 91.76126878130216,
       "spy_return_pct": null,
       "top_picks": [],
       "portfolio_return_realistic": null,
@@ -27054,9 +27054,9 @@
     },
     {
       "date": "2026-10-01",
-      "n_candidates_screened": 1319,
-      "n_qualified": 1223,
-      "avg_data_quality": 91.18560915780867,
+      "n_candidates_screened": 1270,
+      "n_qualified": 1198,
+      "avg_data_quality": 91.81969949916528,
       "spy_return_pct": null,
       "top_picks": [],
       "portfolio_return_realistic": null,
@@ -27083,6 +27083,6 @@
       }
     }
   ],
-  "universe_size": 1362,
+  "universe_size": 1324,
   "n_checkpoints": 64
 }
