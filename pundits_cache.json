@@ -1,11 +1,11 @@
 {
-  "last_updated_utc": "2026-12-28T20:40:08.670984+00:00",
-  "last_updated_human": "2026-12-28 20:40 UTC",
+  "last_updated_utc": "2026-12-29T17:46:55.130466+00:00",
+  "last_updated_human": "2026-12-29 17:46 UTC",
   "market_context": {
-    "spy_price": 738.8900146484375,
-    "sp500_level": 7388.900146484375,
-    "btc_price": 48576.078125,
-    "eth_price": 1551.27001953125
+    "spy_price": 735.8900146484375,
+    "sp500_level": 7358.900146484375,
+    "btc_price": 48013.859375,
+    "eth_price": 1535.530029296875
   },
   "equity": {
     "commentators": [
@@ -148,102 +148,138 @@
       "Market Breadth and Concentration"
     ]
   },
-  "equity_status": "fresh",
+  "equity_status": "stale",
+  "equity_last_fresh": "2026-12-28T20:40:08.670984+00:00",
+  "equity_error": "No JSON found in response: <tool_code\nprint(google_search.search(queries=[\"Savita Subramanian S&P 500 outlook December 2026 CNBC\", \"Mike Wilson S&P 500 outlook December 2026 Bloomberg\", \"David Rosenberg S&P 500 outlook December 2026 Kitco News\", \"Tom Lee S&P 500 outlook December 2026 CNBC\", \"Jurrien",
   "crypto": {
     "commentators": [
       {
+        "name": "Peter Schiff",
+        "firm": "Euro Pacific Asset Management",
+        "stance": "Very Bearish",
+        "key_quote": "I do not think that support is very strong. Nor do I expect that support will hold. I think Bitcoin is going to be trading below $40,000, maybe before the end of the year.",
+        "quote_source": "CryptoPotato",
+        "quote_date": "December 29, 2026",
+        "key_views": [
+          "Bitcoin could fall to $25,000 by the end of 2026.",
+          "Forced selling from ETF redemptions and loan collateral will pressure Bitcoin.",
+          "Bitcoin has failed to outperform gold over the longer term."
+        ],
+        "btc_view": "Could fall to $25,000 by end of 2026, potentially below $40,000 before year-end.",
+        "eth_view": "Not specified",
+        "price_target": "$25,000 (by end of 2026)"
+      },
+      {
+        "name": "Arthur Hayes",
+        "firm": "BitMEX Co-founder",
+        "stance": "Bearish",
+        "key_quote": "In the next two weeks we're going to get a great buying opportunity and we're going to get a pivot by the Fed.",
+        "quote_source": "TradingView",
+        "quote_date": "December 15, 2026",
+        "key_views": [
+          "Bitcoin may have bottomed at $41,000.",
+          "AI stock sell-off could force the Federal Reserve to reverse course.",
+          "A deeper sell-off in stocks could give policymakers justification to cut interest rates."
+        ],
+        "btc_view": "Likely bottomed at $41,000, with a potential buying opportunity around Christmas.",
+        "eth_view": "Not specified",
+        "price_target": "$41,000 (recent bottom), potential rally to $70,000-$90,000 in early 2027.",
+        "_validation_warning": "Stance auto-corrected: target 41,000 implies -14.6% downside from current ~48,014, conflicts with 'Cautiously Bullish' stance."
+      },
+      {
+        "name": "Michael Saylor",
+        "firm": "MicroStrategy",
+        "stance": "Very Bullish",
+        "key_quote": "Bitcoin's existing cryptography remains secure. No protocol change is needed today.",
+        "quote_source": "Bitkub.com",
+        "quote_date": "December 6, 2026",
+        "key_views": [
+          "Bitcoin remains secure against AI and quantum computing threats.",
+          "Supports developing post-quantum security options but not specific proposals.",
+          "MicroStrategy continues to accumulate Bitcoin."
+        ],
+        "btc_view": "Secure now, supports future quantum-resistant options, continues to buy.",
+        "eth_view": "Not specified",
+        "price_target": "Implied long-term bullishness, with a prediction of Bitcoin topping $100,000 within five years."
+      },
+      {
         "name": "Vitalik Buterin",
-        "firm": "Ethereum",
-        "stance": "Neutral",
-        "key_quote": "If ethereum breaks due to the AI cybersecurity apocalypse my personal net worth drops by ~90% and I am not selling.",
-        "quote_source": "X (formerly Twitter)",
+        "firm": "Ethereum Co-founder",
+        "stance": "Very Bullish",
+        "key_quote": "If Ethereum breaks due to the AI cybersecurity apocalypse, my personal net worth drops by ~90%. And I am not selling.",
+        "quote_source": "Crypto Briefing",
         "quote_date": "December 13, 2026",
         "key_views": [
-          "AI poses a significant cybersecurity threat to Ethereum.",
-          "Ethereum's network is resilient and will survive potential AI-driven attacks.",
-          "He will not sell his ETH holdings despite potential personal financial loss."
+          "Confident Ethereum will survive AI-powered cyberattacks.",
+          "Holds nearly 90% of his net worth in ETH.",
+          "Ethereum Foundation prioritizing post-AI and post-quantum security."
         ],
         "btc_view": "Not specified",
-        "eth_view": "Believes Ethereum will survive AI cybersecurity threats.",
+        "eth_view": "Confident in Ethereum's survival and resilience against AI threats.",
         "price_target": "Not specified"
+      },
+      {
+        "name": "Cathie Wood",
+        "firm": "ARK Invest",
+        "stance": "Bearish",
+        "key_quote": "Bitcoin does seem to have bottomed relative to gold.",
+        "quote_source": "BeInCrypto",
+        "quote_date": "December 7, 2026",
+        "key_views": [
+          "Bitcoin is flashing its first bottom signal since the last bear market.",
+          "Bitcoin could resume its upward trend as investors recognize positive ecosystem developments.",
+          "Expects Bitcoin to outperform gold in 2026 due to the AI age."
+        ],
+        "btc_view": "Flashing a bottom signal, poised for upward trend driven by AI age and institutional adoption.",
+        "eth_view": "Not specified",
+        "price_target": "Predicts Bitcoin could hit $1.2 million by 2030.",
+        "_validation_warning": "Stance auto-corrected: target 2,030 implies -95.8% downside from current ~48,014, conflicts with 'Bullish' stance."
       },
       {
         "name": "Willy Woo",
         "firm": "On-chain Analyst",
         "stance": "Bearish",
-        "key_quote": "AI is accelerating mathematics and quantum computing research, heightening his concerns about Bitcoin.",
-        "quote_source": "BeInCrypto",
-        "quote_date": "December 5, 2026",
+        "key_quote": "I put the probability the bottom is in at 90%.",
+        "quote_source": "Coinbase",
+        "quote_date": "September 16, 2026 (reported December 5, 2026)",
         "key_views": [
-          "AI advancements pose a long-term risk to Bitcoin's cryptographic security.",
-          "Has sold 80% of his Bitcoin holdings due to these concerns.",
-          "Considers stepping away from the market for several years."
+          "Sold 80% of Bitcoin holdings due to AI risks to cryptographic security.",
+          "Concerns that AI could accelerate math and quantum computing research.",
+          "May not return to the market for years if concerns become reality."
         ],
-        "btc_view": "Concerned about long-term security due to AI and quantum computing.",
+        "btc_view": "Sold 80% due to AI/quantum computing threats to cryptography; cautious about future.",
         "eth_view": "Not specified",
-        "price_target": "Not specified"
+        "price_target": "Previously indicated a 90% probability of a bottom in September 2026."
       },
       {
         "name": "Andreas Antonopoulos",
-        "firm": "Bitcoin Educator and Author",
+        "firm": "Bitcoin Educator",
         "stance": "Neutral",
-        "key_quote": "There is a real urgency for post-quantum signatures to be implemented in Bitcoin. There is no market panic over these rumors.",
-        "quote_source": "Newsletter",
-        "quote_date": "December 5, 2026",
+        "key_quote": "There is a real urgency for post-quantum signatures to be implemented in Bitcoin.",
+        "quote_source": "TokenPost",
+        "quote_date": "December 6, 2026",
         "key_views": [
-          "Bitcoin needs post-quantum signatures but current panic is unnecessary.",
-          "No imminent risk to current Bitcoin holdings.",
-          "Taproot upgrade could potentially be used for post-quantum signatures."
+          "Rejects fears of Bitcoin going to zero.",
+          "Calls for post-quantum upgrades but states AI/quantum computing risks are not immediate threats.",
+          "Taproot upgrade could potentially support post-quantum signature algorithms."
         ],
-        "btc_view": "Urgent need for post-quantum upgrades, but no immediate threat.",
+        "btc_view": "Needs post-quantum upgrades but no immediate threat; Taproot could be a path.",
         "eth_view": "Not specified",
         "price_target": "Not specified"
       },
       {
-        "name": "Peter Schiff",
-        "firm": "Economist and Bitcoin Critic",
-        "stance": "Very Bearish",
-        "key_quote": "Bitcoin looks like it's about to crash again. I would say there's a real risk that Bitcoin could hit $25,000 by year-end.",
-        "quote_source": "X (formerly Twitter)",
-        "quote_date": "December 15, 2026",
-        "key_views": [
-          "Bitcoin is in a prolonged bear market and could fall significantly.",
-          "ETF outflows and loan liquidations could accelerate a crash.",
-          "Bitcoin has failed to outperform gold long-term."
-        ],
-        "btc_view": "Predicts a potential crash to $25,000 or even $19,000-$8,000.",
-        "eth_view": "Not specified",
-        "price_target": "$25,000 by year-end 2026"
-      },
-      {
-        "name": "Arthur Hayes",
-        "firm": "Co-founder of BitMEX",
+        "name": "Lyn Alden",
+        "firm": "Lyn Alden Investment Strategy",
         "stance": "Neutral",
-        "key_quote": "With the removal of quantum FUD and likely monetary accommodation by the Fed because of AI, Bitcoin likely bottomed at $41,000.",
-        "quote_source": "Substack",
-        "quote_date": "December 9, 2026",
+        "key_quote": "We're in a different mode now of Bitcoin. We're in wartime mode.",
+        "quote_source": "Bitcoin Magazine TV",
+        "quote_date": "December 23, 2026",
         "key_views": [
-          "AI fears may have triggered a Fed easing cycle, supporting Bitcoin.",
-          "Warns of a potential AI-driven crash if credit contracts.",
-          "Allocates half assets to crypto and half to gold for 5x returns."
+          "Bitcoin is in 'wartime mode' as developers work toward a post-quantum upgrade.",
+          "Expects a well-vetted post-quantum proposal in the first half of 2027.",
+          "Cautious about introducing buggy code and advises against panic."
         ],
-        "btc_view": "Likely bottomed at $41,000, but warns of potential AI-driven crash to $10,000.",
-        "eth_view": "Not specified",
-        "price_target": "$70,000-$90,000 in Q1 2027 (final rebound); potential crash to $10,000"
-      },
-      {
-        "name": "Michael Saylor",
-        "firm": "Executive Chairman, MicroStrategy",
-        "stance": "Very Bullish",
-        "key_quote": "Strategy added approximately 30,000 more BTC than miners generated between January and November.",
-        "quote_source": "X (formerly Twitter)",
-        "quote_date": "December 1, 2026",
-        "key_views": [
-          "Continuously accumulating Bitcoin.",
-          "Believes Bitcoin's security will strengthen after issuance ends.",
-          "Opposes mandatory post-quantum upgrades, favoring voluntary options."
-        ],
-        "btc_view": "Strongly bullish on Bitcoin accumulation and long-term security.",
+        "btc_view": "Working towards post-quantum upgrade, expects proposal in H1 2027, advises against panic.",
         "eth_view": "Not specified",
         "price_target": "Not specified"
       },
@@ -251,89 +287,73 @@
         "name": "Nic Carter",
         "firm": "Castle Island Ventures",
         "stance": "Neutral",
-        "key_quote": "Bitcoin has about 18 months to implement measures against potential quantum attacks.",
-        "quote_source": "Pluang",
-        "quote_date": "December 12, 2026",
+        "key_quote": "Adam's denial, delay, and obfuscation is precisely why bitcoin is in this pickle.",
+        "quote_source": "Twitter",
+        "quote_date": "December 4, 2026 (reported December 5, 2026)",
         "key_views": [
-          "Bitcoin needs to address quantum risks within the next 18 months.",
-          "Blames Adam Back for Bitcoin's 'tardiness' in quantum preparations.",
-          "Rival networks like Ethereum and Solana started preparing earlier."
+          "Blames Adam Back for Bitcoin's slow planning for post-quantum security.",
+          "Believes rival networks (ETH, SOL, ZEC) started preparing earlier.",
+          "Expects a well-vetted post-quantum proposal in the first half of 2027."
         ],
-        "btc_view": "Urgent need for quantum-resistant measures, Bitcoin is lagging.",
-        "eth_view": "Not specified",
-        "price_target": "Not specified"
-      },
-      {
-        "name": "Anthony Pompliano",
-        "firm": "Bitcoin Investor and Commentator",
-        "stance": "Bullish",
-        "key_quote": "I'm not going to get shaken out by a bunch of AI nerds who keep telling us about technology that doesn't yet exist.",
-        "quote_source": "X (formerly Twitter)",
-        "quote_date": "December 7, 2026",
-        "key_views": [
-          "Not selling Bitcoin due to quantum computing warnings.",
-          "Believes the threat is based on technology that does not yet exist.",
-          "Personally buying more Bitcoin at current levels."
-        ],
-        "btc_view": "Bullish, personally buying more Bitcoin.",
+        "btc_view": "Criticizes slow pace of post-quantum preparation, expects proposal in H1 2027.",
         "eth_view": "Not specified",
         "price_target": "Not specified"
       },
       {
         "name": "PlanB",
-        "firm": "Analyst",
-        "stance": "Neutral",
-        "key_quote": "Bitcoin's four-year market cycle remains intact, although the asset is trading below its 200-week moving average and realized price.",
-        "quote_source": "Pluang",
-        "quote_date": "December 6, 2026",
+        "firm": "Stock-to-Flow Model Creator",
+        "stance": "Bullish",
+        "key_quote": "His updated chart shows that a halving-focused investment approach has historically outperformed the strategy of continuously holding Bitcoin.",
+        "quote_source": "X",
+        "quote_date": "December 12, 2026",
         "key_views": [
-          "Bitcoin's four-year cycle is still intact despite current market conditions.",
-          "Acknowledges concerns about AI and quantum computing.",
-          "Compares current panic to previous bear markets."
+          "Bitcoin's four-year halving cycle strategy remains effective.",
+          "Halving-focused approach historically outperforms buy-and-hold.",
+          "Compared current market panic to previous bear markets."
         ],
-        "btc_view": "Four-year cycle remains intact, but below key technical indicators.",
+        "btc_view": "Halving cycle strategy remains intact and historically outperforms buy-and-hold.",
         "eth_view": "Not specified",
         "price_target": "Not specified"
       },
       {
-        "name": "Arthur Hayes",
-        "firm": "Co-founder of BitMEX",
-        "stance": "Neutral",
-        "key_quote": "Bitcoin may have already formed a bottom. He argues that fears over AI and quantum computing are subsiding.",
-        "quote_source": "Substack",
-        "quote_date": "December 9, 2026",
+        "name": "Mike Novogratz",
+        "firm": "Galaxy Digital",
+        "stance": "Bullish",
+        "key_quote": "I need to see it start gaining momentum and break $100,000, and then I would get really excited\u2026but I think crypto could be a good 2026.",
+        "quote_source": "Bitget News",
+        "quote_date": "December 29, 2025",
         "key_views": [
-          "Believes Bitcoin bottomed around $41,000.",
-          "AI and quantum computing fears are easing.",
-          "Accumulating Zcash and plans larger purchases if Fed signals easing."
+          "2026 could be a great year for crypto.",
+          "Extreme apathy indicates a bottom; lack of hype is a bullish setup.",
+          "Crypto has been an underperformer but has the ingredients to move."
         ],
-        "btc_view": "Likely bottomed at $41,000.",
+        "btc_view": "Needs to reclaim $100,000 to gain momentum; overall positive on crypto for 2026.",
         "eth_view": "Not specified",
-        "price_target": "$41,000 (bottom)"
+        "price_target": "$100,000 (as a catalyst for excitement)"
       },
       {
-        "name": "Cathie Wood",
-        "firm": "ARK Invest",
-        "stance": "Bearish",
-        "key_quote": "Bitcoin appears to have bottomed against gold, though technical gauges remain bearish.",
-        "quote_source": "CoinMarketCap",
-        "quote_date": "December 8, 2026",
+        "name": "Vitalik Buterin",
+        "firm": "Ethereum Co-founder",
+        "stance": "Neutral",
+        "key_quote": "It is necessary to distinguish between 'believing in superintelligence' and 'believing in a fragile world'.",
+        "quote_source": "WEEX Crypto News",
+        "quote_date": "December 27, 2026",
         "key_views": [
-          "Bitcoin may have bottomed relative to gold.",
-          "Technical indicators remain bearish.",
-          "Support near $41,000 is a key level to watch."
+          "Catastrophic risks in a multipolar order are mainly a transition problem.",
+          "Does not believe the world would become more fragile as technology advances.",
+          "History has not shown a continual increase in world fragility with technological advancement."
         ],
-        "btc_view": "Cautiously bullish, seeing a potential bottom against gold but with bearish technicals.",
-        "eth_view": "Not specified",
-        "price_target": "Support near $41,000",
-        "_validation_warning": "Stance auto-corrected: target 41,000 implies -15.6% downside from current ~48,576, conflicts with 'Cautiously Bullish' stance."
+        "btc_view": "Not specified",
+        "eth_view": "Discussed risks related to superintelligence and world fragility, not specific ETH price targets.",
+        "price_target": "Not specified"
       }
     ],
-    "synthesis": "This week's crypto commentary is dominated by concerns over AI and quantum computing's potential impact on cryptography, leading to a split in sentiment. While some, like Willy Woo, have reduced holdings due to these long-term risks, others, such as Vitalik Buterin and Andreas Antonopoulos, express confidence in the networks' ability to adapt and remain secure. Market sentiment is mixed, with some analysts seeing potential bottoms while others, like Peter Schiff, predict further significant declines.",
+    "synthesis": "Commentators this week are largely focused on the long-term security of Bitcoin and Ethereum in the face of potential AI and quantum computing threats. While some, like Peter Schiff, remain staunchly bearish on Bitcoin's price prospects, others like Vitalik Buterin express unwavering confidence in Ethereum's resilience. A prevailing theme is the need for proactive development of post-quantum cryptography, with discussions ranging from the urgency of implementation to the specific technical proposals.",
     "themes": [
       "AI and Quantum Computing Threats to Cryptography",
-      "Market Sentiment: Bullish vs. Bearish Outlooks",
-      "Bitcoin and Ethereum Network Security and Upgrades"
+      "Post-Quantum Cryptography Upgrades for Bitcoin and Ethereum",
+      "Bitcoin Price Predictions and Market Sentiment (Bullish vs. Bearish)",
+      "Ethereum's Resilience and Future Development"
     ]
   },
   "crypto_status": "fresh"
