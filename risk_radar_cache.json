@@ -1,123 +1,141 @@
 {
-  "last_updated_utc": "2026-12-29T17:47:02.482396+00:00",
-  "last_updated_human": "2026-12-29 17:47 UTC",
+  "last_updated_utc": "2026-12-30T20:18:08.513818+00:00",
+  "last_updated_human": "2026-12-30 20:18 UTC",
   "as_of_window": "December 2026",
   "risks": [
     {
-      "title": "Persistent Inflation and Monetary Policy Tightening",
+      "title": "Persistent Inflation and Fed's Tightening Stance",
       "category": "Inflation",
       "severity": "High",
       "direction": "downside",
-      "horizon": "2027",
-      "summary": "Inflation remains elevated, prompting central banks, particularly the Federal Reserve, to continue raising interest rates. This sustained monetary tightening risks slowing economic growth and increasing financial market volatility.",
-      "watch_for": "Further Fed rate hikes in early 2027, changes in inflation forecasts (PCE and core PCE), and market pricing of future rate moves.",
+      "horizon": "2026",
+      "summary": "Inflation remains elevated, prompting the Federal Reserve to continue raising interest rates. This tightening stance risks slowing economic growth and potentially impacting labor markets.",
+      "watch_for": "FOMC statements and Summary of Economic Projections (SEP) for indications of future rate hikes and inflation outlook.",
       "sources": [
-        "Federal Reserve FOMC statement (December 2026)",
-        "IMF World Economic Outlook (December 2026)",
-        "KPMG Economic Compass (December 2026)",
-        "Wells Fargo Investment Institute (December 2026)",
-        "FinBizify (December 2026)"
+        "Federal Reserve (FOMC statement / SEP / minutes, December 2026)",
+        "KPMG (Economic Compass, December 2026)",
+        "MUFG Research (FOMC Recap, December 2026)",
+        "FinBizify (Fed Projections, December 2026)",
+        "Nasdaq (Fed Minutes, December 2026)",
+        "KPMG International (Fed Hikes, December 2026)"
       ]
     },
     {
-      "title": "Geopolitical Fragmentation and Trade Uncertainty",
+      "title": "AI Investment Boom and Potential Reassessment",
+      "category": "Growth",
+      "severity": "High",
+      "direction": "two-sided",
+      "horizon": "2026",
+      "summary": "The significant investment in Artificial Intelligence is a key driver of current economic growth, but there's a risk of a reassessment of these investments, potentially impacting markets and economic expansion.",
+      "watch_for": "Company capital expenditure plans, particularly from hyperscalers, and market sentiment towards AI-related stocks.",
+      "sources": [
+        "JPMorgan (Mid-Year Outlook 2026, July 2026)",
+        "Guggenheim Investments (Economic Outlook, December 2026)",
+        "World Bank (Global Economic Prospects, November-December 2026)",
+        "KPMG (Economic Compass, December 2026)",
+        "The Dispatch (Economic Stories, December 2026)",
+        "IMF (World Economic Outlook, October 2026)"
+      ]
+    },
+    {
+      "title": "Geopolitical Tensions and Middle East Conflict Impact",
       "category": "Geopolitical",
       "severity": "High",
       "direction": "downside",
-      "horizon": "2027",
-      "summary": "Ongoing geopolitical tensions and trade policy uncertainty, including tariffs, continue to disrupt global supply chains and create headwinds for economic growth. This fragmentation also impacts investment flows and strategic decision-making.",
-      "watch_for": "Escalation of existing conflicts, new trade disputes, and changes in global supply chain resilience.",
-      "sources": [
-        "JPMorgan (Mid-Year Outlook 2026)",
-        "IMF World Economic Outlook (December 2026)",
-        "World Bank (November-December 2026)",
-        "J.P. Morgan Private Bank (Mid-Year Outlook 2026)",
-        "World Bank (January 2026)"
-      ]
-    },
-    {
-      "title": "AI Investment Bubble and Revaluation Risks",
-      "category": "Markets",
-      "severity": "Medium",
-      "direction": "downside",
-      "horizon": "2027",
-      "summary": "The significant investment in Artificial Intelligence (AI) has driven market performance, but there are growing concerns about the sustainability of AI-related valuations. A reassessment of these expectations could lead to market volatility and impact broader economic growth.",
-      "watch_for": "Earnings reports from major AI companies, shifts in venture capital funding for AI startups, and market reactions to AI-related news.",
-      "sources": [
-        "Guggenheim Investments (December 2026)",
-        "JPMorgan (Mid-Year Outlook 2026)",
-        "KPMG Economic Compass (December 2026)",
-        "Wells Fargo Investment Institute (December 2026)",
-        "World Bank (November-December 2026)"
-      ]
-    },
-    {
-      "title": "Slowing Global Growth and Uneven Recovery",
-      "category": "Growth",
-      "severity": "Medium",
-      "direction": "downside",
       "horizon": "2026",
-      "summary": "While global growth has shown resilience, it is projected to slow, with a significant divergence between advanced and developing economies. The recovery is concentrated in certain regions and sectors, leaving many vulnerable to further shocks.",
-      "watch_for": "Revisions to global GDP growth forecasts by the IMF and World Bank, and per capita income growth in emerging markets.",
+      "summary": "Ongoing geopolitical tensions, particularly the conflict in the Middle East, are causing disruptions to energy markets, contributing to inflation, and creating broader economic uncertainty.",
+      "watch_for": "Developments in the Middle East, oil price fluctuations, and their impact on global supply chains and inflation.",
       "sources": [
-        "IMF World Economic Outlook (December 2026)",
-        "World Bank (November-December 2026)",
-        "World Bank (January 2026)",
-        "Philstar.com (December 2026)"
+        "JPMorgan (Mid-Year Outlook 2026, July 2026)",
+        "JPMorgan (Mid-Year Outlook 2026, June 2026)",
+        "Guggenheim Investments (Economic Outlook, December 2026)",
+        "World Bank (Global Economic Prospects, November-December 2026)",
+        "World Bank (Global Economic Prospects, January 2026)",
+        "IMF (World Economic Outlook, October 2026)",
+        "The Dispatch (Economic Stories, December 2026)"
       ]
     },
     {
-      "title": "Fiscal Strain and Debt Sustainability Concerns",
+      "title": "US Fiscal Space and National Debt Concerns",
       "category": "Fiscal",
       "severity": "Medium",
       "direction": "downside",
-      "horizon": "2027",
-      "summary": "Many governments face fiscal pressures due to increased spending and rising debt levels. This strain could limit their ability to respond to future economic downturns and may lead to concerns about long-term debt sustainability.",
-      "watch_for": "Government budget deficits, national debt levels, and any potential sovereign debt rating changes.",
+      "horizon": "2026",
+      "summary": "The US faces limitations in its fiscal space and concerns over the national debt, which could constrain policy options and impact economic stability.",
+      "watch_for": "Government budget proposals, debt ceiling debates, and any changes in fiscal policy.",
       "sources": [
-        "IMF World Economic Outlook (December 2026)",
-        "World Bank (November-December 2026)",
-        "Stanford SIEPR (2026)",
-        "KPMG Economic Compass (November 2026)"
+        "Stanford SIEPR (US Economy 2026, December 2026)",
+        "IMF (World Economic Outlook, October 2026)"
       ]
     },
     {
-      "title": "Labor Market Dynamics and Affordability Pressures",
+      "title": "Labor Market Dynamics: Low-Hire, Low-Fire Equilibrium",
       "category": "Labor",
-      "severity": "Low",
+      "severity": "Medium",
       "direction": "two-sided",
       "horizon": "2026",
-      "summary": "The labor market shows resilience with low unemployment, but wage growth is softening and affordability remains a concern for consumers. This could impact consumer spending and overall economic stability.",
-      "watch_for": "Unemployment rate, wage growth data, and consumer sentiment surveys.",
+      "summary": "The US labor market is characterized by a 'low-hire, low-fire' equilibrium, with stable unemployment but potentially softening job growth and wage pressures.",
+      "watch_for": "Monthly employment reports, unemployment rate, and wage growth data.",
       "sources": [
-        "Federal Reserve FOMC statement (December 2026)",
-        "Stanford SIEPR (2026)",
-        "KPMG Economic Compass (November 2026)"
+        "Stanford SIEPR (US Economy 2026, December 2026)",
+        "Federal Reserve (FOMC statement / SEP / minutes, December 2026)",
+        "KPMG International (Fed Hikes, December 2026)"
       ]
     },
     {
-      "title": "Commodity Market Volatility and Energy Shocks",
+      "title": "Global Trade Policy Uncertainty and Tariffs",
+      "category": "Trade",
+      "severity": "Medium",
+      "direction": "downside",
+      "horizon": "2026",
+      "summary": "Persistent uncertainty surrounding global trade policies and the impact of tariffs continue to pose risks to economic growth and investment.",
+      "watch_for": "Announcements of new tariffs, trade negotiations, and changes in trade agreements.",
+      "sources": [
+        "JPMorgan (Mid-Year Outlook 2026, July 2026)",
+        "World Bank (Global Economic Prospects, January 2026)",
+        "World Bank (Global Economic Prospects, November-December 2026)",
+        "IMF (World Economic Outlook, October 2026)",
+        "Stanford SIEPR (US Economy 2026, December 2026)"
+      ]
+    },
+    {
+      "title": "Financial Conditions and Market Volatility",
       "category": "Markets",
       "severity": "Medium",
       "direction": "downside",
-      "horizon": "near-term",
-      "summary": "Geopolitical events, particularly in the Middle East, continue to create volatility in energy and commodity markets. These shocks can fuel inflation, impact trade, and affect economic activity, especially in energy-importing nations.",
-      "watch_for": "Oil price fluctuations, supply disruptions in key commodity markets, and the impact of El Ni\u00f1o on food prices.",
+      "horizon": "2026",
+      "summary": "Tightening financial conditions and increased market volatility, partly driven by reassessments of AI investments and geopolitical risks, could impact asset valuations and investment strategies.",
+      "watch_for": "Changes in interest rates, equity market performance, and credit spreads.",
       "sources": [
-        "JPMorgan (Mid-Year Outlook 2026)",
-        "World Bank (November-December 2026)",
-        "J.P. Morgan Private Bank (Mid-Year Outlook 2026)",
-        "World Bank (January 2026)"
+        "Guggenheim Investments (Economic Outlook, December 2026)",
+        "Federal Reserve (Minutes of FOMC, December 2026)",
+        "World Bank (Global Economic Prospects, November-December 2026)",
+        "IMF (World Economic Outlook, October 2026)"
+      ]
+    },
+    {
+      "title": "Energy Price Shocks and Commodity Market Disruptions",
+      "category": "Inflation",
+      "severity": "Medium",
+      "direction": "downside",
+      "horizon": "2026",
+      "summary": "The risk of renewed energy price shocks and commodity market disruptions, exacerbated by geopolitical events, could reignite inflationary pressures and impact global growth.",
+      "watch_for": "Developments in the Middle East, OPEC+ decisions, and their impact on oil and gas prices.",
+      "sources": [
+        "JPMorgan (Mid-Year Investment Outlook 2026, January 2026)",
+        "World Bank (Global Economic Prospects, November-December 2026)",
+        "KPMG UK (Economic Outlook, December 2026)"
       ]
     }
   ],
-  "consensus_note": "The dominant narrative across institutions highlights persistent inflation and the ongoing monetary policy tightening cycle as a primary risk. There is a shared concern regarding geopolitical fragmentation and its impact on trade and supply chains. While AI investment is seen as a growth driver, a potential revaluation of AI-related assets is flagged as a significant market risk. Institutions like the IMF and World Bank emphasize the slowing and uneven nature of global growth, particularly for emerging economies, while also pointing to fiscal pressures and debt sustainability as key concerns.",
+  "consensus_note": "There is a strong consensus that persistent inflation remains a primary concern, necessitating continued monetary tightening by the Federal Reserve. While the AI investment boom is seen as a significant growth driver, there's a shared apprehension about potential reassessments and market volatility. Geopolitical risks, particularly the Middle East conflict, are widely flagged as a significant downside risk impacting energy prices and global trade.",
   "themes": [
-    "Inflation and Monetary Policy",
-    "Geopolitics and Trade",
-    "AI and Technology",
-    "Global Growth Divergence",
-    "Fiscal Sustainability"
+    "Inflationary Pressures",
+    "Monetary Policy Tightening",
+    "AI-Driven Growth and Risks",
+    "Geopolitical Instability",
+    "Trade Policy Uncertainty",
+    "Labor Market Resilience"
   ],
   "status": "fresh"
 }
