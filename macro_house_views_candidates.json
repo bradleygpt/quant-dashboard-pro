@@ -1,7 +1,48 @@
 {
-  "generated_utc": "2026-12-16T04:02:45.200908+00:00",
+  "generated_utc": "2027-01-01T17:03:18.980881+00:00",
   "_warning": "UNVERIFIED LLM-drafted figures. Verify EACH against the cited source PDF before promoting into macro_house_views.json. Never merge a figure whose quote does not plainly state the number. The live panel reads ONLY macro_house_views.json, never this file.",
   "candidates": [
+    {
+      "id": "wells_fargo_ii",
+      "name": "Wells Fargo Inv. Institute",
+      "kind": "house",
+      "status": "stale",
+      "as_of": "2026-12",
+      "prior_as_of": "2026-06",
+      "source": "2027 Outlook: A Market That Makes You Earn It",
+      "url": "https://www.morningstar.com/wells-fargo-investment-institute/2027-outlook-market-makes-you-earn-it",
+      "url_http_status": 404,
+      "url_note": null,
+      "draft_check": "draft-check skipped (url http 404)",
+      "inflation_basis": "CPI",
+      "notes": "S&P 500 target is a range. Fed Funds target is a range. The report is dated December 9, 2026, with forecasts for 2027 based on Wells Fargo Investment Institute's views as of December 7, 2026.",
+      "values": {
+        "gdp": {
+          "2027": {
+            "value": 2.2,
+            "quote": "The anticipated U.S. GDP (gross domestic product) growth target for 2027 is 2.2%."
+          }
+        },
+        "inflation": {
+          "2027": {
+            "value": 3.0,
+            "quote": "The year-end target for 12-month U.S. consumer price inflation is 3.0%."
+          }
+        },
+        "sp500_target": {
+          "2027": {
+            "value": 8300.0,
+            "quote": "The S&P 500 Index year-end price target range is 8200 \u2013 8400 for 2027."
+          }
+        },
+        "fed_funds": {
+          "2027": {
+            "value": 4.875,
+            "quote": "Federal funds year-end rate target is 4.75% \u2013 5.00% for 2027."
+          }
+        }
+      }
+    },
     {
       "id": "yardeni",
       "name": "Yardeni Research",
@@ -9,22 +50,14 @@
       "status": "stale",
       "as_of": "2026-12",
       "prior_as_of": "2026-05",
-      "source": "Yardeni Research: Morning Briefing",
-      "url": "https://yardeni.com/",
+      "source": "Brave New World: Yardeni's 2027 Market Outlook (With Audio)",
+      "url": "https://hamiltonetfs.com/brave-new-world-yardenis-2027-market-outlook-webcast-recap-with-audio/",
       "url_http_status": 200,
       "url_note": "resolved grounding redirect to publisher URL",
-      "draft_check": "draft-check: 0 quote(s) found, 1 not in source",
+      "draft_check": null,
       "inflation_basis": "unknown",
-      "notes": "The S&P 500 target for 2026 is explicitly stated as 7,500. Forecasts for GDP, inflation, unemployment, and Fed Funds rate were not found in the most recent reports.",
-      "values": {
-        "sp500_target": {
-          "2026": {
-            "value": 7500.0,
-            "quote": "The head of Yardeni Research expects the S&P 500 to close 2026 at 7,500 and to finish 2027 somewhere between 8,500 and 9,000.",
-            "draft_check": "QUOTE_NOT_IN_SOURCE"
-          }
-        }
-      }
+      "notes": "The report focuses on the \"Roaring 2020s\" scenario and provides a S&P 500 target of 10,000 by the end of 2029. It mentions a 4% unemployment rate and that the Fed may hike rates by 25 basis points in January. However, specific GDP and inflation figures for 2027 and 2028 are not explicitly stated.",
+      "values": {}
     }
   ]
 }

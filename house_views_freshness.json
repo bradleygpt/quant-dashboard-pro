@@ -1,21 +1,21 @@
 {
-  "checked_utc": "2026-12-16T04:02:45.200908+00:00",
-  "checked_human": "2026-12-16 04:02 UTC",
+  "checked_utc": "2027-01-01T17:03:18.980881+00:00",
+  "checked_human": "2027-01-01 17:03 UTC",
   "status": "ok",
-  "needs_action_count": 1,
+  "needs_action_count": 2,
   "forecasters": [
     {
       "id": "wells_fargo_ii",
       "name": "Wells Fargo Inv. Institute",
-      "status": "error",
+      "status": "stale",
       "prior_as_of": "2026-06",
-      "report_month": null,
-      "report_title": null,
-      "url": null,
-      "url_http_status": null,
+      "report_month": "2026-12",
+      "report_title": "2027 Outlook: A Market That Makes You Earn It",
+      "url": "https://www.morningstar.com/wells-fargo-investment-institute/2027-outlook-market-makes-you-earn-it",
+      "url_http_status": 404,
       "url_note": null,
-      "draft_check": null,
-      "error": "Gemini returned no text (finishReason='STOP', parts=0, promptFeedback={}). finishReason MAX_TOKENS means the JSON was truncated \u2014 raise max_tokens."
+      "draft_check": "draft-check skipped (url http 404)",
+      "error": null
     },
     {
       "id": "fannie_mae_esr",
@@ -28,7 +28,7 @@
       "url_http_status": null,
       "url_note": null,
       "draft_check": null,
-      "error": "Gemini returned no text (finishReason='STOP', parts=0, promptFeedback={}). finishReason MAX_TOKENS means the JSON was truncated \u2014 raise max_tokens."
+      "error": "Extra data: line 10 column 1 (char 376)"
     },
     {
       "id": "kpmg",
@@ -59,15 +59,15 @@
     {
       "id": "goldman_sachs",
       "name": "Goldman Sachs Research",
-      "status": "current",
+      "status": "error",
       "prior_as_of": "2026-07",
-      "report_month": "2026-07",
-      "report_title": "US Midyear Outlook: Geopolitical Shocks, the New Fed Era, and Growth",
-      "url": "https://www.goldmansachs.com/insights/goldman-sachs-exchanges/us-midyear-outlook-geopolitical-shocks-the-new-fed-era-and-growth",
-      "url_http_status": 200,
-      "url_note": "resolved grounding redirect to publisher URL",
+      "report_month": null,
+      "report_title": null,
+      "url": null,
+      "url_http_status": null,
+      "url_note": null,
       "draft_check": null,
-      "error": null
+      "error": "Expecting ',' delimiter: line 1 column 585 (char 584)"
     },
     {
       "id": "morgan_stanley",
@@ -88,11 +88,11 @@
       "status": "stale",
       "prior_as_of": "2026-05",
       "report_month": "2026-12",
-      "report_title": "Yardeni Research: Morning Briefing",
-      "url": "https://yardeni.com/",
+      "report_title": "Brave New World: Yardeni's 2027 Market Outlook (With Audio)",
+      "url": "https://hamiltonetfs.com/brave-new-world-yardenis-2027-market-outlook-webcast-recap-with-audio/",
       "url_http_status": 200,
       "url_note": "resolved grounding redirect to publisher URL",
-      "draft_check": "draft-check: 0 quote(s) found, 1 not in source",
+      "draft_check": null,
       "error": null
     },
     {
