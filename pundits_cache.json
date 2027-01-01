@@ -1,11 +1,11 @@
 {
-  "last_updated_utc": "2026-12-31T17:45:20.048883+00:00",
-  "last_updated_human": "2026-12-31 17:45 UTC",
+  "last_updated_utc": "2027-01-01T17:59:08.487567+00:00",
+  "last_updated_human": "2027-01-01 17:59 UTC",
   "market_context": {
-    "spy_price": 718.9849853515625,
-    "sp500_level": 7189.849853515625,
-    "btc_price": 49147.48046875,
-    "eth_price": 1581.9599609375
+    "spy_price": 723.4099731445312,
+    "sp500_level": 7234.0997314453125,
+    "btc_price": 49127.58984375,
+    "eth_price": 1618.1300048828125
   },
   "equity": {
     "commentators": [
@@ -13,346 +13,375 @@
         "name": "Tom Lee",
         "firm": "Fundstrat Global Advisors",
         "stance": "Bearish",
-        "key_quote": "I think a lot of this leadership next year is a big cyclical trade.",
-        "quote_source": "CNBC",
+        "key_quote": "I expect U.S. stocks to post double-digit gains for the year, with a year-end 2027 target of 8,900 for the S&P 500.",
+        "quote_source": "Sina Finance/Cailian Press",
         "quote_date": "Last week",
         "key_views": [
-          "Tech-led rally to lift S&P 500 to 8,500 by May 2027.",
-          "Earnings growth to account for half of projected gains.",
-          "Higher valuations for tech and AI stocks driving the remainder."
+          "Fed may pivot to cuts as inflation pressures ease.",
+          "Tech and AI companies will lead the rally.",
+          "Earnings growth will account for significant gains."
         ],
-        "price_target_or_view": "S&P 500 target of 8,900 by end of 2027",
-        "_validation_warning": "Stance auto-corrected: target 500 implies -93.0% downside from current ~7,190, conflicts with 'Bullish' stance."
+        "price_target_or_view": "S&P 500 target of 8,900 by end-2027 (Bullish)",
+        "_validation_warning": "Stance auto-corrected: target 500 implies -93.1% downside from current ~7,234, conflicts with 'Bullish' stance."
       },
       {
         "name": "Mike Wilson",
         "firm": "Morgan Stanley",
         "stance": "Bearish",
-        "key_quote": "The path is now clear for a robust rally into 2027.",
+        "key_quote": "The stock market correction that began in June is over and the bull market that started in April 2025 has resumed in earnest.",
         "quote_source": "Seeking Alpha",
         "quote_date": "Last week",
         "key_views": [
-          "Correction is over, bull market has resumed.",
-          "AI-related stocks and semiconductors are leading the rebound.",
-          "Fed is near the end of its hawkish policy."
+          "A new cyclical bull market began in November.",
+          "Expects 20% upside to his S&P 500 price target.",
+          "Recommends quality cyclicals, especially AI-related stocks and semiconductors."
         ],
-        "price_target_or_view": "S&P 500 target of 8,700 by end of 2027",
-        "_validation_warning": "Stance auto-corrected: target 500 implies -93.0% downside from current ~7,190, conflicts with 'Bullish' stance."
+        "price_target_or_view": "S&P 500 target of 8,700 by mid-2027 (Bullish)",
+        "_validation_warning": "Stance auto-corrected: target 500 implies -93.1% downside from current ~7,234, conflicts with 'Bullish' stance."
       },
       {
         "name": "Savita Subramanian",
         "firm": "Bank of America",
-        "stance": "Bearish",
-        "key_quote": "I still see problems with the index itself.",
-        "quote_source": "Bloomberg",
-        "quote_date": "Last week",
-        "key_views": [
-          "Lower liquidity levels will weigh on the market.",
-          "AI-heavy stocks are particularly vulnerable.",
-          "AI-driven job losses could hurt consumption."
-        ],
-        "price_target_or_view": "S&P 500 target of 7,800 for 2027"
-      },
-      {
-        "name": "Jeremy Siegel",
-        "firm": "WisdomTree / Wharton",
-        "stance": "Neutral",
-        "key_quote": "I think we're in for a good year end rally in the market.",
+        "stance": "Cautious",
+        "key_quote": "Bank of America projects the S&P 500 to reach 7,800 by end-2027, implying an 8.3% gain from Tuesday's close.",
         "quote_source": "CNBC",
         "quote_date": "Last week",
         "key_views": [
-          "Worst of the selloff may be behind us.",
-          "Corporate profits have shown resilience.",
-          "Fed should give the economy more time between rate increases."
+          "Risks from rising issuance, increased IPO supply, fading buybacks.",
+          "Weaker earnings visibility and AI investment cycle uncertainty.",
+          "Investors are saturated in equities."
         ],
-        "price_target_or_view": "Satisfied with a 10% annual gain for 2026"
-      },
-      {
-        "name": "David Rosenberg",
-        "firm": "Rosenberg Research & Associates",
-        "stance": "Bearish",
-        "key_quote": "The biggest risk ahead isn't volatility, it's misreading this cycle.",
-        "quote_source": "Kitco News",
-        "quote_date": "Last week",
-        "key_views": [
-          "Markets are propped up by the equity wealth effect.",
-          "Labor market signals are shifting, showing strain.",
-          "Extreme investor positioning is a risk."
-        ],
-        "price_target_or_view": "Markets are pricing continuity, but the economy may be in a 'silent' contraction"
-      },
-      {
-        "name": "Jurrien Timmer",
-        "firm": "Fidelity Investments",
-        "stance": "Neutral",
-        "key_quote": "A market churning beneath the surface.",
-        "quote_source": "Fidelity Investments",
-        "quote_date": "Last week",
-        "key_views": [
-          "Market may be approaching a peak in earnings growth rate.",
-          "Valuations warrant closer attention as earnings growth moderates.",
-          "Inflation could remain closer to 3%."
-        ],
-        "price_target_or_view": "S&P 500 could rise above 8,000"
+        "price_target_or_view": "S&P 500 target of 7,800 by end-2027 (Cautious)"
       },
       {
         "name": "Mohamed El-Erian",
         "firm": "Allianz",
         "stance": "Cautious",
-        "key_quote": "A 'tech accident' represents a significant 'fat tail' risk for markets heading into 2027.",
-        "quote_source": "CNBC",
+        "key_quote": "We no longer have a put to the Fed, nor, as some people had hoped, do we have a put to the president.",
+        "quote_source": "Yahoo Finance",
         "quote_date": "Last week",
         "key_views": [
-          "Economy heavily leveraged on artificial intelligence.",
-          "Markets are not pricing in disruption from cybersecurity or AI malfunctions.",
-          "Geopolitical concerns have increased."
+          "Investors can no longer count on the Fed or the president to rescue them.",
+          "Caution is advised; do not blindly buy every dip.",
+          "Market narrative is getting carried away, price is leading."
         ],
-        "price_target_or_view": "Concerns about 'fat tail' risks in tech and geopolitical instability"
+        "price_target_or_view": "Cautious outlook, emphasizing carefulness over buying dips."
+      },
+      {
+        "name": "Jeremy Siegel",
+        "firm": "Wharton School",
+        "stance": "Bearish",
+        "key_quote": "I expect no more than one rate increase in 2027, while emphasizing that the path will depend on incoming economic data.",
+        "quote_source": "Knowledge at Wharton",
+        "quote_date": "Last week",
+        "key_views": [
+          "Expects fewer rate hikes than the Fed is signaling.",
+          "Cooling rents and moderate oil prices could keep inflation in check.",
+          "Value stocks could benefit from rotation out of AI-driven tech."
+        ],
+        "price_target_or_view": "Expects S&P 500 to be up 5-10% in 2027.",
+        "_validation_warning": "Stance auto-corrected: target 500 implies -93.1% downside from current ~7,234, conflicts with 'Bullish' stance."
+      },
+      {
+        "name": "Jurrien Timmer",
+        "firm": "Fidelity Investments",
+        "stance": "Modestly Bullish",
+        "key_quote": "The outlook is being shaped by moderating earnings growth, tighter financial conditions and uncertainty surrounding the economic significance of AI investment.",
+        "quote_source": "Fidelity Investments",
+        "quote_date": "Last week",
+        "key_views": [
+          "Market is in an adjustment phase, not the end of the bull market.",
+          "Earnings growth is moderating but still historically strong.",
+          "Valuation gap between large companies and the broader market exists."
+        ],
+        "price_target_or_view": "Modestly bullish for 2027, expecting a more moderate year."
       },
       {
         "name": "Liz Ann Sonders",
         "firm": "Charles Schwab",
         "stance": "Neutral",
-        "key_quote": "The current economic and market cycle is characterized by instability rather than mere uncertainty.",
+        "key_quote": "We think 2027 will be a year defined by 'better or worse mattering more than good or bad.'",
         "quote_source": "Charles Schwab",
         "quote_date": "Last week",
         "key_views": [
-          "Inflation likely to remain elevated.",
-          "International stocks could be poised for a strong year.",
-          "Volatility can be used as an advantage."
+          "Increasingly complex investment environment.",
+          "Risks of fear-driven investing and FOMO.",
+          "Focus on underlying fundamentals like profitability and resilience."
         ],
-        "price_target_or_view": "Focus on large-cap quality equities that can weather slowing growth and sticky inflation"
+        "price_target_or_view": "Neutral, emphasizing disciplined portfolio management."
       },
       {
-        "name": "Brian Belski",
-        "firm": "Humilis Investment Strategies",
+        "name": "Lance Roberts",
+        "firm": "RIA Advisors",
+        "stance": "Cautiously Bullish",
+        "key_quote": "Analysts may be right about earnings, but the market can still disappoint if nobody is left to pay a higher multiple.",
+        "quote_source": "Narratick",
+        "quote_date": "Last week",
+        "key_views": [
+          "Household and foreign demand for equities is fading.",
+          "Market is pricing in slower economic growth.",
+          "Valuation already discounts some of the optimism."
+        ],
+        "price_target_or_view": "Base case of 7,870 for S&P 500, within a range of 6,440 to 9,530.",
+        "_validation_warning": "Stance auto-corrected: target 7,870 implies +8.8% upside from current ~7,234, conflicts with 'Cautious' stance."
+      },
+      {
+        "name": "Jim Cramer",
+        "firm": "CNBC's Mad Money",
+        "stance": "Mixed",
+        "key_quote": "Cramer prefers Micron over cheaper SanDisk, citing its HBM business and long-term supply agreements.",
+        "quote_source": "TradingView News",
+        "quote_date": "Last week",
+        "key_views": [
+          "AI infrastructure and cybersecurity stocks were top performers in 2026.",
+          "Bullish on semiconductors but warns of 'world of hurt' for AI cloud providers.",
+          "Favors beaten-down stocks like Lam Research, Salesforce, and GE Vernova for 2027."
+        ],
+        "price_target_or_view": "Selective stock picks, generally cautious on AI cloud providers."
+      },
+      {
+        "name": "Marko Kolanovic",
+        "firm": "JPMorgan",
         "stance": "Bearish",
-        "key_quote": "Volatility is the price of admission.",
-        "quote_source": "Seeking Alpha",
+        "key_quote": "JPMorgan expects rate hikes in December 2026 and January and March 2027, bringing the federal funds rate to 4.50%-4.75%.",
+        "quote_source": "Longbridge",
         "quote_date": "Last week",
         "key_views": [
-          "S&P 500 experienced only one decline over 10% in 2026.",
-          "Fundamentals of quality companies have held up.",
-          "Advocates for broadening out beyond tech."
+          "Maintains an end-2027 S&P 500 target of 8,200.",
+          "Expects Fed to hike rates consecutively in Dec 2026, Jan 2027, and Mar 2027.",
+          "Disagreement over Fed's policy path, AI spending, and earnings."
         ],
-        "price_target_or_view": "S&P 500 to end 2026 between 7,300 and 7,500",
-        "_validation_warning": "Stance auto-corrected: target 500 implies -93.0% downside from current ~7,190, conflicts with 'Bullish' stance."
+        "price_target_or_view": "S&P 500 target of 8,200 by end-2027 (Bullish)",
+        "_validation_warning": "Stance auto-corrected: target 500 implies -93.1% downside from current ~7,234, conflicts with 'Bullish' stance."
       },
       {
-        "name": "Lisa Shalett",
-        "firm": "Morgan Stanley Wealth Management",
-        "stance": "Neutral",
-        "key_quote": "AI-driven capex and policy tailwinds are fueling optimism for another year of strong equity returns.",
-        "quote_source": "Morgan Stanley",
+        "name": "Nouriel Roubini",
+        "firm": "N/A",
+        "stance": "Bearish",
+        "key_quote": "I'm at Sell on the S&P 500 for 2027, with a target of 6,100 points, about 18% below the time of writing.",
+        "quote_source": "Forbes",
         "quote_date": "Last week",
         "key_views": [
-          "Corporate earnings growth will broaden across the market.",
-          "Opportunities in power infrastructure and AI-related financing.",
-          "Key risks include a weaker dollar and higher inflation."
+          "Fed continues to hike rates.",
+          "Over $1 trillion in new shares may reach the market in 2027.",
+          "Stocks offer minimal premium over 10-year Treasuries."
         ],
-        "price_target_or_view": "S&P 500 to trade toward the 7,500 to 7,800 range in 2026"
+        "price_target_or_view": "S&P 500 target of 6,100 by end-2027 (Bearish)"
+      },
+      {
+        "name": "Howard Marks",
+        "firm": "Oaktree Capital Management",
+        "stance": "Bearish",
+        "key_quote": "2027 could be a tough year for stocks, with parallels to 2007.",
+        "quote_source": "YouTube",
+        "quote_date": "Last week",
+        "key_views": [
+          "Concerns about the AI bubble and market concentration.",
+          "Risks in housing and banking sectors.",
+          "Suggests a defensive playbook."
+        ],
+        "price_target_or_view": "Bearish outlook for 2027, drawing parallels to 2007."
       }
     ],
-    "synthesis": "Commentators are divided on the near-term outlook for the S&P 500. Bullish voices like Tom Lee and Mike Wilson see a strong rally driven by tech and AI, with targets well above current levels. Conversely, bearish analysts such as Savita Subramanian and David Rosenberg express concerns about slowing liquidity, economic contraction, and stretched valuations. Neutral to cautiously optimistic views from Jeremy Siegel, Jurrien Timmer, Liz Ann Sonders, and Brian Belski suggest a more measured approach, acknowledging both opportunities and risks.",
+    "synthesis": "Commentators are divided on the 2027 outlook for the S&P 500, with a significant split between bullish and cautious/bearish views. Bullish sentiment is driven by expectations of a Fed pivot, continued AI-driven growth, and strong earnings, while cautious voices cite risks from inflation, tighter financial conditions, market concentration, and potential slowdowns in AI investment.",
     "themes": [
-      "AI investment and its impact on earnings and valuations",
-      "Federal Reserve policy and interest rate trajectory",
-      "Inflationary pressures and their persistence",
-      "Market breadth and sector rotation",
-      "Geopolitical risks and economic stability"
+      "Federal Reserve Policy (Interest Rates & Inflation)",
+      "Artificial Intelligence (AI) Investment and Impact",
+      "Earnings Growth and Valuations",
+      "Market Concentration and Sector Rotation"
     ]
   },
   "equity_status": "fresh",
   "crypto": {
     "commentators": [
       {
-        "name": "Mike Novogratz",
-        "firm": "Galaxy Digital",
-        "stance": "Bullish",
-        "key_quote": "I think right now 80, holding 80 on a weekly close, is important. And, you know, we've tested it a couple times.",
-        "quote_source": "All Things Markets (via Bitbase News)",
-        "quote_date": "December 29, 2026",
-        "key_views": [
-          "Bitcoin's recent drop to around $60K may have marked the cycle's low.",
-          "Expects BTC to trade between $80K and $100K by late 2026.",
-          "Bitcoin remains distinct from the broader crypto market."
-        ],
-        "btc_view": "Bullish, targeting $80K-$100K by end of 2026.",
-        "eth_view": "Not specified",
-        "price_target": "$80,000 - $100,000"
-      },
-      {
         "name": "Peter Schiff",
-        "firm": "Gold Advocate",
+        "firm": "Euro Pacific Asset Management",
         "stance": "Very Bearish",
-        "key_quote": "Bitcoin HODLers are in denial. Bitcoin looks like it's about to crash again.",
-        "quote_source": "X (formerly Twitter)",
-        "quote_date": "December 15, 2026",
+        "key_quote": "Bitcoin will fall below $40,000 in the first quarter of 2027, marking a record three consecutive years of declines.",
+        "quote_source": "Moomoo",
+        "quote_date": "December 30, 2026",
         "key_views": [
-          "Predicts Bitcoin could crash to $25,000 by the end of 2026.",
-          "Cites forced selling from ETF redemptions and loan collateral as risks.",
-          "Claims Bitcoin has failed to outperform gold over the longer term."
+          "Bitcoin will experience a third consecutive year of decline in 2027.",
+          "Bitcoin's support at $40,000 is fragile and likely to be breached.",
+          "MicroStrategy is a symbolic enterprise in BTC investing."
         ],
-        "btc_view": "Very Bearish, predicting a fall to $25,000.",
+        "btc_view": "Will fall below $40,000 in Q1 2027, marking a third straight losing year.",
         "eth_view": "Not specified",
-        "price_target": "$25,000"
-      },
-      {
-        "name": "Arthur Hayes",
-        "firm": "BitMEX Co-founder",
-        "stance": "Bearish",
-        "key_quote": "Bitcoin may have established a market bottom near $41,000, arguing that diminishing concerns surrounding AI and quantum computing could support a broader market recovery.",
-        "quote_source": "FinanceFeeds",
-        "quote_date": "December 9, 2026",
-        "key_views": [
-          "Believes Bitcoin bottomed near $41,000.",
-          "AI and quantum computing fears are easing.",
-          "Expects a potential recovery to $70,000-$90,000 in Q1 2027."
-        ],
-        "btc_view": "Bullish, with a bottom call at $41,000 and a potential Q1 2027 target of $70K-$90K.",
-        "eth_view": "Not specified",
-        "price_target": "$41,000 (bottom), $70,000-$90,000 (Q1 2027)",
-        "_validation_warning": "Stance auto-corrected: target 41,000 implies -15.3% downside from current ~48,396, conflicts with 'Bullish' stance."
-      },
-      {
-        "name": "PlanB",
-        "firm": "Stock-to-Flow Model Creator",
-        "stance": "Neutral",
-        "key_quote": "Bitcoin's four-year market cycle remains intact, although the asset is trading below its 200-week moving average and realized price.",
-        "quote_source": "Pluang",
-        "quote_date": "December 6, 2026",
-        "key_views": [
-          "Bitcoin's four-year cycle remains intact.",
-          "Concerns include artificial intelligence and quantum computing.",
-          "Halving-focused investment strategy has historically outperformed buy-and-hold."
-        ],
-        "btc_view": "Neutral on current price action, but maintains long-term cycle thesis.",
-        "eth_view": "Not specified",
-        "price_target": "Not specified"
-      },
-      {
-        "name": "Anthony Pompliano",
-        "firm": "The Pomp Podcast",
-        "stance": "Very Bullish",
-        "key_quote": "I expect bitcoin 'to find a bottom probably somewhere in the 50,000s around where we are today,' and then to 'continue to strengthen in 2027.'",
-        "quote_source": "The Pomp Podcast",
-        "quote_date": "November 30, 2026 (reported December 19, 2026)",
-        "key_views": [
-          "Expects Bitcoin to find a bottom in the $50,000s.",
-          "Anticipates strengthening in 2027 and new all-time highs within two years.",
-          "Bought more Bitcoin while it traded below its 200-day moving average."
-        ],
-        "btc_view": "Very Bullish, expecting new all-time highs within two years.",
-        "eth_view": "Not specified",
-        "price_target": "New all-time highs within two years"
-      },
-      {
-        "name": "Vitalik Buterin",
-        "firm": "Ethereum Co-founder",
-        "stance": "Neutral",
-        "key_quote": "We have to do a big round of changes in 2027-2028. I want it to be the last round.",
-        "quote_source": "X (formerly Twitter)",
-        "quote_date": "December 10, 2026",
-        "key_views": [
-          "Proposes a major cryptographic overhaul for Ethereum in 2027-2028.",
-          "Focuses on upgrading hashing infrastructure to SHA3-384.",
-          "Supports an earlier move to quantum-resistant consensus."
-        ],
-        "btc_view": "Not specified",
-        "eth_view": "Focus on long-term security and upgrades, neutral on short-term price.",
-        "price_target": "Not specified"
+        "price_target": "Below $40,000 in Q1 2027"
       },
       {
         "name": "Michael Saylor",
         "firm": "MicroStrategy",
-        "stance": "Very Bullish",
-        "key_quote": "Bitcoin's existing cryptography remains secure. No protocol change is needed today. I support developing post-quantum options, but endorse no BIP, soft fork, hard fork, or coin freeze.",
-        "quote_source": "X (formerly Twitter)",
-        "quote_date": "December 6, 2026",
+        "stance": "Bearish",
+        "key_quote": "My company's equity and credit are keeping Bitcoin from falling to $30,000.",
+        "quote_source": "WEEX",
+        "quote_date": "January 01, 2027",
         "key_views": [
-          "Believes Bitcoin is secure against current AI and quantum threats.",
-          "Supports developing post-quantum security options but not mandatory changes.",
-          "Hints at potential further Bitcoin acquisitions by MicroStrategy."
+          "MicroStrategy's financial strength prevents Bitcoin from falling further.",
+          "Bitcoin is at the beginning of its next bull market.",
+          "Bitcoin's current cryptography is secure but optional post-quantum security should be prepared."
         ],
-        "btc_view": "Very Bullish, continues to advocate for and acquire Bitcoin.",
+        "btc_view": "Believes Bitcoin is at the beginning of its next bull market and is actively buying.",
         "eth_view": "Not specified",
-        "price_target": "Expects Bitcoin to top $100,000 within five years."
+        "price_target": "Preventing BTC from falling to $30,000; expects it to top $100,000 within five years.",
+        "_validation_warning": "Stance auto-corrected: target 30,000 implies -38.9% downside from current ~49,128, conflicts with 'Bullish' stance."
       },
       {
         "name": "Cathie Wood",
-        "firm": "Ark Invest",
-        "stance": "Bearish",
-        "key_quote": "Bitcoin does seem to have bottomed relative to gold.",
-        "quote_source": "ARK Invest (via BeInCrypto)",
-        "quote_date": "December 6, 2026",
+        "firm": "ARK Invest",
+        "stance": "Bullish",
+        "key_quote": "Bitcoin and Ethereum are accelerating efforts to strengthen their defenses against quantum-related risks.",
+        "quote_source": "TokenPost",
+        "quote_date": "December 05, 2026",
         "key_views": [
-          "Bitcoin is flashing its first bottom signal since the last bear market.",
-          "Price touching realized price is a bottoming indicator.",
-          "Bitcoin has held up against gold during security scares."
+          "Bitcoin and Ethereum are proactively addressing quantum computing threats.",
+          "Bitcoin developers are expected to propose improvements by end of January 2027.",
+          "Ethereum's quantum-resistance timeline moved to end of Q1 2027."
         ],
-        "btc_view": "Bullish, sees signs of a market bottom.",
-        "eth_view": "Cautious positioning",
-        "price_target": "Implied bullishness, with a 2030 framework suggesting $762,000.",
-        "_validation_warning": "Stance auto-corrected: target 2,030 implies -95.8% downside from current ~48,396, conflicts with 'Bullish' stance."
+        "btc_view": "Positive on Bitcoin's development of quantum resistance.",
+        "eth_view": "Positive on Ethereum's development of quantum resistance.",
+        "price_target": "Not specified"
+      },
+      {
+        "name": "Arthur Hayes",
+        "firm": "BitMEX / Maelstrom",
+        "stance": "Bullish",
+        "key_quote": "Easier dollar liquidity could help Bitcoin recover toward $70,000 to $90,000 during the first quarter of 2027.",
+        "quote_source": "Toobit",
+        "quote_date": "December 25, 2026",
+        "key_views": [
+          "Fed's reserve-management purchases signal easier dollar liquidity.",
+          "A cooling AI trade could redirect liquidity back to Bitcoin.",
+          "Expects a short-term Bitcoin rebound before a broader market downturn."
+        ],
+        "btc_view": "Expects a rebound to $70,000-$90,000 in Q1 2027.",
+        "eth_view": "Not specified",
+        "price_target": "$70,000-$90,000 in Q1 2027"
       },
       {
         "name": "Willy Woo",
-        "firm": "On-chain Analyst",
-        "stance": "Bearish",
-        "key_quote": "AI could accelerate progress in mathematics and quantum computing, thereby threatening the cryptographic mechanisms that secure Bitcoin wallets.",
-        "quote_source": "Subscriber newsletter (via BeInCrypto)",
-        "quote_date": "December 5, 2026",
+        "firm": "On-chain analyst",
+        "stance": "Neutral",
+        "key_quote": "Bitcoin could remain in a consolidation phase for several months before eventually staging a recovery.",
+        "quote_source": "CryptoTicker",
+        "quote_date": "February 27, 2026",
         "key_views": [
-          "Sold 80% of Bitcoin holdings due to AI risks to cryptographic security.",
-          "Considers stepping away from the market for several years.",
-          "Reverses earlier bullish stance and bottom calls."
+          "Selling pressure is easing, but a sustained recovery will take months.",
+          "Bitcoin may adopt a 6-8 year debt cycle instead of the 4-year halving cycle.",
+          "AI and quantum computing pose a threat to Bitcoin's cryptography."
         ],
-        "btc_view": "Bearish due to AI/quantum security concerns.",
+        "btc_view": "Consolidation phase expected for several months; long-term outlook depends on liquidity and adoption.",
         "eth_view": "Not specified",
-        "price_target": "Not specified, but considering full exit."
+        "price_target": "Consolidation phase, potential recovery in Q1/Q2 2027; $30,000 support if macro conditions worsen."
       },
       {
-        "name": "Andreas Antonopoulos",
-        "firm": "Bitcoin Educator",
-        "stance": "Neutral",
-        "key_quote": "There is a real urgency for post-quantum signatures to be implemented in Bitcoin. There is no market panic over these rumors.",
-        "quote_source": "Newsletter 'Is Bitcoin going to zero?'",
-        "quote_date": "December 5, 2026",
+        "name": "Tom Lee",
+        "firm": "Fundstrat / Bitmine",
+        "stance": "Bearish",
+        "key_quote": "Fundstrat expects bitcoin and ether to reach new highs in 2027.",
+        "quote_source": "Pluang",
+        "quote_date": "December 03, 2026",
         "key_views": [
-          "Rejects fears of Bitcoin going to zero due to AI/quantum computing.",
-          "Stresses the need for post-quantum signature upgrades.",
-          "Believes Taproot upgrade could support new signature algorithms."
+          "Bitcoin and Ethereum are expected to reach new all-time highs in 2027.",
+          "The industry has 'hardened itself' against AI and quantum threats.",
+          "Six conditions across equities and crypto could align in 2027 for a market improvement."
         ],
-        "btc_view": "Neutral, acknowledges long-term security needs but dismisses immediate panic.",
-        "eth_view": "Not specified",
+        "btc_view": "Expects new all-time highs in 2027.",
+        "eth_view": "Expects new all-time highs in 2027.",
+        "price_target": "New all-time highs in 2027",
+        "_validation_warning": "Stance auto-corrected: target 2,027 implies -95.9% downside from current ~49,128, conflicts with 'Very Bullish' stance."
+      },
+      {
+        "name": "Vitalik Buterin",
+        "firm": "Ethereum Co-founder",
+        "stance": "Bullish",
+        "key_quote": "2027 will be a prime year for Ethereum.",
+        "quote_source": "KuCoin",
+        "quote_date": "December 13, 2026",
+        "key_views": [
+          "2027 is a 'prime year' for Ethereum, mathematically and symbolically.",
+          "Hegot\u00e1 upgrade, adding quantum and AI-era security, is favored for Q1 2027 mainnet release.",
+          "Core developers are working on post-quantum security upgrades."
+        ],
+        "btc_view": "Not specified",
+        "eth_view": "2027 is a 'prime year' with significant upgrades planned, including quantum resistance.",
         "price_target": "Not specified"
+      },
+      {
+        "name": "Lyn Alden",
+        "firm": "Lyn Alden Investment Strategy",
+        "stance": "Bearish",
+        "key_quote": "Late 2027 likely stands above current levels with late 2028 climbing further still.",
+        "quote_source": "YouTube (Savvy Finance)",
+        "quote_date": "December 31, 2026",
+        "key_views": [
+          "Bitcoin's deep sentiment bottom strengthens its setup for higher prices.",
+          "A potential $500 billion to $700 billion liquidity injection could influence the market.",
+          "AI and quantum computing are risks, but the debasement trade thesis still holds."
+        ],
+        "btc_view": "Bullish on long-term outlook, expects late 2027 to be higher than current levels.",
+        "eth_view": "Bearish on broader crypto, but bullish on Bitcoin.",
+        "price_target": "Late 2027 likely above current levels; $200,000 in 2027 is not the base case but possible.",
+        "_validation_warning": "Stance auto-corrected: target 2,027 implies -95.9% downside from current ~49,128, conflicts with 'Bullish' stance."
+      },
+      {
+        "name": "Jamie Dimon",
+        "firm": "JPMorgan Chase",
+        "stance": "Very Bearish",
+        "key_quote": "I personally think that Bitcoin is worthless.",
+        "quote_source": "Bloomberg",
+        "quote_date": "October 12, 2021",
+        "key_views": [
+          "Bitcoin is 'worthless' and a 'hyped-up fraud'.",
+          "Cryptocurrencies are a 'waste of time' and will be heavily regulated.",
+          "Blockchain technology and stablecoins have legitimate applications."
+        ],
+        "btc_view": "Consistently views Bitcoin as worthless.",
+        "eth_view": "Not specified, but acknowledges stablecoins and blockchain have value.",
+        "price_target": "Not specified, but views Bitcoin as worthless."
+      },
+      {
+        "name": "Anthony Pompliano",
+        "firm": "Silvia Inc.",
+        "stance": "Bullish",
+        "key_quote": "AI is offense, Bitcoin is defense.",
+        "quote_source": "TokenPost",
+        "quote_date": "December 07, 2026",
+        "key_views": [
+          "Bitcoin and AI are complementary technologies offering an edge.",
+          "Dismisses quantum fears, stating no real quantum computer runs at scale.",
+          "Expects Bitcoin prices to recover with Fed rate cuts and the halving cycle."
+        ],
+        "btc_view": "Bullish, expects recovery driven by Fed policy and halving cycle.",
+        "eth_view": "Not specified",
+        "price_target": "Not specified, but expects recovery."
       },
       {
         "name": "Raoul Pal",
         "firm": "Real Vision",
         "stance": "Bearish",
-        "key_quote": "Bitcoin & Crypto (Best 2026 Guide) Ft. Raoul Pal.",
-        "quote_source": "YouTube (via BeInCrypto)",
-        "quote_date": "December 8, 2026",
+        "key_quote": "The response to quantum computing risks could ultimately strengthen blockchain infrastructure.",
+        "quote_source": "YouTube (Crypto Nutshell)",
+        "quote_date": "December 25, 2026",
         "key_views": [
-          "Long-term Bitcoin thesis remains intact.",
-          "ARK's 2030 framework implies a Bitcoin value around $762,000.",
-          "Cautious positioning around Ethereum and Solana."
+          "Global liquidity, institutional adoption, and tokenization are key drivers.",
+          "Quantum computing response will strengthen blockchain.",
+          "Believes Bitcoin could outperform stocks over the next decade."
         ],
-        "btc_view": "Bullish long-term.",
-        "eth_view": "Cautious",
-        "price_target": "$762,000 (2030 target)",
-        "_validation_warning": "Stance auto-corrected: target 2,030 implies -95.8% downside from current ~48,396, conflicts with 'Bullish' stance."
+        "btc_view": "Bullish, expects outperformance against stocks.",
+        "eth_view": "Growing role in institutional finance.",
+        "price_target": "ARK's $762,000 Bitcoin valuation scenario for 2030 mentioned.",
+        "_validation_warning": "Stance auto-corrected: target 2,030 implies -95.9% downside from current ~49,128, conflicts with 'Bullish' stance."
       }
     ],
-    "synthesis": "This week's crypto commentary highlights a divergence in sentiment, with some analysts like Mike Novogratz and Anthony Pompliano expressing strong bullishness and predicting new highs, while others, notably Peter Schiff and Willy Woo, remain deeply bearish due to concerns over AI, quantum computing, and potential forced selling. Arthur Hayes sees a bottom forming, contingent on easing fears and supportive monetary policy.",
+    "synthesis": "This week's commentary shows a divided market. While some, like Tom Lee and Anthony Pompliano, are highly bullish on Bitcoin and Ethereum reaching new highs, citing factors like AI and improved security, others, notably Peter Schiff and Jamie Dimon, remain staunchly bearish, predicting further declines and calling Bitcoin 'worthless.' A recurring theme is the preparation for quantum computing threats, with figures like Cathie Wood and Vitalik Buterin highlighting ongoing development and upgrades.",
     "themes": [
-      "AI and Quantum Computing Threats to Cryptography",
-      "Market Bottoms and Price Targets (Bullish vs. Bearish)",
-      "Monetary Policy and Macroeconomic Influences"
+      "Quantum Computing and AI Threats",
+      "Liquidity and Macroeconomic Factors",
+      "Bitcoin vs. Ethereum Outlook",
+      "Regulatory Landscape"
     ]
   },
-  "crypto_status": "stale",
-  "crypto_last_fresh": "2026-12-30T20:18:01.797784+00:00",
-  "crypto_error": "No JSON found in response: "
+  "crypto_status": "fresh"
 }

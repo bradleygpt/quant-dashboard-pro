@@ -1,25 +1,25 @@
 {
-  "last_updated_utc": "2026-12-31T17:45:28.553502+00:00",
-  "last_updated_human": "2026-12-31 17:45 UTC",
+  "last_updated_utc": "2027-01-01T17:59:14.834874+00:00",
+  "last_updated_human": "2027-01-01 17:59 UTC",
   "as_of_window": "December 2026",
   "risks": [
     {
-      "title": "Persistent Inflation and Monetary Policy Tightening",
+      "title": "Persistent and Elevated Inflation",
       "category": "Inflation",
       "severity": "High",
       "direction": "downside",
       "horizon": "2026",
-      "summary": "Inflation remains elevated, prompting central banks, particularly the Federal Reserve, to maintain or further increase interest rates. This persistent inflation poses a risk to economic growth and financial stability.",
-      "watch_for": "Core PCE inflation readings, Federal Reserve FOMC statements and meeting minutes, and forward guidance on interest rates.",
+      "summary": "Inflation remains above the 2% target, driven by factors like energy price shocks, supply chain disruptions, and strong demand in certain sectors. This necessitates continued tight monetary policy, posing risks to growth.",
+      "watch_for": "Core PCE inflation readings, Fed statements on inflation outlook, energy price movements.",
       "sources": [
-        "Federal Reserve Minutes of the Federal Open Market Committee (November 18, 2026)",
-        "Federal Reserve Minutes of the Federal Open Market Committee (December 8\u20139, 2026)",
-        "IMF World Economic Outlook (October 08, 2026)",
-        "IMF World Economic Outlook Update (July 08, 2026)",
-        "Guggenheim Investments (September 15, 2026)",
-        "Wells Fargo Investment Institute (December 10, 2025)",
-        "KPMG (September 10, 2026)",
-        "JPMorgan (June 07, 2026)"
+        "Federal Reserve FOMC statement, March 2026",
+        "Federal Reserve FOMC statement, December 2026",
+        "IMF World Economic Outlook, October 2026",
+        "Guggenheim Investments September 2026",
+        "JPMorgan Mid-Year Outlook 2026 (July 01 2026)",
+        "KPMG Economic Compass, September 2026",
+        "Wells Fargo Investment Institute, December 2025",
+        "World Bank Global Economic Prospects, June 2026"
       ]
     },
     {
@@ -28,120 +28,121 @@
       "severity": "High",
       "direction": "downside",
       "horizon": "2026",
-      "summary": "Ongoing conflicts, particularly in the Middle East, continue to create uncertainty, disrupt energy markets, and contribute to inflation. Escalation of these conflicts poses a significant downside risk to global growth and stability.",
-      "watch_for": "Developments in the Middle East conflict, energy price volatility, and related trade disruptions.",
+      "summary": "Ongoing conflicts, particularly in the Middle East, are driving energy price increases, disrupting supply chains, and contributing to global uncertainty. Escalation poses significant downside risks to growth and inflation.",
+      "watch_for": "Developments in the Middle East conflict, statements from international bodies on geopolitical risks, energy market reactions.",
       "sources": [
-        "World Bank (June 11, 2026)",
-        "IMF (October 08, 2026)",
-        "IMF World Economic Outlook Update (July 08, 2026)",
-        "IMF World Economic Outlook (April 01, 2026)",
-        "JPMorgan (June 07, 2026)",
-        "Guggenheim Investments (September 15, 2026)",
-        "Wells Fargo Investment Institute (December 10, 2025)",
-        "Federal Reserve Minutes of the Federal Open Market Committee (November 18, 2026)"
+        "Federal Reserve FOMC statement, March 2026",
+        "IMF World Economic Outlook, October 2026",
+        "World Bank Global Economic Prospects, June 2026",
+        "JPMorgan Mid-Year Outlook 2026 (July 01 2026)",
+        "Guggenheim Investments September 2026",
+        "KPMG Economic Compass, September 2026",
+        "Wells Fargo Investment Institute, December 2025"
       ]
     },
     {
-      "title": "AI Investment Bubble and Financial Stability Risks",
-      "category": "Markets",
-      "severity": "Medium",
+      "title": "Slowing Global Growth Amidst Resilience",
+      "category": "Growth",
+      "severity": "High",
       "direction": "downside",
       "horizon": "2026",
-      "summary": "The rapid build-out and investment in Artificial Intelligence (AI) is a significant driver of economic activity, but concerns exist about the sustainability of AI-related valuations and the potential for a reassessment of these expectations, which could lead to financial market instability.",
-      "watch_for": "Valuations of AI-related companies, corporate debt associated with AI buildouts, and investor sentiment towards AI investments.",
+      "summary": "Global growth is projected to slow, with emerging markets facing particular challenges. While the US economy shows resilience, driven by AI investment, the overall global picture is one of moderating growth with significant downside risks.",
+      "watch_for": "Global GDP growth forecasts, IMF and World Bank growth projections, regional economic performance.",
       "sources": [
-        "Federal Reserve Minutes of the Federal Open Market Committee (November 18, 2026)",
-        "Guggenheim Investments (September 15, 2026)",
-        "JPMorgan (June 07, 2026)",
-        "Stanford SIEPR (November 23, 2026)",
-        "World Bank (November 25, 2026)"
+        "IMF World Economic Outlook, October 2026",
+        "World Bank Global Economic Prospects, June 2026",
+        "JPMorgan Mid-Year Outlook 2026 (July 01 2026)",
+        "Stanford SIEPR 'US Economy 2026: What to Watch'",
+        "Guggenheim Investments September 2026",
+        "KPMG Economic Compass, September 2026",
+        "Wells Fargo Investment Institute, December 2025"
       ]
     },
     {
-      "title": "US Fiscal Deficits and Rising National Debt",
+      "title": "US Fiscal Deficits and Rising Debt",
       "category": "Fiscal",
       "severity": "High",
       "direction": "downside",
       "horizon": "2026",
-      "summary": "The US faces large and sustained budget deficits, leading to a significant increase in national debt. This trajectory raises concerns about long-term fiscal sustainability, interest payment burdens, and potential crowding out of private investment.",
-      "watch_for": "CBO's Budget and Economic Outlook reports, US Treasury debt levels, and interest payment outlays.",
+      "summary": "The US faces persistently large budget deficits and a rising national debt. This trend is projected to continue, increasing net interest costs and potentially crowding out other spending and investment.",
+      "watch_for": "CBO's Budget and Economic Outlook reports, US Treasury debt figures, Congressional budget debates.",
       "sources": [
-        "Congressional Budget Office (February 14, 2026)",
-        "Congressional Budget Office (February 11, 2026)",
-        "Stanford SIEPR (November 18, 2026)",
-        "KPMG (September 10, 2026)"
+        "Congressional Budget Office Budget and Economic Outlook, February 2026",
+        "Stanford SIEPR 'US Economy 2026: What to Watch'"
       ]
     },
     {
-      "title": "Slowing Global Growth and Divergent Economic Paths",
+      "title": "AI Investment Boom and its Economic Impact",
       "category": "Growth",
-      "severity": "Medium",
-      "direction": "downside",
-      "horizon": "2026",
-      "summary": "Global economic growth is projected to slow, with significant divergence between advanced economies benefiting from AI and vulnerable emerging markets and developing economies facing headwinds from higher energy prices and existing vulnerabilities.",
-      "watch_for": "IMF World Economic Outlook, World Bank Global Economic Prospects, and regional GDP growth forecasts.",
-      "sources": [
-        "World Bank (June 11, 2026)",
-        "IMF (October 08, 2026)",
-        "IMF World Economic Outlook Update (July 08, 2026)",
-        "IMF World Economic Outlook (April 01, 2026)",
-        "World Bank (November 25, 2026)"
-      ]
-    },
-    {
-      "title": "Labor Market Dynamics and Affordability Concerns",
-      "category": "Labor",
       "severity": "Medium",
       "direction": "two-sided",
       "horizon": "2026",
-      "summary": "While the labor market has shown resilience, concerns remain about affordability for consumers, particularly for essential goods and services. Shifts in labor supply and demand, influenced by factors like immigration and AI, could also impact employment trends.",
-      "watch_for": "Unemployment rate, job growth figures, wage growth, and consumer sentiment surveys.",
+      "summary": "The rapid buildout of AI infrastructure is a significant driver of investment and growth, but concerns remain about its ultimate productivity gains, potential for job displacement, and strain on resources like energy and infrastructure.",
+      "watch_for": "Corporate AI investment announcements, data center construction figures, AI productivity metrics, labor market impacts of AI.",
       "sources": [
-        "Stanford SIEPR (November 18, 2026)",
-        "KPMG (September 10, 2026)",
-        "Wells Fargo Investment Institute (December 10, 2025)"
+        "Federal Reserve Minutes, December 2026",
+        "IMF World Economic Outlook, October 2026",
+        "Guggenheim Investments September 2026",
+        "Stanford SIEPR 'US Economy 2026: What to Watch'",
+        "KPMG Economic Compass, September 2026",
+        "Wells Fargo Investment Institute, December 2025",
+        "JPMorgan Mid-Year Outlook 2026 (May 11 2026)"
       ]
     },
     {
-      "title": "Trade Policy Uncertainty and Supply Chain Restructuring",
+      "title": "Monetary Policy Tightening and Interest Rate Uncertainty",
+      "category": "Policy",
+      "severity": "High",
+      "direction": "downside",
+      "horizon": "2026",
+      "summary": "Central banks, particularly the Federal Reserve, are navigating a complex environment of elevated inflation and slowing growth. The path of interest rates remains uncertain, with potential for further tightening or a prolonged period of higher rates.",
+      "watch_for": "FOMC statements and meeting minutes, Federal Funds Rate projections, central bank communications.",
+      "sources": [
+        "Federal Reserve FOMC statement, March 2026",
+        "Federal Reserve FOMC statement, December 2026",
+        "Federal Reserve Minutes, December 2026",
+        "Guggenheim Investments September 2026",
+        "Wells Fargo Investment Institute, December 2025",
+        "JPMorgan Mid-Year Outlook 2026 (July 01 2026)"
+      ]
+    },
+    {
+      "title": "Trade Tensions and Global Fragmentation",
       "category": "Trade",
       "severity": "Medium",
       "direction": "downside",
       "horizon": "2026",
-      "summary": "Ongoing trade policy shifts, including tariffs and geopolitical rivalries, are leading to the restructuring of global supply chains. These changes can increase costs, create inefficiencies, and pose risks to international trade flows.",
-      "watch_for": "Announcements on trade policies, tariff levels, and reports on supply chain resilience and restructuring.",
+      "summary": "Renewed trade tensions and a broader trend of global fragmentation are rerouting trade and increasing costs. This can lead to supply chain disruptions and impact economic growth, particularly for countries reducing their dependence on the US.",
+      "watch_for": "Tariff announcements, trade dispute resolutions, shifts in global supply chain strategies.",
       "sources": [
-        "KPMG (September 10, 2026)",
-        "JPMorgan (July 01, 2026)",
-        "IMF (October 08, 2026)",
-        "Congressional Budget Office (February 14, 2026)"
+        "IMF World Economic Outlook, October 2026",
+        "JPMorgan Mid-Year Outlook 2026 (May 11 2026)",
+        "KPMG Economic Compass, September 2026"
       ]
     },
     {
-      "title": "Elevated Asset Valuations and Potential Market Correction",
-      "category": "Markets",
+      "title": "Labor Market Dynamics and Wage Pressures",
+      "category": "Labor",
       "severity": "Medium",
-      "direction": "downside",
+      "direction": "two-sided",
       "horizon": "2026",
-      "summary": "Some asset markets, particularly those linked to technology and AI, may be experiencing elevated valuations. A reassessment of these valuations, driven by changing economic conditions or investor sentiment, could lead to a market correction.",
-      "watch_for": "Equity market performance, bond yields, credit spreads, and investor sentiment indicators.",
+      "summary": "While the labor market has shown resilience, factors like low labor supply growth and persistent wage pressures contribute to inflation concerns. The impact of AI on jobs also remains a key area of observation.",
+      "watch_for": "Unemployment rate, wage growth data, labor force participation rate, AI's impact on employment figures.",
       "sources": [
-        "Federal Reserve Minutes of the Federal Open Market Committee (November 18, 2026)",
-        "Guggenheim Investments (January 20, 2026)",
-        "JPMorgan (July 01, 2026)",
-        "Wells Fargo Investment Institute (December 10, 2025)"
+        "Federal Reserve FOMC statement, March 2026",
+        "Federal Reserve Minutes, December 2026",
+        "Stanford SIEPR 'US Economy 2026: What to Watch'",
+        "KPMG Economic Compass, September 2026"
       ]
     }
   ],
-  "consensus_note": "There is a broad consensus among institutions regarding the persistence of elevated inflation and the necessity for continued monetary policy tightening, particularly by the Federal Reserve. Geopolitical tensions, especially in the Middle East, are consistently flagged as a significant downside risk to global growth and stability, impacting energy prices and contributing to inflation. Divergent economic outlooks between advanced economies, boosted by AI, and vulnerable emerging markets are also a common theme. Disagreements or differing emphasis may arise on the precise timing and magnitude of interest rate adjustments, the ultimate impact of AI on productivity versus financial stability, and the speed at which inflation will return to target.",
+  "consensus_note": "There is a broad consensus among institutions that while the global economy exhibits resilience, it faces significant headwinds from persistent inflation and geopolitical tensions. The US economy is seen as a relative bright spot, buoyed by AI investment, but concerns remain about fiscal sustainability and the impact of monetary policy. Outlooks diverge on the pace of disinflation and the precise timing and extent of central bank rate cuts.",
   "themes": [
-    "Inflation and Monetary Policy",
-    "Geopolitical Instability",
-    "Artificial Intelligence (AI) Impact",
-    "Fiscal Sustainability",
-    "Global Growth Divergence",
-    "Supply Chain Resilience",
-    "Financial Market Stability"
+    "Artificial Intelligence (AI) Investment and Impact",
+    "Geopolitical Fragmentation and Conflict",
+    "Persistent Inflation and Monetary Policy Response",
+    "Fiscal Sustainability and Debt Concerns",
+    "Resilient but Uneven Global Growth"
   ],
   "status": "fresh"
 }
